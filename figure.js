@@ -4380,5 +4380,426 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=tx(16,y5+42,["Numeri di singoli studi: non sono regole","per il singolo paziente."],{lh:15});
   const H=y5+80;
   return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="Radioterapia: tre studi. 1, seno, FAST-Forward: 15 sedute da 40 Gy in tre settimane contro 5 sedute da 26 Gy in una settimana; recidiva locale a 5 anni dopo 40 Gy 2,1 per cento, 26 Gy non inferiore. 2, prostata, CHHiP: 74 Gy in 37 frazioni 88,3 per cento, 60 Gy in 20 frazioni 90,6 per cento, 57 Gy in 19 frazioni 85,9 per cento senza fallimento a 5 anni, 57 Gy non dimostrato non inferiore. 3, SABR-COMET, fase 2, 99 pazienti con 1-5 metastasi: sopravvivenza a 8 anni 27,2 per cento con SABR più cura standard contro 13,6 per cento con la sola cura standard; tossicità di grado 2 o più 30,3 per cento con SABR contro 9,1 per cento con la sola cura standard. I numeri sono di singoli studi, non regole per il singolo paziente.">${o}</svg>`;
- })()}
+ })()},
+{id:"fig-radiofarmaci-infermiere",wide:1,t:"Radiofarmaci: il percorso dell'infermiere con il paziente in isolamento",c:"Tavola illustrata originale e schematica (non in scala), in tre scene dall'alto in basso. (1) Somministrazione: la dose arriva dal flacone schermato di piombo con una siringa, per bocca o per vena. (2) Isolamento: la stanza ha la porta chiusa e il cartello di zona controllata; chi entra indossa camice, guanti e dosimetro sul petto; le urine si raccolgono in un contenitore dedicato, con guanti. (3) Tre principi: tempo (poche visite brevi), distanza (allontanarsi dalla sorgente), schermo (grembiule di tungsteno). Insegna che l'infermiere riduce la propria dose con tre gesti: tempo, distanza, schermo. Numeri dalla voce: oltre 1000 MBq di 131I, ricovero con isolamento; circa in uno studio giapponese circa 0,12 mSv per sessione con 131I-MIBG; il grembiule di tungsteno attenua circa il 42% dei gamma con sorgente di 131I a 50 cm.",enc:["terapia-radiofarmaci","radioprotezione"],gl:["Radiofarmaco","ALARA"],st:/radiofarm|radioprotez|isolament/i,svg:(()=>{
+  const E=FT.e;
+  const S="var(--scrub)",A="var(--amber)",INK="var(--ink)",GR="var(--ok)";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);const lh=13,fs=o.fs||11.5;
+    return `<text class="ft${o.b?" fb":""}${o.h?" halo":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:${fs}px">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?lh:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  const pill=(x,y,lines,a)=>{lines=[].concat(lines);const w=Math.max(...lines.map(s=>s.length))*5.9+14,h=lines.length*13+7,x0=a==="end"?x-w:a==="middle"?x-w/2:x;
+    return `<rect x="${x0.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="${h}" rx="9" style="fill:var(--paper);stroke:${mx(INK,35)};stroke-width:1"/>`+tx((x0+w/2).toFixed(1),y+14,lines,{a:"middle"});};
+  const panel=(y,h,n,title)=>`<rect x="4" y="${y}" width="372" height="${h}" rx="16" style="fill:${mx(S,5)};stroke:${mx(INK,18)};stroke-width:1"/><circle cx="24" cy="${y+22}" r="10" style="fill:${mx(S,16)};stroke:${S};stroke-width:1.2"/>`+tx(24,y+26.5,n,{a:"middle",b:1})+tx(40,y+27,title,{b:1,fs:13});
+  const R=(x,y,w,h,f,s,extra="")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" ${extra} style="fill:${f};stroke:${s};stroke-width:1"/>`;
+  const L=(d,w=1.4,c=mx(INK,80))=>`<path d="${d}" style="fill:none;stroke:${c};stroke-width:${w};stroke-linecap:round;stroke-linejoin:round"/>`;
+  let o="";
+
+  /* ============ 1. somministrazione ============ */
+  o+=panel(6,232,"1","Somministrazione");
+  o+=`<line x1="12" y1="170" x2="216" y2="170" style="stroke:${mx(INK,30)};stroke-width:1.4;stroke-linecap:round"/>`;
+  o+=R(20,150,184,6,mx(INK,26),mx(INK,60),'rx="3"');
+  o+=R(22,156,6,14,mx(INK,30),mx(INK,50))+R(192,156,6,14,mx(INK,30),mx(INK,50));
+  o+=R(20,134,184,16,mx(INK,12),mx(INK,40),'rx="5"');
+  o+=R(24,124,22,12,mx(INK,20),mx(INK,40),'rx="5"');
+  o+=`<circle cx="36" cy="118" r="9" style="fill:${mx(A,22)};stroke:${mx(A,60,INK)};stroke-width:1"/>`;
+  o+=R(52,122,122,16,mx(A,22),mx(A,60,INK),'rx="8"');
+  o+=tx(110,184,"Paziente in letto",{a:"middle"});
+  /* via: freccia tratteggiata dal flacone al paziente */
+  o+=FT.arrow(230,100,152,100,{dash:1});
+  o+=tx(168,86,"per bocca o per vena",{a:"middle"});
+  /* flacone schermato di piombo */
+  o+=R(230,74,62,10,mx(INK,60),mx(INK,75),'rx="3"');
+  o+=R(234,84,54,78,mx(INK,42),mx(INK,70),'rx="6"');
+  o+=`<rect x="248" y="100" width="18" height="30" rx="8" style="fill:${A};fill-opacity:.6;stroke:${mx(A,70,INK)};stroke-width:1"/>`;
+  o+=pill(262,166,"Flacone di piombo","middle");
+  /* siringa */
+  o+=L("M296 110H306",1.6);
+  o+=R(306,103,46,14,mx(INK,8),mx(INK,70),'rx="3"');
+  o+=`<rect x="309" y="106" width="34" height="8" style="fill:${A};fill-opacity:.7"/>`;
+  o+=R(352,98,4,24,mx(INK,50),mx(INK,70));
+  o+=R(356,108,14,4,mx(INK,50),mx(INK,70));
+  o+=pill(330,72,"Siringa","middle");
+  /* banda */
+  o+=`<rect x="20" y="198" width="344" height="32" rx="10" style="fill:${mx(A,14)};stroke:${A};stroke-width:1.2"/>`+tx(192,218,"Oltre 1000 MBq di 131I: ricovero con isolamento",{a:"middle",b:1,fs:11});
+
+  /* ============ 2. isolamento ============ */
+  o+=panel(246,236,"2","Isolamento in stanza");
+  o+=R(16,282,236,152,"var(--paper)",mx(INK,45),'rx="4"');
+  /* letto con paziente */
+  o+=R(30,370,116,14,mx(INK,12),mx(INK,40),'rx="4"');
+  o+=R(28,384,120,6,mx(INK,26),mx(INK,60),'rx="3"');
+  o+=R(32,390,5,20,mx(INK,30),mx(INK,50))+R(138,390,5,20,mx(INK,30),mx(INK,50));
+  o+=R(32,362,18,10,mx(INK,20),mx(INK,40),'rx="4"');
+  o+=`<circle cx="36" cy="356" r="8" style="fill:${mx(A,22)};stroke:${mx(A,60,INK)};stroke-width:1"/>`;
+  o+=R(54,364,88,14,mx(A,22),mx(A,60,INK),'rx="7"');
+  /* contenitore urine dedicato, guanti */
+  o+=R(168,392,28,6,mx(INK,40),mx(INK,65),'rx="2"');
+  o+=R(170,398,24,36,mx(A,30),mx(A,60,INK),'rx="4"');
+  o+=`<rect x="172" y="416" width="20" height="16" style="fill:${mx(A,55)};stroke:none"/>`;
+  o+=R(200,386,8,12,mx(GR,45),mx(GR,70,INK),'rx="3"')+R(210,386,8,12,mx(GR,45),mx(GR,70,INK),'rx="3"');
+  o+=pill(182,318,["Urine: contenitore","dedicato"],"middle");
+  /* porta chiusa e cartello */
+  o+=R(246,300,16,134,mx(INK,30),mx(INK,65),'rx="2"');
+  o+=`<circle cx="256" cy="366" r="2" style="fill:${INK}"/>`;
+  o+=R(270,284,96,46,mx(A,16),A,'rx="6"');
+  o+=tx(318,306,["ZONA","CONTROLLATA"],{a:"middle",b:1,fs:11.5});
+  /* infermiere: camice, guanti, dosimetro */
+  o+=`<circle cx="316" cy="354" r="9" style="fill:${mx(A,22)};stroke:${mx(A,60,INK)};stroke-width:1"/>`;
+  o+=`<path d="M302 368H330L336 434H296Z" style="fill:var(--paper);stroke:${mx(INK,65)};stroke-width:1.2;stroke-linejoin:round"/>`;
+  o+=L("M302 370L296 402",1.4)+L("M330 370L336 402",1.4);
+  o+=`<circle cx="296" cy="404" r="5" style="fill:${GR};fill-opacity:.55;stroke:${mx(GR,70,INK)};stroke-width:1"/><circle cx="336" cy="404" r="5" style="fill:${GR};fill-opacity:.55;stroke:${mx(GR,70,INK)};stroke-width:1"/>`;
+  o+=R(312,380,9,7,A,mx(A,70,INK),'rx="2"');
+  o+=`<rect x="20" y="440" width="344" height="34" rx="10" style="fill:${mx(A,14)};stroke:${A};stroke-width:1.2"/>`+tx(192,455,["Chi entra: camice, guanti e dosimetro sul petto","Urine: contenitore dedicato, raccolto con guanti"],{a:"middle",fs:11});
+
+  /* ============ 3. tre principi ============ */
+  o+=panel(490,200,"3","Tre principi: tempo, distanza, schermo");
+  const CT=528,CH=116,CW=112,XS=[14,134,254];
+  XS.forEach(x=>{o+=R(x,CT,CW,CH,mx(INK,4),mx(INK,22),'rx="10"');});
+  /* evidenziazioni a turno (solo animazione) */
+  ["ans","ans s2","ans s3"].forEach((c,i)=>{const x=XS[i];o+=`<rect class="${c}" x="${x-3}" y="${CT-3}" width="${CW+6}" height="${CH+6}" rx="12" style="fill:none;stroke:${A};stroke-width:2.6"/>`;});
+  /* tempo: orologio */
+  const c1=70;
+  o+=`<circle cx="${c1}" cy="552" r="15" style="fill:var(--paper);stroke:${mx(INK,80)};stroke-width:1.6"/>`;
+  o+=L("M70 552V543",1.6)+L("M70 552L77 556",1.6)+L("M70 540V542M70 562V564M58 552H60M80 552H82",1.4);
+  o+=tx(c1,592,"Tempo",{a:"middle",b:1,fs:12.5});
+  o+=tx(c1,608,["Poche visite","brevi, senza","restare vicini"],{a:"middle"});
+  /* distanza: sorgente, persona, doppia freccia */
+  const c2=190;
+  o+=`<circle cx="148" cy="552" r="6" style="fill:${A};fill-opacity:.8;stroke:${mx(A,70,INK)};stroke-width:1.2"/>`;
+  o+=`<circle cx="232" cy="544" r="5" style="fill:var(--paper);stroke:${mx(INK,80)};stroke-width:1.5"/>`;
+  o+=L("M232 550V562M226 555H238M232 562L227 569M232 562L237 569",1.5);
+  o+=FT.arrow(160,552,221,552)+FT.arrow(221,552,160,552);
+  o+=tx(180,572,"allontanarsi dalla sorgente",{a:"middle",b:1,fs:11});
+  o+=tx(c2,592,"Distanza",{a:"middle",b:1,fs:12.5});
+  o+=tx(c2,608,["La dose cala molto","con la distanza"],{a:"middle"});
+  /* schermo: grembiule di tungsteno */
+  const c3=310;
+  o+=FT.arrow(262,546,294,546,{dash:1})+FT.arrow(262,560,294,560,{dash:1});
+  o+=`<path d="M298 538H322V566Q322 572 316 572H304Q298 572 298 566Z" style="fill:${mx(INK,40)};stroke:${mx(INK,80)};stroke-width:1.4;stroke-linejoin:round"/>`;
+  o+=L("M302 538Q310 526 318 538",1.4)+L("M298 554H322",1.2);
+  o+=tx(c3,592,"Schermo",{a:"middle",b:1,fs:12.5});
+  o+=tx(c3,608,["Grembiule di","tungsteno: circa","il 42% dei gamma"],{a:"middle"});
+  /* banda finale */
+  o+=`<rect x="20" y="654" width="344" height="30" rx="10" style="fill:${mx(A,14)};stroke:${A};stroke-width:1.2"/>`+tx(192,673,"Infermiere: circa in uno studio giapponese circa 0,12 mSv per sessione con 131I-MIBG",{a:"middle",b:1,fs:11});
+
+  return `<svg viewBox="0 0 380 698" role="img" aria-label="Radiofarmaci, percorso dell'infermiere con 131I. 1 Somministrazione: il radiofarmaco esce dal flacone schermato di piombo con una siringa e arriva al paziente in letto, per bocca o per vena; oltre 1000 MBq di 131I richiedono il ricovero con isolamento. 2 Isolamento: la stanza ha la porta chiusa e il cartello di zona controllata; l'infermiere entra con camice, guanti e dosimetro sul petto; le urine vanno in un contenitore dedicato, raccolto con guanti. 3 Tre principi: tempo, con poche visite brevi; distanza, allontanarsi dalla sorgente; schermo, il grembiule di tungsteno attenua circa il 42% dei gamma con sorgente di 131I a 50 cm. Per l'infermiere la dose è circa in uno studio giapponese circa 0,12 mSv per sessione con 131I-MIBG.">${o}</svg>`;
+})()},
+{id:"fig-pet-percorso",wide:1,t:"PET-FDG: dal ciclotrone allo scanner",c:"Tavola illustrata originale sul percorso del radiofarmaco PET-FDG in quattro scene, dall'alto in basso: il 18F si produce nel ciclotrone, viaggia in un contenitore schermato, entra nella vena del paziente e l'annichilazione del positrone produce due fotoni che lo scanner rileva. Il riquadro in basso confronta la emivita fisica dei quattro isotopi.",enc:["medicina-nucleare"],gl:["PET","Emivita fisica","Radiofarmaco"],st:/pet|medicina nucleare|radiofarm|emivita/i,svg:(()=>{
+  const E=FT.e;
+  const S="var(--scrub)",A="var(--amber)",V="var(--vital)",INK="var(--ink)",CD="#3a93d6";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);const lh=13,fs=o.fs||11.5;
+    return `<text class="ft${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:${fs}px">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?lh:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  const pill=(x,y,lines,a)=>{lines=[].concat(lines);const w=Math.max(...lines.map(s=>s.length))*6.2+14,h=lines.length*13+7,x0=a==="middle"?x-w/2:x;
+    return `<rect x="${x0.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="${h}" rx="9" style="fill:var(--paper);stroke:${mx(INK,35)};stroke-width:1"/>`+tx((x0+w/2).toFixed(1),y+14,lines,{a:"middle"});};
+  const ld=(d)=>`<path d="${d}" style="fill:none;stroke:${mx(INK,45)};stroke-width:1;stroke-linecap:round"/>`;
+  const G=(py,inner)=>`<g transform="translate(0 ${py})">${inner}</g>`;
+  /* cornice di una scena: riquadro, titolo e numero sulla linea del percorso (y locale 22) */
+  const panel=(n,title)=>`<rect x="40" y="0" width="336" height="144" rx="16" style="fill:${mx(S,5)};stroke:${mx(INK,18)};stroke-width:1"/><circle cx="22" cy="22" r="10" style="fill:var(--paper);stroke:${S};stroke-width:1.2"/>`+tx(22,26.5,n,{a:"middle",b:1})+tx(44,22,title,{b:1,fs:13});
+  const P=[6,162,318,474];
+  let o="";
+  /* percorso: linea verticale a sinistra con un pallino che scorre da una scena all'altra */
+  o+=`<path d="M22 28V496" style="fill:none;stroke:${mx(S,55)};stroke-width:2;stroke-dasharray:2 4;stroke-linecap:round"/>`;
+  o+=`<circle class="anm" r="4" style="fill:${S}"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;.1;.3;.4;.6;.7;.9;1" keyPoints="0;0;.3333;.3333;.6667;.6667;1;1" path="M22 28V496"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.04;.9;1"/></circle>`;
+
+  /* ================= 1. ciclotrone ================= */
+  let s1=panel("1","Ciclotrone: il 18F nasce qui");
+  s1+=`<circle cx="110" cy="74" r="38" style="fill:none;stroke:${mx(INK,40)};stroke-width:1.5"/>`;
+  s1+=`<path class="ans" d="M110 36A38 38 0 0 1 148 74" style="fill:none;stroke:${A};stroke-width:4.5;stroke-linecap:round"/>`;
+  s1+=`<path class="ans s2" d="M148 74A38 38 0 0 1 110 112" style="fill:none;stroke:${A};stroke-width:4.5;stroke-linecap:round"/>`;
+  s1+=`<path class="ans s3" d="M110 112A38 38 0 0 1 72 74" style="fill:none;stroke:${A};stroke-width:4.5;stroke-linecap:round"/>`;
+  s1+=`<path d="M110 50A24 24 0 0 0 110 98Z" style="fill:${mx(A,35)};stroke:${mx(INK,55)};stroke-width:1"/><path d="M110 50A24 24 0 0 1 110 98Z" style="fill:${mx(INK,12)};stroke:${mx(INK,55)};stroke-width:1"/>`;
+  s1+=`<path d="M134 74H166" style="fill:none;stroke:${A};stroke-width:2;stroke-dasharray:4 3"/>`;
+  s1+=`<circle cx="172" cy="74" r="6" style="fill:${A};fill-opacity:.85;stroke:${mx(A,70,INK)};stroke-width:1.2"/>`;
+  s1+=ld("M178 74H190")+pill(190,64,"18F prodotto qui","start");
+  s1+=tx(190,102,"in un ciclotrone vicino",{fs:11});
+  o+=G(P[0],s1);
+
+  /* ================= 2. trasporto ================= */
+  let s2=panel("2","Trasporto: contenitore schermato");
+  s2+=`<path d="M96 62H246V84H96Z" style="fill:${mx(INK,14)};stroke:${mx(INK,55)};stroke-width:1.2;stroke-linejoin:round"/>`;
+  s2+=`<path d="M128 62L142 40H176L192 62Z" style="fill:${mx(INK,14)};stroke:${mx(INK,55)};stroke-width:1.2;stroke-linejoin:round"/>`;
+  s2+=`<path d="M133 60L145 44H158V60Z M163 60V44H174L186 60Z" style="fill:${mx(CD,30)}"/>`;
+  s2+=`<rect x="200" y="42" width="38" height="20" rx="3" style="fill:${mx(A,35)};stroke:${mx(A,70,INK)};stroke-width:1.2"/>`;
+  s2+=`<path d="M210 45V59M220 45V59M230 45V59" style="fill:none;stroke:${mx(INK,45)};stroke-width:1"/>`;
+  s2+=`<circle cx="124" cy="86" r="9" style="fill:${mx(INK,75)};stroke:${mx(INK,60)};stroke-width:1"/><circle cx="222" cy="86" r="9" style="fill:${mx(INK,75)};stroke:${mx(INK,60)};stroke-width:1"/>`;
+  s2+=`<circle cx="124" cy="86" r="3.5" style="fill:var(--paper)"/><circle cx="222" cy="86" r="3.5" style="fill:var(--paper)"/>`;
+  s2+=`<path class="ans" d="M52 56H80" style="fill:none;stroke:${S};stroke-width:2.2;stroke-linecap:round"/><path class="ans s2" d="M58 68H84" style="fill:none;stroke:${S};stroke-width:2.2;stroke-linecap:round"/><path class="ans s3" d="M52 80H80" style="fill:none;stroke:${S};stroke-width:2.2;stroke-linecap:round"/>`;
+  s2+=ld("M238 52H252")+tx(256,55,["contenitore","schermato"]);
+  s2+=pill(190,110,"trasporto rapido: emivita 110 minuti","middle");
+  o+=G(P[1],s2);
+
+  /* ================= 3. somministrazione ================= */
+  let s3=panel("3","Flebo in vena e attesa in poltrona");
+  s3+=`<rect x="118" y="48" width="12" height="58" rx="5" style="fill:${mx(INK,22)};stroke:${mx(INK,50)};stroke-width:1"/><rect x="118" y="96" width="78" height="10" rx="4" style="fill:${mx(INK,22)};stroke:${mx(INK,50)};stroke-width:1"/>`;
+  s3+=`<circle cx="150" cy="48" r="10" style="fill:${mx(A,22)};stroke:${mx(A,60,INK)};stroke-width:1"/><ellipse cx="150" cy="76" rx="18" ry="20" style="fill:${mx(A,22)};stroke:${mx(A,60,INK)};stroke-width:1"/>`;
+  s3+=`<rect x="180" y="86" width="60" height="5" rx="2.5" style="fill:${mx(INK,35)}"/>`;
+  s3+=`<path d="M162 68L188 80L226 80" style="fill:none;stroke:${mx(A,60,INK)};stroke-width:7;stroke-linecap:round;stroke-linejoin:round"/>`;
+  s3+=`<path d="M272 34V106M262 106H282" style="fill:none;stroke:${mx(INK,60)};stroke-width:1.6;stroke-linecap:round"/>`;
+  s3+=`<rect x="258" y="34" width="28" height="30" rx="6" style="fill:${mx(CD,22)};stroke:${mx(INK,60)};stroke-width:1.2"/><rect x="261" y="46" width="22" height="15" rx="3" style="fill:${mx(CD,50)}"/>`;
+  s3+=`<path d="M272 64V80H232" style="fill:none;stroke:${mx(INK,70)};stroke-width:1.6;stroke-linecap:round"/>`;
+  s3+=`<circle class="ans" cx="262" cy="80" r="2.6" style="fill:${CD}"/><circle class="ans s2" cx="248" cy="80" r="2.6" style="fill:${CD}"/><circle class="ans s3" cx="234" cy="80" r="2.6" style="fill:${CD}"/>`;
+  s3+=tx(296,84,["flebo","in vena"],{fs:11});
+  s3+=pill(208,108,["il paziente va tenuto calmo","e al caldo secondo protocollo"],"middle");
+  o+=G(P[2],s3);
+
+  /* ================= 4. scanner PET ================= */
+  let s4=panel("4","Scanner PET: due fotoni opposti");
+  s4+=`<circle cx="140" cy="82" r="46" style="fill:${mx(S,12)};stroke:${mx(INK,55)};stroke-width:1.5"/><circle cx="140" cy="82" r="34" style="fill:var(--paper);stroke:${mx(INK,30)};stroke-width:1"/>`;
+  s4+=`<path d="M140 82H96M140 82H184" style="fill:none;stroke:${mx(A,55)};stroke-width:1.2;stroke-dasharray:3 3"/>`;
+  s4+=`<path class="ans" d="M140 82H96" style="fill:none;stroke:${A};stroke-width:2.6;stroke-linecap:round"/><path class="ans s2" d="M140 82H184" style="fill:none;stroke:${A};stroke-width:2.6;stroke-linecap:round"/>`;
+  s4+=`<circle cx="96" cy="82" r="4" style="fill:${S}"/><circle cx="184" cy="82" r="4" style="fill:${S}"/>`;
+  s4+=`<circle cx="140" cy="82" r="4" style="fill:${A};stroke:${mx(A,70,INK)};stroke-width:1"/>`;
+  s4+=pill(204,52,["Un positrone si annienta","con un elettrone:","due fotoni opposti"],"start");
+  o+=G(P[3],s4);
+
+  /* ================= emivita fisica ================= */
+  let sv=`<rect x="40" y="0" width="336" height="196" rx="16" style="fill:${mx(S,5)};stroke:${mx(INK,18)};stroke-width:1"/>`;
+  sv+=tx(44,22,"Emivita fisica",{b:1,fs:13});
+  sv+=tx(44,40,"Scala lineare: la barra intera vale 110 minuti",{fs:11});
+  const R=[["15O",2,"2 min"],["13N",10,"10 min"],["11C",20.4,"20,4 min"],["18F-FDG",110,"110 min"]];
+  R.forEach((r,i)=>{const yc=62+i*24,w=r[1]*200/110;
+    sv+=`<rect x="112" y="${yc-6}" width="200" height="12" rx="3" style="fill:${mx(INK,8)}"/>`;
+    sv+=`<rect x="112" y="${yc-6}" width="${w.toFixed(1)}" height="12" rx="3" style="fill:${i===3?S:mx(INK,40)}"/>`;
+    sv+=tx(44,yc+4,r[0],{b:1,fs:11.5});
+    sv+=tx((112+w+8).toFixed(1),yc+4,r[2],{fs:11});
+  });
+  sv+=tx(44,160,["solo il 18F-FDG si trasporta da un ciclotrone","esterno; gli altri devono essere prodotti nello","stesso centro"],{fs:11});
+  o+=G(630,sv);
+
+  return `<svg viewBox="0 0 380 834" role="img" aria-label="Percorso del radiofarmaco PET-FDG in quattro scene: ciclotrone che produce il 18F, trasporto in contenitore schermato, flebo in vena con paziente in poltrona, scanner PET che rileva due fotoni opposti. In basso, la emivita fisica di 15O, 13N, 11C e 18F su scala lineare.">${o}</svg>`;
+})()},
+{id:"fig-brachiterapia-tipi",wide:1,t:"Brachiterapia: LDR, HDR e PDR a confronto",c:"Tre modi di dare la brachiterapia. (1) LDR: semi permanenti restano nella prostata e perdono attività nel tempo; per questo dopo l'impianto servono istruzioni scritte. (2) HDR: una sorgente di iridio-192 esce dall'apparecchio lungo un applicatore, si ferma nelle posizioni programmate e rientra; in reparto il paziente non è radioattivo. (3) PDR: la stessa scena, ma la sorgente esce a impulsi. Nella parte bassa, le istruzioni dopo un impianto permanente.",enc:["brachiterapia","radioterapia"],gl:["Brachiterapia HDR","Brachiterapia","Emivita fisica"],st:/braquiter|brachi|HDR|LDR|PDR|sorgent/i,svg:(()=>{
+  const E=FT.e;
+  const S="var(--scrub)",A="var(--amber)",V="var(--vital)",INK="var(--ink)",GR="var(--ok)";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  /* testo: righe, x, y prima riga; o.a ancora, o.b grassetto, o.fs dimensione (>= 11), o.h alone */
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);const lh=o.lh||14;
+    return `<text class="ft${o.b?" fb":""}${o.h?" halo":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:${o.fs||12}px">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?lh:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  /* riquadro di testo con righe centrate */
+  const pill=(cx,y,lines,o={})=>{lines=[].concat(lines);const w=o.w||Math.max(...lines.map(s=>s.length))*6.1+18,h=lines.length*14+8,x0=cx-w/2;
+    return `<rect x="${x0.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="${h}" rx="9" style="fill:var(--paper);stroke:${mx(INK,35)};stroke-width:1"/>`+tx(cx.toFixed(1),y+15,lines,{a:"middle",b:o.b})};
+  const ld=(d)=>`<path d="${d}" style="fill:none;stroke:${mx(INK,45)};stroke-width:1;stroke-linecap:round"/>`;
+  const panel=(y,h,n,title)=>`<rect x="4" y="${y}" width="372" height="${h}" rx="16" style="fill:${mx(S,5)};stroke:${mx(INK,18)};stroke-width:1"/><circle cx="24" cy="${y+22}" r="10" style="fill:${mx(S,16)};stroke:${S};stroke-width:1.2"/>`+tx(24,y+26.5,n,{a:"middle",b:1,fs:12})+tx(40,y+27,title,{b:1,fs:13});
+  let o="";
+
+  /* ===== 1. LDR: sezione di prostata con semi fissi ===== */
+  const y1=6;
+  o+=panel(y1,176,"1","LDR: bassa intensità, impianto permanente");
+  o+=`<ellipse cx="120" cy="94" rx="70" ry="50" style="fill:${mx(INK,7)};stroke:${mx(INK,50)};stroke-width:1.5"/>`;
+  const seeds=[[92,70,20],[118,64,-30],[146,72,60],[106,88,80],[134,90,-10],[84,100,40],[160,100,-60],[100,114,10],[128,116,70],[152,120,-20],[74,124,-50],[118,134,30],[140,132,-35],[104,104,-70],[142,104,15],[124,80,50]];
+  seeds.forEach(([x,y,a])=>{o+=`<rect x="${x-1.7}" y="${y-4}" width="3.4" height="8" rx="1.4" transform="rotate(${a} ${x} ${y})" style="fill:${A};stroke:${mx(A,60,INK)};stroke-width:.6"/>`;});
+  o+=tx(200,146,"sezione di prostata",{fs:12});
+  o+=ld("M190 96H216")+pill(291,62,["impianto permanente:","semi di 125I o 103Pd,","restano nel corpo"],{w:146});
+  o+=pill(190,156,"125I: emivita circa 60 giorni",{b:1});
+
+  /* ===== 2 e 3. HDR e PDR: stessa scena ===== */
+  const SX=100,TX=290,XS=[206,224,242,260,276,290];
+  const scene=(y0)=>{
+    const Yc=y0+92;let s="";
+    /* applicatore, tumore, braccio, apparecchio */
+    s+=`<path d="M${SX} ${Yc}H${TX}" style="fill:none;stroke:${mx(INK,50)};stroke-width:3.4;stroke-linecap:round"/>`;
+    s+=`<ellipse cx="250" cy="${Yc}" rx="52" ry="32" style="fill:${mx(V,13)};stroke:${mx(V,60,INK)};stroke-width:1.4"/>`;
+    s+=`<path d="M60 ${y0+62}V${y0+50}H132V${Yc-8}" style="fill:none;stroke:${mx(INK,40)};stroke-width:5;stroke-linejoin:round"/>`;
+    s+=`<rect x="125" y="${Yc-8}" width="14" height="16" rx="2" style="fill:${mx(INK,40)};stroke:${mx(INK,60)};stroke-width:1"/>`;
+    return s;
+  };
+  const device=(y0)=>{const Yc=y0+92;return `<rect x="20" y="${y0+62}" width="80" height="60" rx="6" style="fill:${mx(INK,14)};stroke:${mx(INK,55)};stroke-width:1.4"/><rect x="26" y="${y0+70}" width="22" height="44" rx="3" style="fill:${mx(INK,12)};stroke:${mx(INK,35)};stroke-width:1"/>`};
+  /* posizioni programmate: anelli fissi, e sosta illuminata a turno (vf) */
+  const dwellRings=(Yc)=>XS.map(x=>`<circle cx="${x}" cy="${Yc}" r="4" style="fill:var(--paper);stroke:${mx(INK,55)};stroke-width:1.1"/>`).join("");
+  const dwellHi=(Yc)=>XS.map((x,i)=>`<circle class="vf k${i+1}" cx="${x}" cy="${Yc}" r="8" style="fill:${mx(A,40)};stroke:${A};stroke-width:1.4"/>`).join("");
+  const pLen=380;const pt=x=>((x-SX)/pLen).toFixed(4);
+  /* sorgente HDR: 15 s, esce, sosta in sei posizioni, rientra */
+  const hdrT=[0,0.5,2.0,3.0,4.5,5.5,7.0,8.0,9.5,10.5,12.0,13.0,14.0,14.9,15];
+  const hdrP=[0,XS[0],XS[0],XS[1],XS[1],XS[2],XS[2],XS[3],XS[3],XS[4],XS[4],XS[5],XS[5],SX,SX].map((x,i)=>i===0||i>=13?0:(x-SX)/pLen);
+  const hdrTimes=hdrT.map(t=>(t/15).toFixed(4)).join(";"),hdrPts=hdrP.map(p=>(+p).toFixed(4)).join(";");
+  const motionPath=(Yc)=>`M${SX} ${Yc}H${TX}H${SX}`;
+  /* sorgente PDR: 7,5 s, tre impulsi: esce, sta un po' e rientra */
+  const pdrT=[],pdrP=[];[0,2.5,5].forEach(s=>{pdrT.push(s,s+0.5,s+1.6,s+2.1);pdrP.push(0,0.5,0.5,0);});pdrT.push(7.5);pdrP.push(0);
+  const pdrTimes=pdrT.map(t=>(t/7.5).toFixed(4)).join(";"),pdrPts=pdrP.join(";");
+
+  /* --- pannello 2: HDR --- */
+  const y2=190,Y2=y2+92;
+  o+=panel(y2,200,"2","HDR: alta intensità, la sorgente si muove");
+  o+=scene(y2)+dwellRings(Y2)+dwellHi(Y2);
+  o+=`<circle class="anm" r="5" style="fill:${A};stroke:${mx(A,60,INK)};stroke-width:1"><animateMotion dur="15s" repeatCount="indefinite" calcMode="linear" keyTimes="${hdrTimes}" keyPoints="${hdrPts}" path="${motionPath(Y2)}"/></circle>`;
+  o+=device(y2);
+  o+=tx(60,y2+134,"apparecchio",{a:"middle",fs:12})+tx(250,Y2+54,"tumore",{a:"middle",fs:12})+tx(128,Y2+24,"applicatore",{fs:12});
+  o+=pill(340,y2+44,["sorgente","192Ir"],{});
+  o+=pill(110,y2+152,["il paziente in reparto","non ha sorgenti radioattive"],{b:1});
+  o+=pill(292,y2+152,["192Ir: emivita","circa 74 giorni"],{});
+
+  /* --- pannello 3: PDR --- */
+  const y3=398,Y3=y3+92;
+  o+=panel(y3,200,"3","PDR: a impulsi, come l'HDR");
+  o+=scene(y3)+dwellRings(Y3);
+  o+=`<ellipse class="ans" cx="250" cy="${Y3}" rx="62" ry="40" style="fill:none;stroke:${A};stroke-width:2;stroke-dasharray:4 3"/><ellipse class="ans s2" cx="250" cy="${Y3}" rx="62" ry="40" style="fill:none;stroke:${A};stroke-width:2;stroke-dasharray:4 3"/><ellipse class="ans s3" cx="250" cy="${Y3}" rx="62" ry="40" style="fill:none;stroke:${A};stroke-width:2;stroke-dasharray:4 3"/>`;
+  o+=`<circle class="anm" r="5" style="fill:${A};stroke:${mx(A,60,INK)};stroke-width:1"><animateMotion dur="7.5s" repeatCount="indefinite" calcMode="linear" keyTimes="${pdrTimes}" keyPoints="${pdrPts}" path="${motionPath(Y3)}"/></circle>`;
+  o+=device(y3);
+  o+=tx(60,y3+134,"apparecchio",{a:"middle",fs:12})+tx(250,Y3+54,"tumore",{a:"middle",fs:12})+tx(128,Y3+24,"applicatore",{fs:12});
+  o+=pill(340,y3+44,["sorgente","192Ir"],{});
+  o+=pill(190,y3+160,"sorgente circa dieci volte meno attiva dell'HDR",{b:1});
+
+  /* ===== istruzioni dopo impianto permanente ===== */
+  const yf=606;
+  o+=`<rect x="4" y="${yf}" width="372" height="154" rx="16" style="fill:${mx(S,5)};stroke:${mx(INK,18)};stroke-width:1"/>`;
+  o+=tx(20,yf+24,"Istruzioni dopo impianto permanente",{b:1,fs:13});
+  const C=[74,190,306],cy=yf+62;
+  /* icona 1: pinze, con l'invito a non toccare i semi */
+  const c1=C[0];
+  o+=`<path d="M${c1} ${cy-16}L${c1-10} ${cy+14}M${c1} ${cy-16}L${c1+10} ${cy+14}" style="fill:none;stroke:${mx(INK,70)};stroke-width:2.4;stroke-linecap:round"/>`;
+  o+=`<rect x="${c1-4}" y="${cy-20}" width="8" height="6" rx="2" style="fill:${mx(INK,55)}"/>`;
+  o+=`<rect x="${c1-9}" y="${cy+18}" width="18" height="5" rx="2.5" style="fill:${A}"/>`;
+  o+=tx(c1,yf+112,["pinze:","non toccare i semi"],{a:"middle",fs:11.5,lh:13});
+  /* icona 2: distanza di 1 metro e calendario */
+  const c2=C[1];
+  o+=`<circle cx="${c2-26}" cy="${cy-14}" r="5" style="fill:${mx(INK,60)}"/><rect x="${c2-31}" y="${cy-7}" width="10" height="20" rx="4" style="fill:${mx(INK,60)}"/>`;
+  o+=`<path d="M${c2-14} ${cy+2}H${c2+12}" style="fill:none;stroke:${mx(INK,70)};stroke-width:1.4"/><path class="fh" d="M${c2-14} ${cy+2}L${c2-9} ${cy-1.5}L${c2-9} ${cy+5.5}Z"/><path class="fh" d="M${c2+12} ${cy+2}L${c2+7} ${cy-1.5}L${c2+7} ${cy+5.5}Z"/>`;
+  o+=tx(c2-1,cy-6,"1 m",{a:"middle",b:1,fs:11.5});
+  o+=`<rect x="${c2+20}" y="${cy-12}" width="20" height="24" rx="2.5" style="fill:var(--paper);stroke:${mx(INK,65)};stroke-width:1.2"/><rect x="${c2+20}" y="${cy-12}" width="20" height="6" rx="2" style="fill:${mx(INK,50)}"/>`;
+  o+=`<rect x="${c2+23}" y="${cy}" width="4" height="4" style="fill:${mx(INK,45)}"/><rect x="${c2+29}" y="${cy}" width="4" height="4" style="fill:${mx(INK,45)}"/><rect x="${c2+23}" y="${cy+6}" width="4" height="4" style="fill:${mx(INK,45)}"/>`;
+  o+=tx(c2,yf+112,["1 metro di distanza","per circa 60 giorni"],{a:"middle",fs:11.5,lh:13});
+  /* icona 3: adulto seduto con bambino sulle ginocchia, divieto */
+  const c3=C[2];
+  o+=`<circle cx="${c3-18}" cy="${cy-18}" r="6" style="fill:${mx(INK,60)}"/><rect x="${c3-24}" y="${cy-11}" width="12" height="22" rx="3" style="fill:${mx(INK,60)}"/>`;
+  o+=`<rect x="${c3-24}" y="${cy+9}" width="32" height="6" rx="3" style="fill:${mx(INK,60)}"/><rect x="${c3+4}" y="${cy+11}" width="6" height="15" rx="3" style="fill:${mx(INK,60)}"/>`;
+  o+=`<circle cx="${c3-6}" cy="${cy-6}" r="4.5" style="fill:${mx(GR,55)}"/><rect x="${c3-10}" y="${cy-1}" width="8" height="9" rx="2.5" style="fill:${mx(GR,55)}"/>`;
+  o+=`<circle cx="${c3+22}" cy="${cy-14}" r="8" style="fill:none;stroke:${V};stroke-width:2"/><path d="M${c3+16.3} ${cy-20.3}L${c3+27.7} ${cy-7.7}" style="stroke:${V};stroke-width:2"/>`;
+  o+=tx(c3,yf+112,["bambini: non","seduti a lungo","sulle ginocchia"],{a:"middle",fs:11.5,lh:13});
+  return `<svg viewBox="0 0 380 768" role="img" aria-label="Tre modi di brachiterapia. LDR: semi permanenti distribuiti nella prostata. HDR: una sorgente esce da un apparecchio lungo un applicatore, si ferma in sei posizioni e rientra. PDR: la stessa scena a impulsi. In basso le istruzioni dopo impianto permanente: pinze, un metro di distanza per circa 60 giorni, niente bambini seduti a lungo sulle ginocchia.">${o}</svg>`;
+})()},
+{id:"fig-radioprotezione-principi",wide:1,t:"Radioprotezione: i tre principi e ALARA",c:"Tavola originale con quattro pannelli. Tempo: meno tempo vicino alla sorgente. Distanza: allontanarsi riduce molto la dose, che cala con l'inverso del quadrato della distanza. Schermo: piombo, cemento e grembiule fermano i raggi. ALARA: dose tanto bassa quanto ragionevolmente ottenibile; limite di legge per il pubblico: 1 mSv all'anno.",enc:["radioprotezione"],gl:["ALARA","Dosimetro personale"],st:/radioprot|alara|dose|schermo|distanza/i,svg:(()=>{
+  const E=FT.e;
+  const S="var(--scrub)",A="var(--amber)",V="var(--vital)",INK="var(--ink)",GR="var(--ok)";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  const f1=n=>(Math.round(n*10)/10);
+  /* testo: righe, x, y della prima riga; a = start|middle|end; b = grassetto */
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);const lh=14;
+    return `<text class="ft${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?lh:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  /* linea o tracciato */
+  const ln=(d,st)=>`<path class="fl" d="${d}"${st?` style="${st}"`:""}/>`;
+  /* pannello numerato */
+  const panel=(y,h,n,title)=>`<rect x="4" y="${y}" width="372" height="${h}" rx="16" style="fill:${mx(S,5)};stroke:${mx(INK,18)};stroke-width:1"/><circle cx="24" cy="${y+22}" r="10" style="fill:${mx(S,16)};stroke:${S};stroke-width:1.2"/>`+tx(24,y+26.5,n,{a:"middle",b:1})+tx(40,y+27,title,{b:1});
+  /* contorno che si accende a turno (classe ans) */
+  const hi=(y,h,cls)=>`<g class="ans${cls?" "+cls:""}"><rect x="4" y="${y}" width="372" height="${h}" rx="16" style="fill:none;stroke:${S};stroke-width:2.6"/></g>`;
+  /* persona stilizzata: cx, piedi a fy, altezza h */
+  const person=(cx,fy,h)=>{const r=h*0.14,hc=fy-h+r,sh=fy-h*0.7,hip=fy-h*0.38;
+    return `<circle cx="${cx}" cy="${f1(hc)}" r="${f1(r)}" class="fbx"/>`+
+      `<path class="fl" d="M${cx} ${f1(hc+r)}V${f1(hip)}M${f1(cx-h*0.2)} ${f1(sh)}H${f1(cx+h*0.2)}M${f1(cx-h*0.2)} ${f1(sh)}L${f1(cx-h*0.26)} ${f1(sh+h*0.3)}M${f1(cx+h*0.2)} ${f1(sh)}L${f1(cx+h*0.26)} ${f1(sh+h*0.3)}M${cx} ${f1(hip)}L${f1(cx-h*0.14)} ${fy}M${cx} ${f1(hip)}L${f1(cx+h*0.14)} ${fy}"/>`;};
+  /* etichetta in riquadro: lines[0] in grassetto se bold1 */
+  const box=(x,y,w,lines,k,o={})=>{lines=[].concat(lines);const h=lines.length*14+12;
+    return `<rect class="fbx${k?" k-"+k:""}" x="${x}" y="${y}" width="${w}" height="${h}" rx="10"/>`+
+      lines.map((t,i)=>`<text class="ft${(o.b&&i===0)?" fb":""}" x="${x+w/2}" y="${y+17+i*14}" text-anchor="middle">${E(t)}</text>`).join("");};
+
+  let o="";
+  /* ================= 1. TEMPO ================= */
+  const Y1=6,H1=160,F1=Y1+106;
+  o+=panel(Y1,H1,"1","Tempo");
+  const cx=70,cy=Y1+90;
+  o+=`<circle cx="${cx}" cy="${cy}" r="26" class="fbx"/>`;
+  [0,3,6,9].forEach(k=>{const a=k*Math.PI/6;o+=ln(`M${f1(cx+21*Math.sin(a))} ${f1(cy-21*Math.cos(a))}L${f1(cx+24*Math.sin(a))} ${f1(cy-24*Math.cos(a))}`);});
+  const hand=(deg,L,w)=>{const a=deg*Math.PI/180;return `<path class="fl" d="M${cx} ${cy}L${f1(cx+L*Math.sin(a))} ${f1(cy-L*Math.cos(a))}" style="stroke-width:${w}"/>`;};
+  o+=hand(-60,14,2.4)+hand(60,19,1.6)+`<circle cx="${cx}" cy="${cy}" r="2.5" style="fill:${INK}"/>`;
+  o+=ln(`M150 ${F1}H360`,`stroke:${mx(INK,30)}`);
+  o+=`<rect x="236" y="${Y1+66}" width="20" height="30" rx="3" style="fill:${mx(INK,40)};stroke:${mx(INK,60)};stroke-width:1.2"/>`;
+  o+=`<g class="anp"><circle cx="246" cy="${Y1+84}" r="4.5" style="fill:${A};stroke:${mx(A,70,INK)};stroke-width:1"/></g>`;
+  o+=person(190,F1,46)+person(320,F1-6,34);
+  o+=`<rect x="${190-3.5}" y="${f1(F1-46*0.7+4)}" width="7" height="8" rx="1.5" style="fill:${A};stroke:${mx(A,70,INK)};stroke-width:1"/>`;
+  o+=tx(190,Y1+122,"vicina",{a:"middle"})+tx(320,Y1+116,"lontana",{a:"middle"})+tx(246,Y1+122,"sorgente",{a:"middle"});
+  o+=box(30,Y1+130,320,"meno tempo vicino alla sorgente","warn",{b:1});
+  o+=hi(Y1,H1);
+
+  /* ================= 2. DISTANZA ================= */
+  const Y2=Y1+H1+8,H2=164,Q=Y2+62;
+  o+=panel(Y2,H2,"2","Distanza");
+  /* cerchi: fissi (base) e che si allargano dalla sorgente */
+  [10,20,30].forEach(r=>{o+=`<circle cx="72" cy="${Q}" r="${r}" style="fill:none;stroke:${mx(A,35)};stroke-width:1;stroke-dasharray:3 3"/>`;});
+  [0,1,2].forEach(i=>{o+=`<circle cx="72" cy="${Q}" r="4" style="fill:none;stroke:${A};stroke-width:1.5"><animate attributeName="r" values="4;30" dur="3s" begin="${-i}s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="3s" begin="${-i}s" repeatCount="indefinite"/></circle>`;});
+  /* dose: cono che si fa più sottile con la distanza (1 m, 2 m, 4 m) */
+  o+=`<path d="M80 ${Q-24}L132 ${Q-24}L192 ${Q-6}L312 ${f1(Q-1.5)}L340 ${Q-1}L340 ${Q+1}L312 ${f1(Q+1.5)}L192 ${Q+6}L132 ${Q+24}L80 ${Q+24}Z" style="fill:${A};fill-opacity:.35;stroke:none"/>`;
+  o+=`<path class="fl" d="M76 ${Q}L344 ${Q}"/><path class="fh" d="M346 ${Q}L337 ${Q-3.5}L337 ${Q+3.5}Z"/>`;
+  [[132,"1 m"],[192,"2 m"],[312,"4 m"]].forEach(([x,t])=>{o+=ln(`M${x} ${Q-4}V${Q+4}`)+tx(x,Y2+102,t,{a:"middle"});});
+  o+=`<g class="anp"><circle cx="72" cy="${Q}" r="4.5" style="fill:${A};stroke:${mx(A,70,INK)};stroke-width:1"/></g>`;
+  o+=tx(72,Y2+102,"sorgente",{a:"middle"});
+  o+=box(20,Y2+118,340,["allontanarsi riduce molto la dose:","la dose cala con l'inverso del quadrato della distanza"],"info",{b:1});
+  o+=hi(Y2,H2,"s2");
+
+  /* ================= 3. SCHERMO ================= */
+  const Y3=Y2+H2+8,H3=200,F3=Y3+146;
+  o+=panel(Y3,H3,"3","Schermo");
+  o+=`<rect x="196" y="${Y3+60}" width="12" height="86" style="fill:${mx(INK,72)};stroke:${mx(INK,85)};stroke-width:1"/>`;
+  o+=`<rect x="208" y="${Y3+76}" width="34" height="70" style="fill:${mx(INK,22)};stroke:${mx(INK,45)};stroke-width:1"/>`;
+  o+=tx(202,Y3+52,"piombo",{a:"middle"})+tx(258,Y3+68,"cemento",{a:"middle"});
+  o+=ln(`M170 ${F3}H360`,`stroke:${mx(INK,30)}`);
+  [-32,-16,0,16,32].forEach(d=>{o+=`<path d="M56 ${Y3+104}L194 ${Y3+104+d}" style="fill:none;stroke:${A};stroke-width:1.3;stroke-linecap:round"/>`;});
+  o+=`<g class="anp"><circle cx="46" cy="${Y3+104}" r="5" style="fill:${A};stroke:${mx(A,70,INK)};stroke-width:1"/></g>`;
+  o+=person(318,F3,46);
+  o+=`<rect x="309" y="${Y3+116}" width="18" height="22" rx="2" style="fill:${A};fill-opacity:.5;stroke:${mx(A,70,INK)};stroke-width:1"/>`;
+  o+=tx(318,Y3+166,"grembiule",{a:"middle"});
+  o+=`<rect class="fbx k-info" x="20" y="${Y3+174}" width="340" height="22" rx="10"/>`+tx(190,Y3+189,"piombo, cemento e grembiule fermano i raggi",{a:"middle",b:1});
+  o+=hi(Y3,H3,"s3");
+
+  /* ================= 4. ALARA ================= */
+  const Y4=Y3+H3+8,H4=150;
+  o+=panel(Y4,H4,"4","ALARA");
+  o+=tx(190,Y4+44,"dose tanto bassa quanto ragionevolmente ottenibile",{a:"middle",b:1});
+  const bx=28,bw=324,bY=Y4+72,bH=18;
+  o+=`<rect x="${bx}" y="${bY}" width="${f1(bw*0.6)}" height="${bH}" style="fill:${mx(GR,55)}"/>`;
+  o+=`<rect x="${f1(bx+bw*0.6)}" y="${bY}" width="${f1(bw*0.2)}" height="${bH}" style="fill:${mx(A,60)}"/>`;
+  o+=`<rect x="${f1(bx+bw*0.8)}" y="${bY}" width="${f1(bw*0.2)}" height="${bH}" style="fill:${mx(V,55)}"/>`;
+  o+=`<rect x="${bx}" y="${bY}" width="${bw}" height="${bH}" rx="4" style="fill:none;stroke:${mx(INK,45)};stroke-width:1"/>`;
+  const LX=f1(bx+bw*0.8);
+  o+=`<path class="dash" d="M${LX} ${bY-8}V${bY+bH+8}" style="fill:none"/>`;
+  o+=tx(LX,bY-12,"limite",{a:"middle"});
+  const MX=252;
+  o+=`<path class="fh" d="M${MX} ${bY+bH+3}L${MX-6} ${bY+bH+11}L${MX+6} ${bY+bH+11}Z"/>`;
+  o+=tx(MX,bY+bH+25,"dose ALARA",{a:"middle"});
+  o+=box(30,Y4+120,320,"limite di legge per il pubblico: 1 mSv all'anno","warn");
+
+  const VH=Y4+H4+6;
+  return `<svg viewBox="0 0 380 ${VH}" role="img" aria-label="Radioprotezione: i tre principi e ALARA, in quattro pannelli. 1 Tempo: un orologio e due persone, una lontana e una vicina a una sorgente; meno tempo vicino alla sorgente. 2 Distanza: una sorgente con cerchi che si allargano; una scala con 1 metro, 2 metri e 4 metri e la dose come un cono che si assottiglia; allontanarsi riduce molto la dose, che cala con l'inverso del quadrato della distanza. 3 Schermo: piombo e cemento fermano i raggi; una persona dietro la barriera indossa un grembiule. 4 ALARA: una scala con il marcatore sotto il limite, dose tanto bassa quanto ragionevolmente ottenibile; limite di legge per il pubblico: 1 mSv all'anno.">${o}</svg>`;
+ })()},
+{id:"fig-radiodiagnostica-dosi",wide:1,t:"Dose efficace di alcuni esami: quanto pesa ciascuno",c:"Dosi tipiche; la dose dipende dal protocollo: una TC del torace può essere molto più bassa. Barre in scala lineare (ogni tacca 5 mSv): le radiografie del torace e del cranio sono troppo piccole per essere disegnate. Per le TC, la serie di fette è la ragione della dose più alta. I tempi di radiazione naturale di fondo (3 giorni, 11 giorni, 7 mesi) sono dato mio da verificare; per la pelvi il tempo non è indicato nel testo.",enc:["dosi-radiodiagnostica"],gl:["Dose efficace"],st:/radiodiagn|dose|TC|raggi|mSv/i,svg:(()=>{
+  const INK="var(--ink)",SC="var(--scrub)",AM="var(--amber)";
+  const BODY="color-mix(in srgb,var(--ink) 9%,var(--paper))";
+  const E=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+  const bs=`fill:${BODY};stroke:${INK};stroke-opacity:.45;stroke-width:1`;
+  const os=`fill:${SC};fill-opacity:.55;stroke:${SC};stroke-width:1`;
+  const ring=`fill:none;stroke:${INK};stroke-opacity:.55;stroke-width:1;stroke-dasharray:3 2.5`;
+  const tx=(x,y,s,o={})=>`<text class="ft${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}"${o.s?' style="font-size:11px"':""}>${E(s)}</text>`;
+  const slice=(cls,y,x1,x2)=>`<path class="${cls}" d="M${x1} ${y}H${x2}" style="fill:none;stroke:${AM};stroke-width:2;stroke-linecap:round"/>`;
+  /* silhouette 56x50, origine in alto a sinistra del riquadro */
+  const torso=`<path d="M23 0H33V8H23Z" style="${bs}"/><path d="M15 9Q28 5 41 9Q48 11 50 16L52 50H4L6 16Q8 11 15 9Z" style="${bs}"/>`;
+  const lungs=`<path d="M14 18Q11 30 14 40Q19 44 24 40L25 20Q20 15 14 18Z" style="${os}"/><path d="M42 18Q45 30 42 40Q37 44 32 40L31 20Q36 15 42 18Z" style="${os}"/>`;
+  const pelvis=`<path d="M3 9Q12 2 22 12L27 30Q25 39 19 42Q11 43 6 35Q0 25 3 9Z" style="${os}"/><path d="M53 9Q44 2 34 12L29 30Q31 39 37 42Q45 43 50 35Q56 25 53 9Z" style="${os}"/><path d="M23 13H33L31 40H25Z" style="${bs}"/>`;
+  const silTorace=torso+lungs;
+  const silCranio=`<ellipse cx="28" cy="22" rx="17" ry="20" style="${bs}"/><rect x="22" y="40" width="12" height="10" rx="2" style="${bs}"/><ellipse cx="28" cy="20" rx="12.5" ry="15" style="fill:none;stroke:${SC};stroke-width:2.2"/>`;
+  let vert="";for(let i=0;i<9;i++){const y=(2+i*5.4).toFixed(1);vert+=i<4?`<rect x="23" y="${y}" width="10" height="4.2" rx="1.5" style="${bs}"/>`:`<rect x="19" y="${y}" width="18" height="4.2" rx="1.5" style="${os}"/>`}
+  const silColonna=vert;
+  const silPelvi=pelvis;
+  const silTcTorace=torso+lungs+`<ellipse cx="28" cy="26" rx="27" ry="24.5" style="${ring}"/>`+slice("ans",20,8,48)+slice("ans s2",30,6,50)+slice("ans s3",40,7,49);
+  const silTcBacino=pelvis+`<ellipse cx="28" cy="25" rx="27" ry="24" style="${ring}"/>`+slice("ans",17,6,50)+slice("ans s2",27,4,52)+slice("ans s3",37,6,50);
+  const row=(i,sil,name,dose,w,tick,bottom)=>{
+    const y0=34+i*70;
+    return `<rect class="vf k${i+1}" x="8" y="${y0}" width="364" height="64" rx="3" style="fill:color-mix(in srgb,var(--scrub) 16%,var(--paper));stroke:${SC};stroke-width:2"/>`
+      +`<rect x="8" y="${y0}" width="364" height="64" rx="3" style="fill:none;stroke:${INK};stroke-opacity:.22;stroke-width:1"/>`
+      +`<g transform="translate(14 ${y0+7})">${sil}</g>`
+      +tx(86,y0+18,name,{b:1})+tx(364,y0+18,dose,{a:"end",b:1})
+      +`<rect x="86" y="${y0+27}" width="240" height="12" rx="2" style="fill:${INK};fill-opacity:.08"/>`
+      +`<rect x="86" y="${y0+27}" width="${w.toFixed(2)}" height="12" rx="2" style="fill:${SC}"/>`
+      +(tick?`<path d="M86.8 ${y0+24}V${y0+42}" style="stroke:${INK};stroke-width:1.6"/>`+tx(94,y0+37,"troppo piccolo per la scala",{s:1}):"")
+      +(bottom?tx(86,y0+56,bottom,{s:1}):"");
+  };
+  let o=``+tx(14,22,"Dose efficace tipica per esame (mSv)",{b:1});
+  o+=row(0,silTorace,"Radiografia del torace","0,02 mSv",0.24,true,"tempo di radiazione naturale di fondo: 3 giorni");
+  o+=row(1,silCranio,"Radiografia del cranio","0,07 mSv",0.84,true,"tempo di radiazione naturale di fondo: 11 giorni");
+  o+=row(2,silColonna,"Radiografia della colonna lombare","1,3 mSv",15.6,false,"tempo di radiazione naturale di fondo: 7 mesi");
+  o+=row(3,silPelvi,"Radiografia della pelvi","0,7 mSv",8.4,false,"tempo di fondo: da verificare");
+  o+=row(4,silTcTorace,"TC del torace","circa 8 mSv",96,false,"TC: serie di fette, dose più alta");
+  o+=row(5,silTcBacino,"TC del bacino","circa 20 mSv",240,false,"TC: serie di fette, dose più alta");
+  const ax=`<path d="M86 464H326" style="stroke:${INK};stroke-opacity:.6;stroke-width:1"/>`
+    +[0,5,10,15,20].map(v=>`<path d="M${86+12*v} 464V468" style="stroke:${INK};stroke-opacity:.6;stroke-width:1"/>`+tx(86+12*v,481,String(v).replace(".",","),{a:"middle",s:1})).join("");
+  o+=ax+tx(86,498,"scala lineare, mSv",{s:1});
+  return `<svg viewBox="0 0 380 504" role="img" aria-label="Sei esami con silhouette e barre in scala: radiografia del torace 0,02 mSv, cranio 0,07, colonna lombare 1,3, pelvi 0,7, TC del torace circa 8, TC del bacino circa 20 mSv. Le radiografie del torace e del cranio sono troppo piccole per la scala.">${o}</svg>`;
+})()}
 ];
