@@ -1,0 +1,198 @@
+[
+ {
+  "id": "radioprotezione#p3",
+  "fonte": "D.Lgs. 101/2020 art. 146 c.1 e c.7 (sintesi di ricerca); Cattani 2006, PMID 16564593",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "1 mSv/anno pubblico e 20 mSv/anno lavoratori; valore gravidanza da verificare nella nota n."
+ },
+ {
+  "id": "radioprotezione#q2",
+  "fonte": "come radioprotezione#p3",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "Risposta corretta e unica."
+ },
+ {
+  "id": "medicina-nucleare#p3",
+  "fonte": "Fundamentos Vol. 6 righe 903-908; Packard 2025, PMID 40439626",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "18F emivita 109,7-110 min."
+ },
+ {
+  "id": "medicina-nucleare#p4",
+  "fonte": "Fundamentos Vol. 6 righe 903-904 e tabella",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "15O 2 min, 13N 10 min, 11C 20,4 min."
+ },
+ {
+  "id": "medicina-nucleare#q1",
+  "fonte": "Fundamentos Vol. 6 righe 906-908",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Spiegazione corretta: L'emivita del 18F."
+ },
+ {
+  "id": "medicina-nucleare#gl:Emivita fisica",
+  "fonte": "Fundamentos Vol. 6; Vol. 5 riga 596",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Valori confermati."
+ },
+ {
+  "id": "terapia-radiofarmaci#p1",
+  "fonte": "Fundamentos Vol. 6, Tabella 4",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Indicazioni confermate."
+ },
+ {
+  "id": "terapia-radiofarmaci#p2",
+  "fonte": "Fundamentos Vol. 6 righe 1110-1120",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Coerente col libro."
+ },
+ {
+  "id": "terapia-radiofarmaci#p3",
+  "fonte": "Fundamentos Vol. 6 riga 1111; ISS ISTISAN 25/14 (2025), sintesi",
+  "tipo": "linea-guida",
+  "stato": "da-verificare",
+  "nota": "Soglia di isolamento per 131I: 1000 MBq nel libro di riferimento (Vol. 6); la sintesi ISS ISTISAN 25/14 (2025) indica 600 MBq per la degenza protetta: da verificare nel testo integrale ISS e nel protocollo del servizio."
+ },
+ {
+  "id": "terapia-radiofarmaci#p4",
+  "fonte": "Taniguchi 2022, PMID 34996922; Markelewicz 2013, PMID 23797228",
+  "tipo": "studio",
+  "stato": "errore",
+  "nota": "Formulazione «ha ridotto i gamma» da correggere; testo poi corretto in «radiazione gamma misurata» (da ricontrollare)."
+ },
+ {
+  "id": "terapia-radiofarmaci#p5",
+  "fonte": "Markelewicz 2013, PMID 23797228; D.Lgs. 101/2020 Allegato XXV (sintesi)",
+  "tipo": "studio",
+  "stato": "da-verificare",
+  "nota": "Limite di 5 mSv citato dagli autori era la norma allora vigente; vincoli italiani per i confortatori nell'Allegato XXV, da verificare sul testo. Vincolo italiano per i confortatori (Allegato XXV): sintesi di ricerca, 3 mSv per trattamento per età 18-60 anni, da verificare."
+ },
+ {
+  "id": "terapia-radiofarmaci#q0",
+  "fonte": "Fundamentos Vol. 6 Tabella 4",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Risposta corretta e unica."
+ },
+ {
+  "id": "terapia-radiofarmaci#q1",
+  "fonte": "Fundamentos Vol. 6 righe 1110-1113",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Risposta corretta e unica."
+ },
+ {
+  "id": "terapia-radiofarmaci#q2",
+  "fonte": "Fundamentos Vol. 6 righe 1116-1119",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Risposta corretta e unica."
+ },
+ {
+  "id": "terapia-radiofarmaci#q3",
+  "fonte": "nessuna fonte numerica; pratica generica",
+  "tipo": "manuale",
+  "stato": "da-verificare",
+  "nota": "Lo smaltimento delle urine come rifiuto radioattivo dipende dalla norma italiana e dal protocollo: da verificare."
+ },
+ {
+  "id": "brachiterapia#p0",
+  "fonte": "Fundamentos Vol. 5 righe 562-567 e 639-642",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "LDR, HDR, PDR confermati."
+ },
+ {
+  "id": "brachiterapia#p1",
+  "fonte": "Fundamentos Vol. 5 righe 586-596 e 592/16542",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "137Cs oggi poco usato; semivite 125I e 192Ir confermate."
+ },
+ {
+  "id": "brachiterapia#p3",
+  "fonte": "Cattani 2006, PMID 16564593",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Dato di uno studio di un solo centro (Milano)."
+ },
+ {
+  "id": "brachiterapia#p4",
+  "fonte": "Hanada 2016, PMID 27180131",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Medie per i familiari."
+ },
+ {
+  "id": "brachiterapia#i1",
+  "fonte": "Fundamentos Vol. 5 righe 17593-17594 (ICRP 2006)",
+  "tipo": "linea-guida",
+  "stato": "da-verificare",
+  "nota": "Preservativo dopo l'impianto: ICRP 2006, riportato dal libro di riferimento (Vol. 5), 2 settimane o le prime 5 eiaculazioni; da verificare col protocollo italiano."
+ },
+ {
+  "id": "brachiterapia#i2",
+  "fonte": "Fundamentos Vol. 5 righe 17595-17600 (ICRP 2006)",
+  "tipo": "linea-guida",
+  "stato": "da-verificare",
+  "nota": "Cremazione dopo impianto permanente: ICRP 2006 la ammette dopo un anno, salvo estrazione della prostata o precauzioni; norma italiana da verificare."
+ },
+ {
+  "id": "brachiterapia#q0",
+  "fonte": "Fundamentos Vol. 5 righe 639-643 e 9920-9923",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Risposta corretta e unica."
+ },
+ {
+  "id": "brachiterapia#q1",
+  "fonte": "Fundamentos Vol. 5 righe 17588-17594 (ICRP 2006)",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Risposta corretta e unica."
+ },
+ {
+  "id": "brachiterapia#gl:Brachiterapia HDR",
+  "fonte": "Fundamentos Vol. 5 righe 565-567",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Definizione corretta."
+ },
+ {
+  "id": "dosi-radiodiagnostica#p1",
+  "fonte": "Fundamentos Vol. 2 Anexo 10.1 p. 334 (tabella)",
+  "tipo": "manuale",
+  "stato": "errore",
+  "nota": "Numeri confermati; articolo «il colonna lombare» corretto in «la colonna lombare» (da ricontrollare)."
+ },
+ {
+  "id": "dosi-radiodiagnostica#p2",
+  "fonte": "Fundamentos Vol. 2 righe 14557, 14559, 14812",
+  "tipo": "manuale",
+  "stato": "da-verificare",
+  "nota": "TC di addome o pelvi: la tabella di riferimento (Vol. 2, p. 334) dà 10 mSv, il testo circa 20 mSv per la pelvi: da verificare con fonte ufficiale (ISS o UNSCEAR) e con i protocolli italiani."
+ },
+ {
+  "id": "dosi-radiodiagnostica#p3",
+  "fonte": "Wang 2015, AJR, PMID 25794063",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Protocollo di screening per enfisema."
+ },
+ {
+  "id": "dosi-radiodiagnostica#q0",
+  "fonte": "Fundamentos Vol. 2 Anexo 10.1 p. 334",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Risposta corretta e unica."
+ }
+]

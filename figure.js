@@ -4381,7 +4381,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   const H=y5+80;
   return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="Radioterapia: tre studi. 1, seno, FAST-Forward: 15 sedute da 40 Gy in tre settimane contro 5 sedute da 26 Gy in una settimana; recidiva locale a 5 anni dopo 40 Gy 2,1 per cento, 26 Gy non inferiore. 2, prostata, CHHiP: 74 Gy in 37 frazioni 88,3 per cento, 60 Gy in 20 frazioni 90,6 per cento, 57 Gy in 19 frazioni 85,9 per cento senza fallimento a 5 anni, 57 Gy non dimostrato non inferiore. 3, SABR-COMET, fase 2, 99 pazienti con 1-5 metastasi: sopravvivenza a 8 anni 27,2 per cento con SABR più cura standard contro 13,6 per cento con la sola cura standard; tossicità di grado 2 o più 30,3 per cento con SABR contro 9,1 per cento con la sola cura standard. I numeri sono di singoli studi, non regole per il singolo paziente.">${o}</svg>`;
  })()},
-{id:"fig-radiofarmaci-infermiere",wide:1,t:"Radiofarmaci: il percorso dell'infermiere con il paziente in isolamento",c:"Tavola illustrata originale e schematica (non in scala), in tre scene dall'alto in basso. (1) Somministrazione: la dose arriva dal flacone schermato di piombo con una siringa, per bocca o per vena. (2) Isolamento: la stanza ha la porta chiusa e il cartello di zona controllata; chi entra indossa camice, guanti e dosimetro sul petto; le urine si raccolgono in un contenitore dedicato, con guanti. (3) Tre principi: tempo (poche visite brevi), distanza (allontanarsi dalla sorgente), schermo (grembiule di tungsteno). Insegna che l'infermiere riduce la propria dose con tre gesti: tempo, distanza, schermo. Numeri dalla voce: oltre 1000 MBq di 131I, ricovero con isolamento; circa in uno studio giapponese circa 0,12 mSv per sessione con 131I-MIBG; il grembiule di tungsteno attenua circa il 42% dei gamma con sorgente di 131I a 50 cm.",enc:["terapia-radiofarmaci","radioprotezione"],gl:["Radiofarmaco","ALARA"],st:/radiofarm|radioprotez|isolament/i,svg:(()=>{
+{id:"fig-radiofarmaci-infermiere",wide:1,t:"Radiofarmaci: il percorso dell'infermiere con il paziente in isolamento",c:"Tavola illustrata originale e schematica (non in scala), in tre scene dall'alto in basso. (1) Somministrazione: la dose arriva dal flacone schermato di piombo con una siringa, per bocca o per vena. (2) Isolamento: la stanza ha la porta chiusa e il cartello di zona controllata; chi entra indossa camice, guanti e dosimetro sul petto; le urine si raccolgono in un contenitore dedicato, con guanti. (3) Tre principi: tempo (poche visite brevi), distanza (allontanarsi dalla sorgente), schermo (grembiule di tungsteno). Insegna che l'infermiere riduce la propria dose con tre gesti: tempo, distanza, schermo. Numeri dalla voce: oltre 1000 MBq di 131I, ricovero con isolamento; circa in uno studio giapponese 0,12 mSv per sessione; in uno studio statunitense 0,44 mSv per trattamento; il grembiule di tungsteno attenua circa il 42% in meno di radiazione gamma misurata a 50 cm da 131I.",enc:["terapia-radiofarmaci","radioprotezione"],gl:["Radiofarmaco","ALARA"],st:/radiofarm|radioprotez|isolament/i,svg:(()=>{
   const E=FT.e;
   const S="var(--scrub)",A="var(--amber)",INK="var(--ink)",GR="var(--ok)";
   const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
@@ -4420,7 +4420,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=R(356,108,14,4,mx(INK,50),mx(INK,70));
   o+=pill(330,72,"Siringa","middle");
   /* banda */
-  o+=`<rect x="20" y="198" width="344" height="32" rx="10" style="fill:${mx(A,14)};stroke:${A};stroke-width:1.2"/>`+tx(192,218,"Oltre 1000 MBq di 131I: ricovero con isolamento",{a:"middle",b:1,fs:11});
+  o+=`<rect x="20" y="198" width="344" height="32" rx="10" style="fill:${mx(A,14)};stroke:${A};stroke-width:1.2"/>`+tx(192,218,"Oltre 1000 MBq di 131I: ricovero con isolamento, soglia da verificare nel protocollo",{a:"middle",b:1,fs:11});
 
   /* ============ 2. isolamento ============ */
   o+=panel(246,236,"2","Isolamento in stanza");
@@ -4478,13 +4478,13 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=`<path d="M298 538H322V566Q322 572 316 572H304Q298 572 298 566Z" style="fill:${mx(INK,40)};stroke:${mx(INK,80)};stroke-width:1.4;stroke-linejoin:round"/>`;
   o+=L("M302 538Q310 526 318 538",1.4)+L("M298 554H322",1.2);
   o+=tx(c3,592,"Schermo",{a:"middle",b:1,fs:12.5});
-  o+=tx(c3,608,["Grembiule di","tungsteno: circa","il 42% dei gamma"],{a:"middle"});
+  o+=tx(c3,608,["Grembiule di","tungsteno: circa","il 42% in meno di","radiazione gamma"],{a:"middle"});
   /* banda finale */
-  o+=`<rect x="20" y="654" width="344" height="30" rx="10" style="fill:${mx(A,14)};stroke:${A};stroke-width:1.2"/>`+tx(192,673,"Infermiere: circa in uno studio giapponese circa 0,12 mSv per sessione con 131I-MIBG",{a:"middle",b:1,fs:11});
+  o+=`<rect x="20" y="654" width="344" height="30" rx="10" style="fill:${mx(A,14)};stroke:${A};stroke-width:1.2"/>`+tx(192,673,"Infermiere: circa in uno studio giapponese 0,12 mSv per sessione; in uno studio statunitense 0,44 mSv per trattamento",{a:"middle",b:1,fs:11});
 
-  return `<svg viewBox="0 0 380 698" role="img" aria-label="Radiofarmaci, percorso dell'infermiere con 131I. 1 Somministrazione: il radiofarmaco esce dal flacone schermato di piombo con una siringa e arriva al paziente in letto, per bocca o per vena; oltre 1000 MBq di 131I richiedono il ricovero con isolamento. 2 Isolamento: la stanza ha la porta chiusa e il cartello di zona controllata; l'infermiere entra con camice, guanti e dosimetro sul petto; le urine vanno in un contenitore dedicato, raccolto con guanti. 3 Tre principi: tempo, con poche visite brevi; distanza, allontanarsi dalla sorgente; schermo, il grembiule di tungsteno attenua circa il 42% dei gamma con sorgente di 131I a 50 cm. Per l'infermiere la dose è circa in uno studio giapponese circa 0,12 mSv per sessione con 131I-MIBG.">${o}</svg>`;
+  return `<svg viewBox="0 0 380 698" role="img" aria-label="Radiofarmaci, percorso dell'infermiere con 131I. 1 Somministrazione: il radiofarmaco esce dal flacone schermato di piombo con una siringa e arriva al paziente in letto, per bocca o per vena; oltre 1000 MBq di 131I richiedono il ricovero con isolamento. 2 Isolamento: la stanza ha la porta chiusa e il cartello di zona controllata; l'infermiere entra con camice, guanti e dosimetro sul petto; le urine vanno in un contenitore dedicato, raccolto con guanti. 3 Tre principi: tempo, con poche visite brevi; distanza, allontanarsi dalla sorgente; schermo, il grembiule di tungsteno attenua circa il 42% in meno di radiazione gamma misurata a 50 cm da 131I. Per l'infermiere la dose è circa in uno studio giapponese 0,12 mSv per sessione; in uno studio statunitense 0,44 mSv per trattamento.">${o}</svg>`;
 })()},
-{id:"fig-pet-percorso",wide:1,t:"PET-FDG: dal ciclotrone allo scanner",c:"Tavola illustrata originale sul percorso del radiofarmaco PET-FDG in quattro scene, dall'alto in basso: il 18F si produce nel ciclotrone, viaggia in un contenitore schermato, entra nella vena del paziente e l'annichilazione del positrone produce due fotoni che lo scanner rileva. Il riquadro in basso confronta la emivita fisica dei quattro isotopi.",enc:["medicina-nucleare"],gl:["PET","Emivita fisica","Radiofarmaco"],st:/pet|medicina nucleare|radiofarm|emivita/i,svg:(()=>{
+{id:"fig-pet-percorso",wide:1,t:"PET-FDG: dal ciclotrone allo scanner",c:"Tavola illustrata originale sul percorso del radiofarmaco PET-FDG in quattro scene, dall'alto in basso: il 18F si produce nel ciclotrone, viaggia in un contenitore schermato, entra nella vena del paziente e l'annichilazione del positrone produce due fotoni che lo scanner rileva. Il riquadro in basso confronta l'emivita fisica dei quattro isotopi.",enc:["medicina-nucleare"],gl:["PET","Emivita fisica","Radiofarmaco"],st:/pet|medicina nucleare|radiofarm|emivita/i,svg:(()=>{
   const E=FT.e;
   const S="var(--scrub)",A="var(--amber)",V="var(--vital)",INK="var(--ink)",CD="#3a93d6";
   const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
@@ -4567,9 +4567,9 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   sv+=tx(44,160,["solo il 18F-FDG si trasporta da un ciclotrone","esterno; gli altri devono essere prodotti nello","stesso centro"],{fs:11});
   o+=G(630,sv);
 
-  return `<svg viewBox="0 0 380 834" role="img" aria-label="Percorso del radiofarmaco PET-FDG in quattro scene: ciclotrone che produce il 18F, trasporto in contenitore schermato, flebo in vena con paziente in poltrona, scanner PET che rileva due fotoni opposti. In basso, la emivita fisica di 15O, 13N, 11C e 18F su scala lineare.">${o}</svg>`;
+  return `<svg viewBox="0 0 380 834" role="img" aria-label="Percorso del radiofarmaco PET-FDG in quattro scene: ciclotrone che produce il 18F, trasporto in contenitore schermato, flebo in vena con paziente in poltrona, scanner PET che rileva due fotoni opposti. In basso, l'emivita fisica di 15O, 13N, 11C e 18F su scala lineare.">${o}</svg>`;
 })()},
-{id:"fig-brachiterapia-tipi",wide:1,t:"Brachiterapia: LDR, HDR e PDR a confronto",c:"Tre modi di dare la brachiterapia. (1) LDR: semi permanenti restano nella prostata e perdono attività nel tempo; per questo dopo l'impianto servono istruzioni scritte. (2) HDR: una sorgente di iridio-192 esce dall'apparecchio lungo un applicatore, si ferma nelle posizioni programmate e rientra; in reparto il paziente non è radioattivo. (3) PDR: la stessa scena, ma la sorgente esce a impulsi. Nella parte bassa, le istruzioni dopo un impianto permanente.",enc:["brachiterapia","radioterapia"],gl:["Brachiterapia HDR","Brachiterapia","Emivita fisica"],st:/braquiter|brachi|HDR|LDR|PDR|sorgent/i,svg:(()=>{
+{id:"fig-brachiterapia-tipi",wide:1,t:"Brachiterapia: LDR, HDR e PDR a confronto",c:"Tre modi di dare la brachiterapia. (1) LDR: semi permanenti restano nella prostata e perdono attività nel tempo; per questo dopo l'impianto servono istruzioni scritte. (2) HDR: una sorgente di iridio-192 esce dall'apparecchio lungo un applicatore, si ferma nelle posizioni programmate e rientra; in reparto il paziente non ha sorgenti radioattive. (3) PDR: la stessa scena, ma la sorgente esce a impulsi. Nella parte bassa, le istruzioni dopo un impianto permanente.",enc:["brachiterapia","radioterapia"],gl:["Brachiterapia HDR","Brachiterapia","Emivita fisica"],st:/braquiter|brachi|HDR|LDR|PDR|sorgent/i,svg:(()=>{
   const E=FT.e;
   const S="var(--scrub)",A="var(--amber)",V="var(--vital)",INK="var(--ink)",GR="var(--ok)";
   const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
@@ -4585,7 +4585,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
 
   /* ===== 1. LDR: sezione di prostata con semi fissi ===== */
   const y1=6;
-  o+=panel(y1,176,"1","LDR: bassa intensità, impianto permanente");
+  o+=panel(y1,176,"1","LDR: a basso rateo di dose, impianto permanente");
   o+=`<ellipse cx="120" cy="94" rx="70" ry="50" style="fill:${mx(INK,7)};stroke:${mx(INK,50)};stroke-width:1.5"/>`;
   const seeds=[[92,70,20],[118,64,-30],[146,72,60],[106,88,80],[134,90,-10],[84,100,40],[160,100,-60],[100,114,10],[128,116,70],[152,120,-20],[74,124,-50],[118,134,30],[140,132,-35],[104,104,-70],[142,104,15],[124,80,50]];
   seeds.forEach(([x,y,a])=>{o+=`<rect x="${x-1.7}" y="${y-4}" width="3.4" height="8" rx="1.4" transform="rotate(${a} ${x} ${y})" style="fill:${A};stroke:${mx(A,60,INK)};stroke-width:.6"/>`;});
@@ -4620,7 +4620,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
 
   /* --- pannello 2: HDR --- */
   const y2=190,Y2=y2+92;
-  o+=panel(y2,200,"2","HDR: alta intensità, la sorgente si muove");
+  o+=panel(y2,200,"2","HDR: ad alto rateo di dose, la sorgente si muove");
   o+=scene(y2)+dwellRings(Y2)+dwellHi(Y2);
   o+=`<circle class="anm" r="5" style="fill:${A};stroke:${mx(A,60,INK)};stroke-width:1"><animateMotion dur="15s" repeatCount="indefinite" calcMode="linear" keyTimes="${hdrTimes}" keyPoints="${hdrPts}" path="${motionPath(Y2)}"/></circle>`;
   o+=device(y2);
@@ -4668,7 +4668,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=tx(c3,yf+112,["bambini: non","seduti a lungo","sulle ginocchia"],{a:"middle",fs:11.5,lh:13});
   return `<svg viewBox="0 0 380 768" role="img" aria-label="Tre modi di brachiterapia. LDR: semi permanenti distribuiti nella prostata. HDR: una sorgente esce da un apparecchio lungo un applicatore, si ferma in sei posizioni e rientra. PDR: la stessa scena a impulsi. In basso le istruzioni dopo impianto permanente: pinze, un metro di distanza per circa 60 giorni, niente bambini seduti a lungo sulle ginocchia.">${o}</svg>`;
 })()},
-{id:"fig-radioprotezione-principi",wide:1,t:"Radioprotezione: i tre principi e ALARA",c:"Tavola originale con quattro pannelli. Tempo: meno tempo vicino alla sorgente. Distanza: allontanarsi riduce molto la dose, che cala con l'inverso del quadrato della distanza. Schermo: piombo, cemento e grembiule fermano i raggi. ALARA: dose tanto bassa quanto ragionevolmente ottenibile; limite di legge per il pubblico: 1 mSv all'anno.",enc:["radioprotezione"],gl:["ALARA","Dosimetro personale"],st:/radioprot|alara|dose|schermo|distanza/i,svg:(()=>{
+{id:"fig-radioprotezione-principi",wide:1,t:"Radioprotezione: i tre principi e ALARA",c:"Tavola originale con quattro pannelli. Tempo: meno tempo vicino alla sorgente. Distanza: allontanarsi riduce molto la dose, che cala con l'inverso del quadrato della distanza. Schermo: piombo e cemento fermano i raggi; il grembiule li attenua. ALARA: dose tanto bassa quanto ragionevolmente ottenibile; limite di legge per il pubblico: 1 mSv all'anno.",enc:["radioprotezione"],gl:["ALARA","Dosimetro personale"],st:/radioprot|alara|dose|schermo|distanza/i,svg:(()=>{
   const E=FT.e;
   const S="var(--scrub)",A="var(--amber)",V="var(--vital)",INK="var(--ink)",GR="var(--ok)";
   const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
@@ -4721,7 +4721,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   [[132,"1 m"],[192,"2 m"],[312,"4 m"]].forEach(([x,t])=>{o+=ln(`M${x} ${Q-4}V${Q+4}`)+tx(x,Y2+102,t,{a:"middle"});});
   o+=`<g class="anp"><circle cx="72" cy="${Q}" r="4.5" style="fill:${A};stroke:${mx(A,70,INK)};stroke-width:1"/></g>`;
   o+=tx(72,Y2+102,"sorgente",{a:"middle"});
-  o+=box(20,Y2+118,340,["allontanarsi riduce molto la dose:","la dose cala con l'inverso del quadrato della distanza"],"info",{b:1});
+  o+=box(20,Y2+118,340,["allontanarsi riduce molto la dose:","per una sorgente puntiforme la dose cala circa con l'inverso del quadrato della distanza"],"info",{b:1});
   o+=hi(Y2,H2,"s2");
 
   /* ================= 3. SCHERMO ================= */
@@ -4736,7 +4736,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=person(318,F3,46);
   o+=`<rect x="309" y="${Y3+116}" width="18" height="22" rx="2" style="fill:${A};fill-opacity:.5;stroke:${mx(A,70,INK)};stroke-width:1"/>`;
   o+=tx(318,Y3+166,"grembiule",{a:"middle"});
-  o+=`<rect class="fbx k-info" x="20" y="${Y3+174}" width="340" height="22" rx="10"/>`+tx(190,Y3+189,"piombo, cemento e grembiule fermano i raggi",{a:"middle",b:1});
+  o+=`<rect class="fbx k-info" x="20" y="${Y3+174}" width="340" height="22" rx="10"/>`+tx(190,Y3+189,"piombo e cemento fermano i raggi; il grembiule li attenua",{a:"middle",b:1});
   o+=hi(Y3,H3,"s3");
 
   /* ================= 4. ALARA ================= */
@@ -4759,7 +4759,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   const VH=Y4+H4+6;
   return `<svg viewBox="0 0 380 ${VH}" role="img" aria-label="Radioprotezione: i tre principi e ALARA, in quattro pannelli. 1 Tempo: un orologio e due persone, una lontana e una vicina a una sorgente; meno tempo vicino alla sorgente. 2 Distanza: una sorgente con cerchi che si allargano; una scala con 1 metro, 2 metri e 4 metri e la dose come un cono che si assottiglia; allontanarsi riduce molto la dose, che cala con l'inverso del quadrato della distanza. 3 Schermo: piombo e cemento fermano i raggi; una persona dietro la barriera indossa un grembiule. 4 ALARA: una scala con il marcatore sotto il limite, dose tanto bassa quanto ragionevolmente ottenibile; limite di legge per il pubblico: 1 mSv all'anno.">${o}</svg>`;
  })()},
-{id:"fig-radiodiagnostica-dosi",wide:1,t:"Dose efficace di alcuni esami: quanto pesa ciascuno",c:"Dosi tipiche; la dose dipende dal protocollo: una TC del torace può essere molto più bassa. Barre in scala lineare (ogni tacca 5 mSv): le radiografie del torace e del cranio sono troppo piccole per essere disegnate. Per le TC, la serie di fette è la ragione della dose più alta. I tempi di radiazione naturale di fondo (3 giorni, 11 giorni, 7 mesi) sono dato mio da verificare; per la pelvi il tempo non è indicato nel testo.",enc:["dosi-radiodiagnostica"],gl:["Dose efficace"],st:/radiodiagn|dose|TC|raggi|mSv/i,svg:(()=>{
+{id:"fig-radiodiagnostica-dosi",wide:1,t:"Dose efficace di alcuni esami: quanto pesa ciascuno",c:"Dosi tipiche; la dose dipende dal protocollo: una TC del torace può essere molto più bassa. Barre in scala lineare (ogni tacca 5 mSv): le radiografie del torace e del cranio sono troppo piccole per essere disegnate. Per le TC, la serie di fette è la ragione della dose più alta. I tempi di radiazione naturale di fondo (3 giorni, 11 giorni, 7 mesi) sono nella tabella del Volume 2, p. 334.",enc:["dosi-radiodiagnostica"],gl:["Dose efficace"],st:/radiodiagn|dose|TC|raggi|mSv/i,svg:(()=>{
   const INK="var(--ink)",SC="var(--scrub)",AM="var(--amber)";
   const BODY="color-mix(in srgb,var(--ink) 9%,var(--paper))";
   const E=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
@@ -4794,12 +4794,12 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=row(0,silTorace,"Radiografia del torace","0,02 mSv",0.24,true,"tempo di radiazione naturale di fondo: 3 giorni");
   o+=row(1,silCranio,"Radiografia del cranio","0,07 mSv",0.84,true,"tempo di radiazione naturale di fondo: 11 giorni");
   o+=row(2,silColonna,"Radiografia della colonna lombare","1,3 mSv",15.6,false,"tempo di radiazione naturale di fondo: 7 mesi");
-  o+=row(3,silPelvi,"Radiografia della pelvi","0,7 mSv",8.4,false,"tempo di fondo: da verificare");
+  o+=row(3,silPelvi,"Radiografia della pelvi","0,7 mSv",8.4,false,"tempo di fondo: 4 mesi");
   o+=row(4,silTcTorace,"TC del torace","circa 8 mSv",96,false,"TC: serie di fette, dose più alta");
-  o+=row(5,silTcBacino,"TC del bacino","circa 20 mSv",240,false,"TC: serie di fette, dose più alta");
+  o+=row(5,silTcBacino,"TC del bacino","da circa 10 a circa 20 mSv",240,false,"TC: serie di fette, dose più alta");
   const ax=`<path d="M86 464H326" style="stroke:${INK};stroke-opacity:.6;stroke-width:1"/>`
     +[0,5,10,15,20].map(v=>`<path d="M${86+12*v} 464V468" style="stroke:${INK};stroke-opacity:.6;stroke-width:1"/>`+tx(86+12*v,481,String(v).replace(".",","),{a:"middle",s:1})).join("");
   o+=ax+tx(86,498,"scala lineare, mSv",{s:1});
-  return `<svg viewBox="0 0 380 504" role="img" aria-label="Sei esami con silhouette e barre in scala: radiografia del torace 0,02 mSv, cranio 0,07, colonna lombare 1,3, pelvi 0,7, TC del torace circa 8, TC del bacino circa 20 mSv. Le radiografie del torace e del cranio sono troppo piccole per la scala.">${o}</svg>`;
+  return `<svg viewBox="0 0 380 504" role="img" aria-label="Sei esami con silhouette e barre in scala: radiografia del torace 0,02 mSv, cranio 0,07, colonna lombare 1,3, pelvi 0,7, TC del torace circa 8, TC del bacino da circa 10 a circa 20 mSv. Le radiografie del torace e del cranio sono troppo piccole per la scala.">${o}</svg>`;
 })()}
 ];
