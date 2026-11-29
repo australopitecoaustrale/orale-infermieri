@@ -1,0 +1,149 @@
+[
+ {
+  "id": "sport-proteine-vegetali-animali#d",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Differenza piccola e incerta, 12 studi: confermato. Corretto «quasi tutti con latte» in «dati in gran parte dal latte»."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#p0",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Meta-analisi bayesiana a 3 livelli, 12 studi, adulti sani 18-85 anni, ricerca fino a ottobre 2024."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#p1",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "0,004 (−0,002 a 0,011) confermato dall'abstract; unità e segno dell'effetto non dichiarati: da verificare nel testo completo (già scritto nella voce)."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#p2",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "0,013 (0,000 a 0,027) e giovani simili confermati; aggiunta l'incertezza (intervallo che arriva a zero)."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#p3",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Nessuna differenza tra i tempi 2, 4, 6, 24 h né con o senza allenamento, dati limitati."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#p8",
+  "fonte": "PMID 29722584",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "9 studi, 266 partecipanti, ≥6 settimane; precisato integratori con allenamento, 5 studi con siero, assenza di differenza ≠ equivalenza."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#p9",
+  "fonte": "PMID 28698222",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "1,62 g/kg/die è apporto proteico totale; riformulato."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#p10",
+  "fonte": "PMID 42680254",
+  "tipo": "studio",
+  "stato": "corretto",
+  "nota": "RCT 72 anziani ≥65 anni, 12 settimane: confermato. Tolta l'inferenza causale su quantità contro origine; sintesi misurata nei primi 10 giorni."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#v0",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "Numero confermato; unità e segno non dichiarati nell'abstract: da verificare nel testo completo."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#v1",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "0,013 (0,000 a 0,027); limite inferiore arrotondato a zero."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#v2",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "12 studi inclusi."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#v3",
+  "fonte": "PMID 28698222",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "1,62 g/kg/die come apporto totale; etichetta precisata."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#v4",
+  "fonte": "PMID 42680254",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "−19,3 g/die alla settimana 12 (−27,7 alla 1ª, −22,0 alla 6ª)."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#v5",
+  "fonte": "PMID 42680254",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Massa magra appendicolare −1,15 / +0,05 / −0,62 kg."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#v6",
+  "fonte": "PMID 42680254",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "1,09 / 1,27 / 1,24 %/die, primi 10 giorni."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#q0",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Contenuto corretto, risposta unica; distrattore assurdo sostituito."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#q1",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Over 65 unica risposta; spiegazione con incertezza aggiunta."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#q2",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Corretto «quasi tutte da latte» in «in gran parte»; distrattore «blog» sostituito."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#q4",
+  "fonte": "PMID 42680254",
+  "tipo": "studio",
+  "stato": "corretto",
+  "nota": "Domanda riformulata («si è accompagnato»); spiegazione precisa che lo studio non separa quantità e origine."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#q6",
+  "fonte": "PMID 28698222",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Domanda riformulata: apporto proteico totale."
+ },
+ {
+  "id": "sport-proteine-vegetali-animali#gl:Intervallo credibile",
+  "fonte": "PMID 42055214",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Definizione corretta; aggiunto «dati il modello e le ipotesi»."
+ }
+]

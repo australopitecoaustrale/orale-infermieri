@@ -927,6 +927,6 @@ GLOSS.push(
 );
 /* Proteine vegetali e animali (2026-11) */
 GLOSS.push(
-["Intervallo credibile","s","Nelle analisi bayesiane, intervallo che contiene il valore dell'effetto con una probabilità indicata (qui 95%). Se include lo zero, la differenza può non esistere.","Credible interval","sport-proteine-vegetali-animali"],
+["Intervallo credibile","s","Nelle analisi bayesiane, intervallo che contiene il valore dell'effetto con una probabilità indicata (qui 95%). Se include lo zero, la differenza può non esistere. Vale dati il modello e le ipotesi di partenza.","Credible interval","sport-proteine-vegetali-animali"],
 ["Meta-analisi bayesiana","s","Metodo che unisce i risultati di più studi usando probabilità, e dà intervalli credibili invece degli intervalli di confidenza.","Bayesian meta-analysis","sport-proteine-vegetali-animali"]
 );
