@@ -66,8 +66,8 @@
   "id": "terapia-radiofarmaci#p4",
   "fonte": "Taniguchi 2022, PMID 34996922; Markelewicz 2013, PMID 23797228",
   "tipo": "studio",
-  "stato": "errore",
-  "nota": "Formulazione «ha ridotto i gamma» da correggere; testo poi corretto in «radiazione gamma misurata» (da ricontrollare)."
+  "stato": "confermato",
+  "nota": "Numeri e attribuzione corretti; testo corretto in «radiazione gamma misurata di circa il 42%» (Taniguchi 2022)."
  },
  {
   "id": "terapia-radiofarmaci#p5",
@@ -171,8 +171,8 @@
   "id": "dosi-radiodiagnostica#p1",
   "fonte": "Fundamentos Vol. 2 Anexo 10.1 p. 334 (tabella)",
   "tipo": "manuale",
-  "stato": "errore",
-  "nota": "Numeri confermati; articolo «il colonna lombare» corretto in «la colonna lombare» (da ricontrollare)."
+  "stato": "confermato",
+  "nota": "Numeri confermati dalla tabella Vol. 2 p. 334; articolo corretto in «la colonna lombare»."
  },
  {
   "id": "dosi-radiodiagnostica#p2",
