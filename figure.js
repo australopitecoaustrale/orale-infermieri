@@ -3916,7 +3916,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   const VH=Y;
   return `<svg viewBox="0 0 380 ${VH}" role="img" aria-label="Marcatori tumorali: quale sostanza per quale tumore. (a) Un busto umano con gli organi: calcitonina alla tiroide, ALP alle ossa, S-100 alla pelle, CA 15-3 alla mammella, AFP al fegato, CA 19-9 al pancreas, VMA e HVA al surrene, CEA al colon-retto; due ingrandimenti separati mostrano la prostata (PSA) e utero, tube e ovaie (CA-125 e beta-hCG). A turno si evidenzia ogni organo con la sua etichetta. Sotto, i tumori oltre l'organo e il LDH, che non è specifico. (b) Come si usano: da soli non fanno diagnosi, servono per seguire la malattia; curva indicativa senza valori che scende dopo la terapia e risale alla recidiva. (c) Per l'infermiere: prelievo con la richiesta giusta, stesso laboratorio nei controlli, spiegare che un valore alto non vuol dire tumore.">${o}</svg>`;
 })()},
-{id:"fig-rt-tre-modi",wide:1,t:"Radioterapia: i tre modi di darla",c:"Tavola illustrata originale sui tre modi di dare la radioterapia. (1) Fasci esterni: un acceleratore lineare ruota attorno al lettino e i fasci, a turno, convergono sul tumore risparmiando il tessuto sano; dopo la seduta il paziente non è radioattivo. (2) Brachiterapia: una sorgente sigillata, portata da un applicatore o da semi, sta dentro o accanto al tumore e irradia solo da vicino. (3) Radiofarmaci: un farmaco radioattivo non sigillato, per bocca o in vena, raggiunge il tumore (per esempio tiroide od osso). Per brachiterapia e radiofarmaci vale la radioprotezione: tempo, distanza, schermo.",enc:["radioterapia"],gl:["Brachiterapia","IMRT","Gray (Gy)"],st:/radioterap|brachiterap|radiofarmac/i,svg:(()=>{
+{id:"fig-rt-tre-modi",wide:1,t:"Radioterapia: i tre modi di darla",c:"Tavola illustrata originale sui tre modi di dare la radioterapia. (1) Fasci esterni: un acceleratore lineare ruota attorno al lettino e i fasci, a turno, convergono sul tumore con dose ridotta al tessuto sano; dopo la seduta il paziente non è radioattivo. (2) Brachiterapia: una sorgente sigillata, portata da un applicatore o da semi, sta dentro o accanto al tumore e irradia solo da vicino. (3) Radiofarmaci: un farmaco radioattivo non sigillato, per bocca o in vena, si concentra nel tumore (per esempio tiroide o metastasi ossee). Per brachiterapia e radiofarmaci vale la radioprotezione: tempo, distanza, schermo.",enc:["radioterapia"],gl:["Brachiterapia","IMRT","Gray (Gy)"],st:/radioterap|brachiterap|radiofarmac/i,svg:(()=>{
   const E=FT.e;
   const S="var(--scrub)",A="var(--amber)",V="var(--vital)",INK="var(--ink)",GR="var(--ok)",CD="#3a93d6";
   const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
@@ -3963,7 +3963,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=ld("M212 188H226V192H240")+pill(240,184,"Lettino");
   /* legenda */
   o+=`<circle cx="22" cy="244" r="5" style="fill:${V};fill-opacity:.8"/>`+tx(32,248,"Tumore: dose alta");
-  o+=`<circle cx="160" cy="244" r="5" style="fill:${mx(GR,40)};stroke:${mx(GR,70,INK)}"/>`+tx(170,248,"Tessuto sano: risparmiato");
+  o+=`<circle cx="160" cy="244" r="5" style="fill:${mx(GR,40)};stroke:${mx(GR,70,INK)}"/>`+tx(170,248,"Tessuto sano: dose ridotta");
   o+=`<rect x="20" y="258" width="340" height="28" rx="14" style="fill:${mx(A,14)};stroke:${A};stroke-width:1.2"/>`+tx(190,276,"Dopo la seduta il paziente non è radioattivo",{a:"middle",b:1});
 
   /* ================= 2. brachiterapia ================= */
@@ -4007,13 +4007,13 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=`<circle cx="${MC[0]}" cy="${MC[1]}" r="32" style="fill:var(--paper);stroke:${S};stroke-width:1.6"/>`;
   o+=`<ellipse cx="314" cy="598" rx="11" ry="17" style="fill:${A};fill-opacity:.5;stroke:${mx(A,70,INK)};stroke-width:1.1"/><ellipse cx="338" cy="598" rx="11" ry="17" style="fill:${A};fill-opacity:.5;stroke:${mx(A,70,INK)};stroke-width:1.1"/><rect x="314" y="595" width="24" height="7" style="fill:${A};fill-opacity:.5"/>`;
   o+=`<circle cx="338" cy="592" r="7" style="fill:${V};fill-opacity:.8;stroke:${mx(V,70,INK)};stroke-width:1"/>`+[[334,589],[341,594],[337,596]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="1.5" style="fill:${mx(A,90,INK)}"/>`).join("");
-  o+=tx(326,650,["Va al tumore:","es. tiroide","o osso"],{a:"middle"});
+  o+=tx(326,650,["Si concentra","nel tumore:","es. tiroide, ossa"],{a:"middle"});
 
   /* ================= radioprotezione ================= */
   const Y4=710;
   o+=`<rect x="4" y="${Y4}" width="372" height="112" rx="16" style="fill:${mx(A,10)};stroke:${A};stroke-width:1.3"/>`;
   o+=tx(190,Y4+22,"Radioprotezione: tempo – distanza – schermo",{a:"middle",b:1,fs:12.5});
-  o+=tx(190,Y4+38,"Vale per brachiterapia e radiofarmaci",{a:"middle",fs:11});
+  o+=tx(190,Y4+38,"Per brachiterapia e radiofarmaci, secondo protocollo",{a:"middle",fs:11});
   const ic=INK,sw=`style="fill:none;stroke:${mx(ic,80)};stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"`;
   const iy=Y4+64;
   /* tempo: orologio */
@@ -4273,7 +4273,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=`<path d="M245 508h12" style="stroke:${INK};stroke-opacity:.55;stroke-width:1.6;stroke-linecap:round"/><path d="M255 504l4 4l-4 4" style="fill:none;stroke:${INK};stroke-opacity:.55;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"/>`;
   /* scala gravita e badge */
   o+=`<rect x="12" y="618" width="356" height="8" rx="4" style="fill:url(#rt-sev)"/>`;
-  o+=tx(14,639,"più lieve",{s:1})+tx(366,639,"più grave: da segnalare",{s:1,a:"end"});
+  o+=tx(14,639,"più lieve: da controllare",{s:1})+tx(366,639,"più grave: da segnalare",{s:1,a:"end"});
   /* ============ (c) ============ */
   o+=panel(656,226);
   o+=badge(24,674,"c")+tx(40,678,"Che cosa fare",{b:1});
@@ -4281,7 +4281,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
    {k:"ok",ic:`<path d="M0 -12C-7 -3 -9 1 -9 5a9 9 0 0 0 18 0c0-4-2-8-9-17Z" style="fill:${mx(CD,35)};stroke:${CD};stroke-width:1.6;stroke-linejoin:round"/><path d="M-5 5l4 4l8 -8" style="fill:none;stroke:${OK};stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/>`,t:["Lavare con acqua, anche con sapone neutro:","è permesso"]},
    {k:"info",ic:`<circle r="9" style="fill:none;stroke:${INK};stroke-width:1.8"/><path d="M0 -14V14M-14 0H14" style="stroke:${INK};stroke-width:1.8;stroke-linecap:round"/><circle r="2.4" style="fill:${INK}"/>`,t:["Non togliere i segni di centratura","(i puntini sulla pelle)"]},
    {k:"warn",ic:`<circle r="5.5" style="fill:${A}"/><path d="M0 -9V-12M0 9V12M-9 0H-12M9 0H12M-6.5 -6.5l-2 -2M6.5 6.5l2 2M6.5 -6.5l2 -2M-6.5 6.5l-2 2" style="stroke:${A};stroke-width:2;stroke-linecap:round"/><circle r="15" style="fill:none;stroke:${V};stroke-width:2.4"/><path d="M-11 11L11 -11" style="stroke:${V};stroke-width:2.4;stroke-linecap:round"/>`,t:["Niente sole, profumi e talco","sulla zona irradiata"]},
-   {k:"alarm",ic:`<path d="M0 -14L15 12H-15Z" style="fill:${mx(V,22)};stroke:${V};stroke-width:1.8;stroke-linejoin:round"/><path d="M0 -5V3" style="stroke:${V};stroke-width:2.4;stroke-linecap:round"/><circle cy="8" r="1.6" style="fill:${V}"/>`,t:["Segnalare subito desquamazione","umida e dolore"]}
+   {k:"alarm",ic:`<path d="M0 -14L15 12H-15Z" style="fill:${mx(V,22)};stroke:${V};stroke-width:1.8;stroke-linejoin:round"/><path d="M0 -5V3" style="stroke:${V};stroke-width:2.4;stroke-linecap:round"/><circle cy="8" r="1.6" style="fill:${V}"/>`,t:["Segnalare desquamazione","umida e dolore"]}
   ];
   rows.forEach((r,i)=>{
     const top=688+i*46,cy=top+20;
@@ -4356,7 +4356,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   const y4=y2+270;
   o+=frame(y4,214)+head(y4,"3","SBRT / SABR-COMET");
   o+=tx(16,y4+44,["Fase 2, 99 pazienti,","1-5 metastasi"],{s:1,lh:13});
-  o+=tx(16,y4+80,"Sopravvivenza a 8 anni",{b:1});
+  o+=tx(16,y4+80,"Sopravvivenza a 8 anni (barre in scala 0-30%)",{b:1});
   const b3=[["SABR + cura standard",27.2,S],["Cura standard",13.6,A]];
   b3.forEach(([l,v,c],i)=>{
     const yb=y4+98+i*50;
@@ -4365,7 +4365,7 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
     o+=`<rect x="16" y="${yb+10}" width="${v*6}" height="18" rx="3" style="fill:${c};fill-opacity:.85"/>`;
     o+=tx(16+v*6+6,yb+24,String(v).replace(".",",")+"%",{b:1});
   });
-  o+=tx(16,y4+198,"Tossicità di grado ≥2: 30,3% contro 9,1%",{b:1,fs:12});
+  o+=tx(16,y4+198,"Tossicità di grado ≥2: 30,3% SABR, 9,1% controllo",{b:1,fs:12});
   /* icona metastasi */
   const mx0=315,my=y4+98;
   o+=`<ellipse cx="${mx0}" cy="${my+8}" rx="42" ry="38" style="fill:url(#rt-sk);stroke:${mx(A,60,INK)};stroke-width:1.3"/>`;
@@ -4379,6 +4379,6 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=`<rect x="8" y="${y5}" width="364" height="72" rx="3" class="fbx k-warn"/>`+badge(24,y5+17,"!")+tx(40,y5+21,"Attenzione",{b:1});
   o+=tx(16,y5+42,["Numeri di singoli studi: non sono regole","per il singolo paziente."],{lh:15});
   const H=y5+80;
-  return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="Radioterapia: tre studi. 1, seno, FAST-Forward: 15 sedute da 40 Gy in tre settimane contro 5 sedute da 26 Gy in una settimana; recidiva locale a 5 anni dopo 40 Gy 2,1 per cento, 26 Gy non inferiore. 2, prostata, CHHiP: 74 Gy in 37 frazioni 88,3 per cento, 60 Gy in 20 frazioni 90,6 per cento, 57 Gy in 19 frazioni 85,9 per cento senza fallimento a 5 anni, 57 Gy non dimostrato non inferiore. 3, SABR-COMET, fase 2, 99 pazienti con 1-5 metastasi: sopravvivenza a 8 anni 27,2 per cento con SABR più cura standard contro 13,6 per cento con la sola cura standard; tossicità di grado 2 o più 30,3 per cento contro 9,1 per cento. I numeri sono di singoli studi, non regole per il singolo paziente.">${o}</svg>`;
+  return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="Radioterapia: tre studi. 1, seno, FAST-Forward: 15 sedute da 40 Gy in tre settimane contro 5 sedute da 26 Gy in una settimana; recidiva locale a 5 anni dopo 40 Gy 2,1 per cento, 26 Gy non inferiore. 2, prostata, CHHiP: 74 Gy in 37 frazioni 88,3 per cento, 60 Gy in 20 frazioni 90,6 per cento, 57 Gy in 19 frazioni 85,9 per cento senza fallimento a 5 anni, 57 Gy non dimostrato non inferiore. 3, SABR-COMET, fase 2, 99 pazienti con 1-5 metastasi: sopravvivenza a 8 anni 27,2 per cento con SABR più cura standard contro 13,6 per cento con la sola cura standard; tossicità di grado 2 o più 30,3 per cento con SABR contro 9,1 per cento con la sola cura standard. I numeri sono di singoli studi, non regole per il singolo paziente.">${o}</svg>`;
  })()}
 ];
