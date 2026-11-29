@@ -3667,5 +3667,253 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   const label="Tavola su 72 anziani, 12 settimane: tre gruppi, VEG dieta vegana scelta in autonomia, OMNI onnivora abituale, VEG-RE vegana con allenamento di forza. Sezione della coscia, schema non in scala: volume muscolare VEG meno 0,61 litri, OMNI meno 0,01, VEG-RE meno 0,35. Massa magra appendicolare VEG meno 1,15 kg, OMNI più 0,05, VEG-RE meno 0,62. Proteine assunte VEG meno 27,7 g al giorno alla prima settimana e meno 19,3 alla dodicesima, OMNI invariate. Sintesi proteica muscolare nei primi 10 giorni: VEG 1,09 percento al giorno, OMNI 1,27, VEG-RE 1,24. Perdita di muscolo e calo di proteine vanno insieme, lo studio non separa le cause; l'allenamento riduce la perdita ma non la elimina.";
   return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="${E(label)}">${o}</svg>`;
  })()},
-{id:"fig-marcatori-tumorali",wide:1,t:"Marcatori tumorali: quale sostanza, per quale tumore",c:"Tavola illustrata sui marcatori tumorali (disegno originale; il video è solo spunto, non fonte). (a) Ogni marcatore è collegato all'organo per cui è più usato e, a turno, si accende l'organo con la sua etichetta: PSA prostata; CA-125 ovaio; CA 19-9 pancreas (adenocarcinoma); CA 15-3 mammella; CEA colon-retto, ma anche polmone, mammella, stomaco, pancreas; AFP carcinoma epatocellulare e tumori germinali; β-hCG mola idatiforme, coriocarcinoma, tumori germinali; calcitonina carcinoma midollare della tiroide; S-100 melanoma (nel sangue) e, sul tessuto, schwannoma e istiocitosi a cellule di Langerhans; ALP metastasi ossee e malattia di Paget (non specifico: sale anche per fegato e vie biliari); VMA e HVA nelle urine neuroblastoma; LDH non specifico. (b) La curva è solo un andamento indicativo, senza valori. (c) Nessuna soglia numerica indicata.",enc:["marcatori-tumorali"],gl:["Marcatore tumorale"],st:/marcator[ei] tumoral|PSA|CA 19-9|CA-125|CEA|AFP/i,svg:`<svg viewBox="0 0 380 1014" role="img" aria-label="Marcatori tumorali: quale sostanza per quale tumore. (a) sagoma del corpo con organi collegati ai marcatori: calcitonina alla tiroide, CA 15-3 alla mammella, AFP al fegato, VMA e HVA nelle urine al surrene, CEA al colon-retto, ALP alle ossa, S-100 alla pelle, CA 19-9 al pancreas, CA-125 all'ovaio, beta-hCG all'utero, PSA alla prostata, LDH non specifico. (b) come si usano: seguire malattia, terapia e recidive, con una curva indicativa che scende dopo la terapia e risale alla recidiva; da soli non fanno diagnosi. (c) per l'infermiere: prelievo e richiesta giusti, stesso laboratorio, spiegare che un valore alto non significa tumore."><rect class="fbx" x="4" y="10" width="372" height="516" rx="2"/><circle class="fbx k-info" cx="20" cy="30" r="10"/><text class="ft fb" x="20" y="34" text-anchor="middle">a</text><text class="ft fb" x="40" y="34">Quale sostanza, per quale tumore</text><text class="ft" x="190" y="54" text-anchor="middle"><tspan x="190" dy="0">Schema semplificato del corpo</tspan></text><circle class="fbx" cx="190" cy="76" r="17"/><rect class="fbx" x="182" y="90" width="16" height="12"/><path class="fbx" d="M140 106 Q140 98 152 98 L228 98 Q240 98 240 106 L240 392 Q240 408 226 408 L154 408 Q140 408 140 392Z"/><rect class="fbx" x="124" y="104" width="14" height="140" rx="7"/><rect class="fbx" x="242" y="104" width="14" height="140" rx="7"/><rect class="fbx" x="146" y="404" width="26" height="62" rx="9"/><rect class="fbx" x="208" y="404" width="26" height="62" rx="9"/><ellipse class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="183" cy="100" rx="6" ry="7"/><ellipse class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="197" cy="100" rx="6" ry="7"/><rect class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" x="186" y="98" width="8" height="5"/><ellipse class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="166" cy="140" rx="17" ry="24"/><ellipse class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="214" cy="140" rx="17" ry="24"/><circle class="k-info dash" cx="166" cy="186" r="12" style="stroke-dasharray:3 3"/><circle class="k-info dash" cx="214" cy="186" r="12" style="stroke-dasharray:3 3"/><path class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" d="M146 222 Q150 212 176 212 L190 214 Q188 234 168 236 Q148 236 146 222Z"/><path class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" d="M204 214 Q226 210 230 222 Q228 236 214 236 Q202 234 204 224Z"/><rect class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" x="176" y="240" width="58" height="9" rx="4.5"/><ellipse class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="158" cy="272" rx="7" ry="12"/><ellipse class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="222" cy="272" rx="7" ry="12"/><circle class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="158" cy="257" r="4"/><circle class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="222" cy="257" r="4"/><path class="fs" d="M153 330 L153 296 L227 296 L227 330 L214 340 L200 334 L190 346" fill="none" style="stroke-width:7;stroke-opacity:.5"/><circle class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="166" cy="360" r="6"/><circle class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="214" cy="360" r="6"/><path class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" d="M184 352 L196 352 L199 368 Q190 376 181 368Z"/><ellipse class="k-info" style="fill:color-mix(in srgb,var(--scrub) 30%,var(--paper))" cx="190" cy="388" rx="9" ry="7"/><g class="fbx" style="fill:var(--paper)"><rect x="157" y="412" width="5" height="44" rx="2.5"/><circle cx="153" cy="412" r="5"/><circle cx="165" cy="412" r="5"/><circle cx="154" cy="458" r="5"/><circle cx="165" cy="458" r="5"/></g><path class="k-warn" d="M247 150 q3 -5 7 -2 q3 4 -1 9 q-4 4 -7 -1z" style="fill:var(--amber-soft)"/><circle class="k-warn" cx="251" cy="153" r="1.5"/><rect class="fbx k-info" x="4" y="80" width="116" height="40" rx="3"/><rect class="fbx k-info" x="4" y="140" width="116" height="40" rx="3"/><rect class="fbx k-info" x="4" y="189" width="116" height="53.5" rx="3"/><rect class="fbx k-info" x="4" y="245" width="116" height="53.5" rx="3"/><rect class="fbx k-info" x="4" y="311" width="116" height="53.5" rx="3"/><rect class="fbx k-info" x="4" y="391" width="116" height="53.5" rx="3"/><rect class="fbx k-info" x="260" y="95" width="116" height="67" rx="3"/><rect class="fbx k-info" x="260" y="201" width="116" height="53.5" rx="3"/><rect class="fbx k-info" x="260" y="276" width="116" height="40" rx="3"/><rect class="fbx k-info" x="260" y="319" width="116" height="67" rx="3"/><rect class="fbx k-info" x="260" y="404" width="116" height="40" rx="3"/><g opacity="0"><rect class="k-alarm" x="4" y="80" width="116" height="40" rx="3" style="stroke-width:2"/><ellipse class="k-alarm" cx="183" cy="100" rx="6" ry="7"/><ellipse class="k-alarm" cx="197" cy="100" rx="6" ry="7"/><rect class="k-alarm" x="186" y="98" width="8" height="5"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="0s" repeatCount="indefinite"/></g><g opacity="0"><rect class="k-alarm" x="4" y="140" width="116" height="40" rx="3" style="stroke-width:2"/><circle class="k-alarm" cx="166" cy="186" r="12" style="stroke-width:2.2"/><circle class="k-alarm" cx="214" cy="186" r="12" style="stroke-width:2.2"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="2s" repeatCount="indefinite"/></g><g opacity="0"><rect class="k-alarm" x="4" y="189" width="116" height="53.5" rx="3" style="stroke-width:2"/><path class="k-alarm" d="M146 222 Q150 212 176 212 L190 214 Q188 234 168 236 Q148 236 146 222Z"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="4s" repeatCount="indefinite"/></g><g opacity="0"><rect class="k-alarm" x="4" y="245" width="116" height="53.5" rx="3" style="stroke-width:2"/><circle class="k-alarm" cx="158" cy="257" r="4.6" style="stroke-width:2.2"/><circle class="k-alarm" cx="222" cy="257" r="4.6" style="stroke-width:2.2"/><ellipse class="k-alarm" cx="158" cy="272" rx="7" ry="12" style="fill-opacity:.35"/><ellipse class="k-alarm" cx="222" cy="272" rx="7" ry="12" style="fill-opacity:.35"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="6s" repeatCount="indefinite"/></g><g opacity="0"><rect class="k-alarm" x="4" y="311" width="116" height="53.5" rx="3" style="stroke-width:2"/><path class="fz" d="M153 330 L153 296 L227 296 L227 330 L214 340 L200 334 L190 346" style="stroke-width:8"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="8s" repeatCount="indefinite"/></g><g opacity="0"><rect class="k-alarm" x="4" y="391" width="116" height="53.5" rx="3" style="stroke-width:2"/><g class="k-alarm" style="stroke-width:2.2"><rect x="157" y="412" width="5" height="44" rx="2.5"/><circle cx="153" cy="412" r="5"/><circle cx="165" cy="412" r="5"/><circle cx="154" cy="458" r="5"/><circle cx="165" cy="458" r="5"/></g><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="10s" repeatCount="indefinite"/></g><g opacity="0"><rect class="k-alarm" x="260" y="95" width="116" height="67" rx="3" style="stroke-width:2"/><circle class="k-alarm" cx="251" cy="153" r="10" style="fill-opacity:.35;stroke-width:2.2"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="12s" repeatCount="indefinite"/></g><g opacity="0"><rect class="k-alarm" x="260" y="201" width="116" height="53.5" rx="3" style="stroke-width:2"/><rect class="k-alarm" x="176" y="240" width="58" height="9" rx="4.5"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="14s" repeatCount="indefinite"/></g><g opacity="0"><rect class="k-alarm" x="260" y="276" width="116" height="40" rx="3" style="stroke-width:2"/><circle class="k-alarm" cx="166" cy="360" r="6.5" style="stroke-width:2.2"/><circle class="k-alarm" cx="214" cy="360" r="6.5" style="stroke-width:2.2"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="16s" repeatCount="indefinite"/></g><g opacity="0"><rect class="k-alarm" x="260" y="319" width="116" height="67" rx="3" style="stroke-width:2"/><path class="k-alarm" d="M184 352 L196 352 L199 368 Q190 376 181 368Z" style="stroke-width:2.2"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="18s" repeatCount="indefinite"/></g><g opacity="0"><rect class="k-alarm" x="260" y="404" width="116" height="40" rx="3" style="stroke-width:2"/><ellipse class="k-alarm" cx="190" cy="388" rx="9.5" ry="7.5" style="stroke-width:2.2"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.08;0.1;1" dur="22s" begin="20s" repeatCount="indefinite"/></g><path class="fl" d="M120 100L181 100" style="stroke-width:1.2"/><circle class="fh" cx="181" cy="100" r="2.6"/><path class="fl" d="M120 160L154 186" style="stroke-width:1.2"/><circle class="fh" cx="154" cy="186" r="2.6"/><path class="fl" d="M120 216L146 224" style="stroke-width:1.2"/><circle class="fh" cx="146" cy="224" r="2.6"/><path class="fl" d="M120 272L151 262" style="stroke-width:1.2"/><circle class="fh" cx="151" cy="262" r="2.6"/><path class="fl" d="M120 338L149 320" style="stroke-width:1.2"/><circle class="fh" cx="149" cy="320" r="2.6"/><path class="fl" d="M120 418L150 426" style="stroke-width:1.2"/><circle class="fh" cx="150" cy="426" r="2.6"/><path class="fl" d="M260 128L253 146" style="stroke-width:1.2"/><circle class="fh" cx="253" cy="146" r="2.6"/><path class="fl" d="M260 228L232 244" style="stroke-width:1.2"/><circle class="fh" cx="232" cy="244" r="2.6"/><path class="fl" d="M260 296L221 355" style="stroke-width:1.2"/><circle class="fh" cx="221" cy="355" r="2.6"/><path class="fl" d="M260 352L198 364" style="stroke-width:1.2"/><circle class="fh" cx="198" cy="364" r="2.6"/><path class="fl" d="M260 424L199 390" style="stroke-width:1.2"/><circle class="fh" cx="199" cy="390" r="2.6"/><text class="ft fb" x="12" y="97" text-anchor="start"><tspan x="12" dy="0">Calcitonina</tspan></text><text class="ft" x="12" y="111" text-anchor="start"><tspan x="12" dy="0">tiroide midollare</tspan></text><text class="ft fb" x="12" y="157" text-anchor="start"><tspan x="12" dy="0">CA 15-3</tspan></text><text class="ft" x="12" y="171" text-anchor="start"><tspan x="12" dy="0">mammella</tspan></text><text class="ft fb" x="12" y="206" text-anchor="start"><tspan x="12" dy="0">AFP</tspan></text><text class="ft" x="12" y="220" text-anchor="start"><tspan x="12" dy="0">fegato,</tspan><tspan x="12" dy="13.5">tumori germinali</tspan></text><text class="ft fb" x="12" y="262" text-anchor="start"><tspan x="12" dy="0">VMA, HVA</tspan></text><text class="ft" x="12" y="276" text-anchor="start"><tspan x="12" dy="0">neuroblastoma</tspan><tspan x="12" dy="13.5">(nelle urine)</tspan></text><text class="ft fb" x="12" y="328" text-anchor="start"><tspan x="12" dy="0">CEA</tspan></text><text class="ft" x="12" y="342" text-anchor="start"><tspan x="12" dy="0">colon-retto</tspan><tspan x="12" dy="13.5">(e altri organi)</tspan></text><text class="ft fb" x="12" y="408" text-anchor="start"><tspan x="12" dy="0">ALP</tspan></text><text class="ft" x="12" y="422" text-anchor="start"><tspan x="12" dy="0">ossa, Paget;</tspan><tspan x="12" dy="13.5">non specifico</tspan></text><text class="ft fb" x="268" y="112" text-anchor="start"><tspan x="268" dy="0">S-100</tspan></text><text class="ft" x="268" y="126" text-anchor="start"><tspan x="268" dy="0">melanoma,</tspan><tspan x="268" dy="13.5">schwannoma,</tspan><tspan x="268" dy="13.5">istiocitosi LCH</tspan></text><text class="ft fb" x="268" y="218" text-anchor="start"><tspan x="268" dy="0">CA 19-9</tspan></text><text class="ft" x="268" y="232" text-anchor="start"><tspan x="268" dy="0">pancreas</tspan><tspan x="268" dy="13.5">(adenocarcinoma)</tspan></text><text class="ft fb" x="268" y="293" text-anchor="start"><tspan x="268" dy="0">CA-125</tspan></text><text class="ft" x="268" y="307" text-anchor="start"><tspan x="268" dy="0">ovaio</tspan></text><text class="ft fb" x="268" y="336" text-anchor="start"><tspan x="268" dy="0">β-hCG</tspan></text><text class="ft" x="268" y="350" text-anchor="start"><tspan x="268" dy="0">mola idatiforme,</tspan><tspan x="268" dy="13.5">coriocarcinoma,</tspan><tspan x="268" dy="13.5">tumori germinali</tspan></text><text class="ft fb" x="268" y="421" text-anchor="start"><tspan x="268" dy="0">PSA</tspan></text><text class="ft" x="268" y="435" text-anchor="start"><tspan x="268" dy="0">prostata</tspan></text><rect class="dashbox" x="12" y="476" width="356" height="42" rx="3"/><text class="ft fb" x="24" y="494" text-anchor="start"><tspan x="24" dy="0">LDH: non specifico, segnala carico o danno cellulare</tspan></text><text class="ft" x="24" y="510" text-anchor="start"><tspan x="24" dy="0">(linfomi, tumori germinali, melanoma)</tspan></text><rect class="fbx" x="4" y="538" width="372" height="320" rx="2"/><circle class="fbx k-info" cx="20" cy="558" r="10"/><text class="ft fb" x="20" y="562" text-anchor="middle">b</text><text class="ft fb" x="40" y="562">Come si usano</text><text class="ft" x="16" y="584" text-anchor="start"><tspan x="16" dy="0">Servono per seguire nel tempo la malattia, la risposta</tspan><tspan x="16" dy="13.5">alla terapia e le recidive. Un valore va letto insieme</tspan><tspan x="16" dy="13.5">a clinica e imaging.</tspan></text><path class="fl" d="M44 638L44 756L360 756"/><text class="ft" x="44" y="632" text-anchor="start"><tspan x="44" dy="0">Valore del marcatore</tspan></text><text class="ft" x="360" y="772" text-anchor="end"><tspan x="360" dy="0">Tempo</tspan></text><path class="fl dash" d="M44 726L360 726"/><text class="ft" x="50" y="721" text-anchor="start"><tspan x="50" dy="0">limite del laboratorio</tspan></text><path class="fl dash" d="M168 642L168 756"/><text class="ft" x="168" y="772" text-anchor="middle"><tspan x="168" dy="0">Terapia</tspan></text><path class="fl dash" d="M276 642L276 756"/><text class="ft" x="276" y="772" text-anchor="middle"><tspan x="276" dy="0">Recidiva</tspan></text><path class="fw" d="M50 660 C74 654 94 652 162 658 C178 688 190 722 212 744 C228 748 246 746 272 746 C306 742 326 678 352 662" style="stroke-width:2.6"/><circle class="fv anm" r="4.5" cx="0" cy="0"><animateMotion dur="8s" repeatCount="indefinite" path="M50 660 C74 654 94 652 162 658 C178 688 190 722 212 744 C228 748 246 746 272 746 C306 742 326 678 352 662"/></circle><text class="ft" x="52" y="788" text-anchor="start"><tspan x="52" dy="0">Andamento indicativo, senza valori</tspan></text><rect class="fbx k-warn" x="14" y="806" width="352" height="40" rx="3"/><text class="ft fb" x="24" y="824" text-anchor="start"><tspan x="24" dy="0">Da soli non fanno diagnosi: non sono specifici e</tspan><tspan x="24" dy="13.5">possono salire anche senza tumore.</tspan></text><rect class="fbx" x="4" y="870" width="372" height="134" rx="2"/><circle class="fbx k-info" cx="20" cy="890" r="10"/><text class="ft fb" x="20" y="894" text-anchor="middle">c</text><text class="ft fb" x="40" y="894">Per l'infermiere</text><text class="ft" x="16" y="916" text-anchor="start"><tspan x="16" dy="0">• Prelievo e invio con la richiesta del marcatore giusto</tspan><tspan x="16" dy="18">• Stesso laboratorio nei controlli successivi</tspan><tspan x="16" dy="18">  (metodi diversi, valori non confrontabili)</tspan><tspan x="16" dy="18">• Spiegare al paziente che un valore alto non</tspan><tspan x="16" dy="18">  significa avere un tumore</tspan></text></svg>`}
+{id:"fig-marcatori-tumorali",wide:1,t:"Marcatori tumorali: quale sostanza, per quale tumore",c:"Tavola illustrata sui marcatori tumorali (disegno originale; il video è solo spunto, non fonte). (a) Un busto con gli organi: a turno si accende l'organo con il suo marcatore. PSA prostata; CA-125 ovaio; CA 19-9 pancreas (adenocarcinoma); CA 15-3 mammella; CEA colon-retto, ma anche polmone, mammella, stomaco, pancreas; AFP carcinoma epatocellulare e tumori germinali; β-hCG mola idatiforme, coriocarcinoma, tumori germinali; calcitonina carcinoma midollare della tiroide; S-100 melanoma (nel sangue) e, sul tessuto, schwannoma e istiocitosi a cellule di Langerhans; ALP ossa e malattia di Paget (non specifico); VMA e HVA nelle urine neuroblastoma (bambini); LDH non specifico. Prostata, utero e ovaie, tiroide e osso sono ingranditi nei cerchi. (b) Da soli non fanno diagnosi: la curva è solo un andamento indicativo, senza valori. (c) Per l'infermiere: prelievo con la richiesta giusta, stesso laboratorio nei controlli, spiegare che un valore alto non vuol dire tumore.",enc:["marcatori-tumorali"],gl:["Marcatore tumorale"],st:/marcator[ei] tumoral|PSA|CA 19-9|CA-125|CEA|AFP/i,svg:(()=>{
+  const E=FT.e,R=" repeatCount=\"indefinite\"";
+  const S="var(--scrub)",A="var(--amber)",V="var(--vital)",INK="var(--ink)",CD="#3a93d6",GR="var(--ok)";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  const RB=`color-mix(in srgb,${V} 62%,${A})`;
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);const lh=o.lh||(o.s?13:15),fs=o.fs||(o.s?11:12.5);
+    return `<text class="ft${o.b?" fb":""}${o.h?" halo":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:${fs}px${o.s?";fill:color-mix(in srgb,var(--muted) 70%,var(--ink))":""}${o.st?";"+o.st:""}">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?lh:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  const mir=s=>`<g transform="translate(380,0) scale(-1,1)">${s}</g>`;
+  const N=11,DUR=20;
+  const an=i=>{const s=i/N,e=(i+1)/N,f=n=>n.toFixed(4);return `<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;${f(s)};${f(s+.012)};${f(e-.012)};${f(e)};1" dur="${DUR}s"${R}/>`;};
+  const HL=`fill:${S};fill-opacity:.3;stroke:${S};stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round`;
+  const HLL=`fill:none;stroke:${S};stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round`;
+  const ST=(c,p=70,w=1)=>`fill:none;stroke:${mx(c,p,INK)};stroke-width:${w};stroke-linejoin:round`;
+  let o="";
+  /* ---------- definizioni ---------- */
+  const lg=(id,x2,y2,stops)=>`<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}">${stops.map((s,i)=>`<stop offset="${s[0]}" style="stop-color:${s[1]}"/>`).join("")}</linearGradient>`;
+  const rg=(id,stops,cx=".4",cy=".35",r=".75")=>`<radialGradient id="${id}" cx="${cx}" cy="${cy}" r="${r}">${stops.map(s=>`<stop offset="${s[0]}" style="stop-color:${s[1]}"/>`).join("")}</radialGradient>`;
+  o+=`<defs>`
+   +`<filter id="mt-sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="2.2" stdDeviation="2.6" flood-color="#000" flood-opacity=".17"/></filter>`
+   +`<filter id="mt-sh3" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="1.4" stdDeviation="1.3" flood-color="#000" flood-opacity=".24"/></filter><filter id="mt-sh2" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.3" flood-color="#000" flood-opacity=".22"/></filter>`
+   +rg("mt-bg",[[0,mx(S,3)],[1,mx(S,11)]],".5",".35",".85")
+   +lg("mt-skin",1,0,[[0,mx(A,26)],[.28,mx(A,13)],[.5,mx(A,8)],[.72,mx(A,13)],[1,mx(A,26)]])
+   +`<linearGradient id="mt-rib" gradientUnits="userSpaceOnUse" x1="108" y1="0" x2="272" y2="0"><stop offset="0" style="stop-color:${INK};stop-opacity:0"/><stop offset=".25" style="stop-color:${INK};stop-opacity:.26"/><stop offset=".5" style="stop-color:${INK};stop-opacity:.3"/><stop offset=".75" style="stop-color:${INK};stop-opacity:.26"/><stop offset="1" style="stop-color:${INK};stop-opacity:0"/></linearGradient>`
+   +`<linearGradient id="mt-fg" x1="0" y1="0" x2="0" y2="1"><stop offset=".03" stop-color="#000"/><stop offset=".13" stop-color="#fff"/><stop offset=".82" stop-color="#fff"/><stop offset=".95" stop-color="#000"/></linearGradient>`
+   +`<mask id="mt-mk" maskUnits="userSpaceOnUse" x="0" y="30" width="380" height="450"><rect x="0" y="30" width="380" height="440" fill="url(#mt-fg)"/></mask>`
+   +rg("mt-lung",[[0,mx(CD,12)],[.6,mx(V,16)],[1,mx(V,32)]],".35",".3",".8")
+   +lg("mt-liver",1,1,[[0,mx(RB,50)],[1,mx(RB,76,INK)]])
+   +lg("mt-stom",1,1,[[0,mx(V,34)],[1,mx(V,56,INK)]])
+   +lg("mt-panc",0,1,[[0,mx(A,58)],[1,mx(A,40)]])
+   +lg("mt-kid",1,0,[[0,mx(V,68,INK)],[1,mx(V,44)]])
+   +lg("mt-adr",1,1,[[0,mx(A,80)],[1,mx(A,56)]])
+   +lg("mt-thy",0,1,[[0,mx(V,60)],[1,mx(V,78,INK)]])
+   +lg("mt-blad",0,1,[[0,mx(CD,28)],[1,mx(CD,48)]])
+   +lg("mt-prost",0,1,[[0,mx(A,60)],[1,mx(RB,52)]])
+   +lg("mt-utr",0,1,[[0,mx(V,40)],[1,mx(V,62,INK)]])
+   +rg("mt-brs",[[0,mx(A,6)],[1,mx(A,30)]],".45",".35",".75")
+   +rg("mt-ins",[[0,mx(S,2)],[1,mx(S,13)]],".5",".4",".8")
+   +`<pattern id="mt-trab" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0L7 7M7 0L0 7" style="stroke:${INK};stroke-opacity:.32;stroke-width:.9"/></pattern>`
+   +`<clipPath id="mt-cl1"><circle cx="0" cy="0" r="42"/></clipPath>`
+   +`<clipPath id="mt-cl2"><circle cx="0" cy="0" r="60"/></clipPath>`
+   +`<clipPath id="mt-cv" clipPathUnits="userSpaceOnUse"><rect x="40" y="0" width="330" height="3000"><animate attributeName="width" values="0;0;330;330" keyTimes="0;.05;.45;1" dur="12s"${R}/></rect></clipPath>`
+   +`</defs>`;
+  /* ====================== (a) ====================== */
+  const PH=730;
+  o+=`<rect x="4" y="6" width="372" height="${PH}" rx="18" style="fill:url(#mt-bg);stroke:${mx(INK,16)};stroke-width:1"/>`;
+  o+=`<circle cx="24" cy="26" r="10" style="fill:${mx(S,14)};stroke:${S};stroke-width:1.2"/>`+tx(24,30.5,"a",{a:"middle",b:1,s:1,st:"fill:var(--ink)"})+tx(40,30.5,"Quale sostanza, per quale organo",{b:1});
+  /* ---- busto ---- */
+  const segs=[[[21,52],[22,64],[24,76]],[[34,84],[58,86],[80,92]],[[88,94],[94,102],[95,114]],[[96,128],[90,138],[86,150]],[[82,162],[81,178],[80,196]],[[80,216],[78,238],[77,258]],[[76,278],[74,296],[75,320]],[[76,344],[82,362],[84,384]],[[86,404],[84,430],[82,450]],[[82,458],[82,462],[82,466]]];
+  const P0=[21,40],X=190,f1=n=>+n.toFixed(1);
+  let tp=`M${X+P0[0]} ${P0[1]}`;const nodes=[P0];
+  segs.forEach(s=>{tp+=`C${X+s[0][0]} ${s[0][1]} ${X+s[1][0]} ${s[1][1]} ${X+s[2][0]} ${s[2][1]}`;nodes.push(s[2]);});
+  tp+=`L${X-82} 466`;
+  for(let i=segs.length-1;i>=0;i--){const s=segs[i],t=nodes[i];tp+=`C${X-s[1][0]} ${s[1][1]} ${X-s[0][0]} ${s[0][1]} ${X-t[0]} ${t[1]}`;}
+  tp+="Z";
+  /* pelvi, ossa (dietro) */
+  const pelv=`<path d="M257 352C268 378 264 410 244 430C230 442 214 448 198 451" style="fill:none;stroke:${INK};stroke-opacity:.12;stroke-width:9;stroke-linecap:round"/>`;
+  let g=pelv+mir(pelv),gW;
+  g+=`<path d="${tp}" style="fill:url(#mt-skin);stroke:${mx(A,66,INK)};stroke-opacity:.8;stroke-width:1.3;stroke-linejoin:round"/>`;
+  /* muscoli del collo e trapezio */
+  const neckm=`<path d="M174 46C176 66 184 84 190 98" style="${ST(INK,100,1)};stroke-opacity:.28;stroke-linecap:round"/><path d="M168 82C150 86 128 90 100 100" style="${ST(INK,100,1)};stroke-opacity:.18;stroke-linecap:round"/>`;
+  g+=neckm+mir(neckm);
+  gW=g;g="";
+  /* trachea e bronchi */
+  gW+=`<rect x="184" y="46" width="12" height="62" rx="3" style="fill:${mx(CD,16)};stroke:${mx(CD,60,INK)};stroke-opacity:.8;stroke-width:1"/>`;
+  gW+=`<path d="${[52,58,64,70,76,82,88,94,100].map(y=>`M184 ${y}H196`).join("")}" style="stroke:${INK};stroke-opacity:.22;stroke-width:.8"/>`;
+  const bron=`<path d="M190 108C182 116 172 122 160 134M180 116C174 126 170 140 168 156M170 128C158 130 146 140 140 156M162 150C152 156 144 170 140 190" style="fill:none;stroke:${mx(CD,50,INK)};stroke-opacity:.5;stroke-width:1.6;stroke-linecap:round"/>`;
+  /* polmoni */
+  const lungR=`<path d="M180 112C170 104 148 104 136 124C126 144 121 180 125 208C127 226 142 237 162 237C174 237 181 233 181 227L181 150C181 134 184 122 180 112Z" style="fill:url(#mt-lung);fill-opacity:.9;stroke:${mx(V,50,INK)};stroke-opacity:.7;stroke-width:1.1;stroke-linejoin:round"/>`
+   +`<path d="M124 161C146 165 164 161 181 154M127 207C148 200 168 186 181 169" style="fill:none;stroke:${mx(V,55,INK)};stroke-opacity:.55;stroke-width:1.1;stroke-linecap:round"/>`;
+  const lungL=`<path d="M200 112C210 104 232 104 244 124C254 146 259 182 255 208C253 226 238 237 218 237C206 237 199 233 199 227C201 214 214 206 211 194C205 178 203 164 203 150C203 134 199 124 200 112Z" style="fill:url(#mt-lung);fill-opacity:.9;stroke:${mx(V,50,INK)};stroke-opacity:.7;stroke-width:1.1;stroke-linejoin:round"/>`
+   +`<path d="M256 198C238 194 218 180 206 162" style="fill:none;stroke:${mx(V,55,INK)};stroke-opacity:.55;stroke-width:1.1;stroke-linecap:round"/>`;
+  g+=lungR+lungL+bron+mir(bron);
+  /* scheletro del torace */
+  const rib=(y,ex,ey)=>`<path d="M196 ${y}C${190+ex*.5} ${y-7} ${190+ex*.9} ${y-3} ${190+ex} ${y+ey}" style="fill:none;stroke:url(#mt-rib);stroke-width:2.6;stroke-linecap:round"/>`;
+  const rd=[[112,50,14],[126,62,17],[140,70,20],[154,74,22],[168,72,24],[182,66,24],[196,56,22]];
+  const ribs=rd.map(r=>rib(...r)).join("");
+  const ribsL=rd.map(r=>`<path d="M184 ${r[0]}C${190-r[1]*.5} ${r[0]-7} ${190-r[1]*.9} ${r[0]-3} ${190-r[1]} ${r[0]+r[2]}" style="fill:none;stroke:url(#mt-rib);stroke-width:2.6;stroke-linecap:round"/>`).join("");
+  g+=ribs+ribsL;
+  const clav=`<path d="M186 104C172 107 156 96 134 98C122 99 112 102 106 107" style="fill:none;stroke:${INK};stroke-opacity:.3;stroke-width:6.2;stroke-linecap:round"/><path d="M186 104C172 107 156 96 134 98C122 99 112 102 106 107" style="fill:none;stroke:${mx(A,26)};stroke-width:4;stroke-linecap:round"/>`;
+  g+=clav+mir(clav);
+  g+=`<rect x="185" y="104" width="10" height="84" rx="5" style="fill:${mx(A,24)};stroke:${INK};stroke-opacity:.32;stroke-width:1"/><path d="M186 124H194M186 146H194M186 168H194" style="stroke:${INK};stroke-opacity:.2;stroke-width:1"/>`;
+  /* mammelle */
+  const brs=(s)=>`<ellipse cx="144" cy="210" rx="19" ry="16" ${s}/>`;
+  const brsAll=s=>brs(s)+`<ellipse cx="236" cy="210" rx="19" ry="16" ${s}/>`;
+  const brsDet=`<path d="M126 214C130 226 158 228 162 214" style="${ST(A,60,1)};stroke-opacity:.6"/><circle cx="144" cy="214" r="2" style="fill:${mx(V,40,INK)};fill-opacity:.7"/>`;
+  g+=brsAll(`style="fill:url(#mt-brs);fill-opacity:.8;stroke:${mx(A,60,INK)};stroke-opacity:.5;stroke-width:1"`)+brsDet+mir(brsDet);
+  /* reni, pancreas, fegato, stomaco, surreni */
+  const kidL=(s)=>`<path d="M156 292C145 292 140 308 142 324C144 340 153 349 160 343C165 339 158 330 160 318C162 306 167 294 156 292Z" ${s}/>`;
+  g+=kidL(`style="fill:url(#mt-kid);stroke:${mx(V,60,INK)};stroke-width:1"`)+mir(kidL(`style="fill:url(#mt-kid);stroke:${mx(V,60,INK)};stroke-width:1"`));
+  g+=`<path d="M146 308C151 306 156 310 158 316M146 326C151 324 154 328 156 333" style="fill:none;stroke:#fff;stroke-opacity:.25;stroke-width:1.2;stroke-linecap:round"/>`+mir(`<path d="M147 300C152 298 158 302 160 308M147 318C152 316 156 320 158 324" style="fill:none;stroke:#fff;stroke-opacity:.25;stroke-width:1.2;stroke-linecap:round"/>`);
+  const panc=(s)=>`<path d="M168 302C172 296 184 300 188 306C200 312 214 310 228 298C238 290 248 280 256 274C262 272 264 278 258 286C250 298 238 312 220 318C204 322 190 320 182 316C172 314 164 308 168 302Z" ${s}/>`;
+  g+=panc(`style="fill:url(#mt-panc);stroke:${mx(A,56,INK)};stroke-width:1;stroke-linejoin:round"`);
+  g+=`<path d="M180 310C198 316 216 312 234 300" style="fill:none;stroke:${mx(A,70,INK)};stroke-opacity:.5;stroke-width:1.1;stroke-dasharray:1.5 2.5"/>`;
+  const liver=(s)=>`<path d="M122 238C124 228 150 223 176 225C192 226 202 229 204 237C205 247 194 254 184 258C176 262 172 272 160 276C146 280 130 272 124 258C121 250 121 244 122 238Z" ${s}/>`;
+  g+=liver(`style="fill:url(#mt-liver);stroke:${mx(RB,60,INK)};stroke-width:1.1;stroke-linejoin:round"`);
+  g+=`<path d="M177 226C180 238 182 250 184 258M140 232C134 244 134 258 140 270M158 230C154 244 156 258 160 274" style="fill:none;stroke:${mx(RB,70,INK)};stroke-opacity:.5;stroke-width:1.1;stroke-linecap:round"/>`;
+  g+=`<path d="M168 262C172 262 176 268 174 276C172 280 166 278 166 272Z" style="fill:${mx(GR,26)};stroke:${mx(GR,50,INK)};stroke-width:.9"/>`;
+  const stom=(s)=>`<path d="M198 236C200 226 226 224 238 236C252 250 260 270 250 286C242 298 222 302 208 296C198 292 190 296 182 292L182 284C192 284 198 278 199 268C200 256 196 246 198 236Z" ${s}/>`;
+  g+=stom(`style="fill:url(#mt-stom);stroke:${mx(V,60,INK)};stroke-width:1.1;stroke-linejoin:round"`);
+  g+=`<path d="M208 244C218 238 234 242 242 254M210 262C220 258 236 262 244 272" style="fill:none;stroke:#fff;stroke-opacity:.25;stroke-width:1.2;stroke-linecap:round"/>`;
+  const adr=(s)=>`<path d="M154 292L162 283L168 292L160 297Z" ${s}/>`;
+  const adrBase=`style="fill:url(#mt-adr);stroke:${mx(A,70,INK)};stroke-width:.9;stroke-linejoin:round"`;
+  g+=adr(adrBase)+mir(adr(adrBase));
+  /* intestino tenue (appena accennato) */
+  const si=(y,p)=>`M154 ${y}C162 ${y-8} 170 ${y+8} 178 ${y}S194 ${y-8+p} 202 ${y}S218 ${y+8-p} 226 ${y}`;
+  g+=`<g style="fill:none;stroke:${mx(V,40,INK)};stroke-opacity:.2;stroke-width:5;stroke-linecap:round"><path d="${si(374,0)}"/><path d="${si(385,2)}"/><path d="${si(396,-2)}"/></g>`;
+  /* colon a cornice */
+  const colD="M128 412L128 352C128 338 142 334 152 342C168 356 212 356 228 342C238 334 252 338 252 352L252 394C252 406 238 412 230 405C220 396 206 400 202 410L194 421";
+  const colW=(w,st)=>`<path d="${colD}" style="fill:none;${st};stroke-width:${w};stroke-linecap:round;stroke-linejoin:round"/>`;
+  g+=colW(15.6,`stroke:${mx(V,56,INK)};stroke-opacity:.85`)+colW(13,`stroke:${mx(V,34)}`);
+  g+=`<path d="${colD}" style="fill:none;stroke:${mx(V,62,INK)};stroke-opacity:.5;stroke-width:13;stroke-dasharray:1.3 7.2"/>`;
+  g+=`<path d="M127 408L127 354" style="fill:none;stroke:#fff;stroke-opacity:.35;stroke-width:2.4;stroke-linecap:round"/>`;
+  g+=`<path d="M130 412C132 424 140 424 142 418" style="fill:none;stroke:${mx(V,56,INK)};stroke-width:3.2;stroke-linecap:round"/>`;
+  /* vescica */
+  const blad=(s)=>`<path d="M176 428C176 418 204 418 204 428C206 440 199 448 190 448C181 448 174 440 176 428Z" ${s}/>`;
+  g+=blad(`style="fill:url(#mt-blad);stroke:${mx(CD,70,INK)};stroke-width:1"`);
+  /* tiroide */
+  const thy=(s)=>`<path d="M187 87C182 80 171 82 169 90C167 98 173 105 181 103C185 101 187 95 187 87Z" ${s}/><path d="M193 87C198 80 209 82 211 90C213 98 207 105 199 103C195 101 193 95 193 87Z" ${s}/><rect x="186" y="93" width="8" height="5" rx="2" ${s}/>`;
+  g+=thy(`style="fill:url(#mt-thy);stroke:${mx(V,60,INK)};stroke-width:.9"`);
+  /* neo (melanoma) */
+  g+=`<circle cx="260" cy="182" r="5.2" style="fill:${mx(A,40)};stroke:${mx(A,60,INK)};stroke-opacity:.5;stroke-width:.8"/><circle cx="260" cy="182" r="2.8" style="fill:${mx(INK,70)}"/>`;
+  o+=`<g mask="url(#mt-mk)">${gW}</g><g filter="url(#mt-sh3)">${g}</g>`;
+
+  /* ---- ingrandimenti ---- */
+  const inset=(cx,cy,r,clipId,content)=>
+    `<circle cx="${cx}" cy="${cy}" r="${r+3}" style="fill:var(--paper)" filter="url(#mt-sh)"/>`
+    +`<g transform="translate(${cx},${cy})"><circle r="${r}" style="fill:url(#mt-ins)"/><g clip-path="url(#${clipId})">${content}</g></g>`
+    +`<circle cx="${cx}" cy="${cy}" r="${r}" style="fill:none;stroke:${mx(INK,38)};stroke-width:1.2"/>`;
+  /* tiroide */
+  const thyIn=(s,s2)=>`<path d="M-6 6C-9 -8 -20 -26 -29 -14C-35 0 -28 24 -15 29C-8 30 -6 22 -6 6Z" ${s}/><path d="M6 6C9 -8 20 -26 29 -14C35 0 28 24 15 29C8 30 6 22 6 6Z" ${s}/><path d="M-7 4C-3 10 3 10 7 4L7 13C3 18 -3 18 -7 13Z" ${s}/>`;
+  const thyBase=`style="fill:url(#mt-thy);stroke:${mx(V,62,INK)};stroke-width:1.2;stroke-linejoin:round"`;
+  const thyInC=`<rect x="-9" y="-44" width="18" height="88" rx="4" style="fill:${mx(CD,16)};stroke:${mx(CD,60,INK)};stroke-opacity:.8;stroke-width:1"/>`
+   +`<path d="${[-36,-27,-18,-9,0,9,18,27,36].map(y=>`M-9 ${y}H9`).join("")}" style="stroke:${INK};stroke-opacity:.24;stroke-width:.9"/>`
+   +thyIn(thyBase)+`<path d="M-20 -12C-24 -2 -22 12 -18 20M20 -12C24 -2 22 12 18 20" style="fill:none;stroke:#fff;stroke-opacity:.3;stroke-width:1.6;stroke-linecap:round"/>`;
+  o+=inset(328,76,42,"mt-cl1",thyInC+tx(0,3,"tiroide",{a:"middle",s:1,h:1,b:1,st:"fill:var(--ink)"})+tx(0,-28,"trachea",{a:"middle",s:1,h:1,st:"fill:var(--ink)"}));
+  /* osso */
+  const boneC=`<g transform="rotate(-34)"><rect x="-62" y="-19" width="124" height="38" rx="15" style="fill:${mx(A,24)};stroke:${mx(INK,55)};stroke-width:1.2"/><rect x="-58" y="-12" width="116" height="24" rx="10" style="fill:${mx(V,14)};stroke:${mx(INK,30)};stroke-width:.8"/><rect x="-58" y="-12" width="116" height="24" rx="10" style="fill:url(#mt-trab)"/><path d="M-50 -16H50" style="stroke:#fff;stroke-opacity:.45;stroke-width:1.6;stroke-linecap:round"/></g>`;
+  o+=inset(52,76,42,"mt-cl1",boneC+tx(0,33,"osso",{a:"middle",s:1,h:1,st:"fill:var(--ink)"}));
+  /* prostata */
+  const prC=`<path d="M-31 -62L-31 -34C-31 -22 -17 -18 -6 -18H6C17 -18 31 -22 31 -34L31 -62Z" style="fill:url(#mt-blad);stroke:${mx(CD,70,INK)};stroke-width:1.1"/>`
+   +`<path d="M-46 -26C-36 -10 -22 -10 -8 -14M46 -26C36 -10 22 -10 8 -14" style="fill:none;stroke:${mx(A,55,INK)};stroke-opacity:.8;stroke-width:3.4;stroke-linecap:round"/>`
+   +`<path d="M-27 -15C-31 6 -21 28 0 30C21 28 31 6 27 -15C14 -22 -14 -22 -27 -15Z" style="fill:url(#mt-prost);stroke:${mx(RB,60,INK)};stroke-width:1.2;stroke-linejoin:round"/>`
+   +`<path d="M-16 -4C-10 4 -8 14 -10 22M16 -4C10 4 8 14 10 22" style="fill:none;stroke:#fff;stroke-opacity:.28;stroke-width:1.2;stroke-linecap:round"/>`
+   +`<path d="M0 -20V64" style="fill:none;stroke:${mx(CD,60,INK)};stroke-width:7;stroke-linecap:round"/><path d="M0 -18V62" style="fill:none;stroke:${mx(CD,18)};stroke-width:3.4;stroke-linecap:round"/>`;
+  const prLab=tx(0,-42,"vescica",{a:"middle",s:1,h:1,st:"fill:var(--ink)"})+tx(0,8,"prostata",{a:"middle",s:1,h:1,b:1,st:"fill:var(--ink)"})+tx(9,38,"uretra",{s:1,h:1,st:"fill:var(--ink)"});
+  o+=inset(94,566,60,"mt-cl2",prC+prLab);
+  /* utero */
+  const utC=(()=>{
+    const side=`<path d="M-17 -26C-28 -36 -38 -34 -46 -24" style="fill:none;stroke:${mx(V,62,INK)};stroke-width:5.2;stroke-linecap:round"/><path d="M-17 -26C-28 -36 -38 -34 -46 -24" style="fill:none;stroke:${mx(V,28)};stroke-width:2.6;stroke-linecap:round"/>`
+      +`<path d="M-48 -26C-53 -24 -54 -18 -52 -15M-48 -26C-51 -30 -55 -29 -56 -25" style="fill:none;stroke:${mx(V,62,INK)};stroke-width:1.6;stroke-linecap:round"/>`
+      +`<ellipse cx="-42" cy="-4" rx="10" ry="7.5" transform="rotate(-24 -42 -4)" style="fill:${mx(A,46)};stroke:${mx(A,70,INK)};stroke-width:1.1"/><circle cx="-45" cy="-5" r="2" style="fill:#fff;fill-opacity:.7"/><circle cx="-38" cy="-1" r="1.6" style="fill:#fff;fill-opacity:.6"/>`
+      +`<path d="M-14 -18C-24 -8 -34 -6 -34 -6" style="fill:none;stroke:${mx(INK,50)};stroke-opacity:.5;stroke-width:1;stroke-dasharray:2 2"/>`;
+    return side+mir2(side)
+      +`<rect x="-8" y="30" width="16" height="36" style="fill:${mx(V,22)};stroke:${mx(V,60,INK)};stroke-width:1"/>`
+      +`<path d="M0 -36C-17 -36 -24 -26 -22 -10C-20 6 -14 18 -11 28L-9 38L9 38L11 28C14 18 20 6 22 -10C24 -26 17 -36 0 -36Z" style="fill:url(#mt-utr);stroke:${mx(V,62,INK)};stroke-width:1.2;stroke-linejoin:round"/>`
+      +`<path d="M-11 -22L11 -22L0 14Z" style="fill:${mx(V,12)};stroke:${mx(V,60,INK)};stroke-opacity:.6;stroke-width:.9;stroke-linejoin:round"/>`
+      +`<path d="M-17 -26C-14 -16 -12 0 -8 22" style="fill:none;stroke:#fff;stroke-opacity:.28;stroke-width:1.4;stroke-linecap:round"/>`;
+    function mir2(s){return `<g transform="scale(-1,1)">${s}</g>`}
+  })();
+  const utLab=tx(0,2,"utero",{a:"middle",s:1,h:1,b:1,st:"fill:var(--ink)"})+tx(-42,17,"ovaio",{a:"middle",s:1,h:1,st:"fill:var(--ink)"})+tx(42,17,"ovaio",{a:"middle",s:1,h:1,st:"fill:var(--ink)"});
+  o+=inset(280,566,60,"mt-cl2",utC+utLab);
+  /* collegamento bacino -> ingrandimenti */
+  o+=`<ellipse cx="190" cy="438" rx="26" ry="15" style="fill:none;stroke:${mx(INK,55)};stroke-width:1.1;stroke-dasharray:3 3"/>`;
+  const ldP=(d,x,y)=>`<path d="${d}" style="fill:none;stroke:${mx(INK,50)};stroke-width:1"/><circle cx="${x}" cy="${y}" r="2" style="fill:${mx(INK,70)}"/>`;
+  o+=ldP("M166 445C140 466 118 478 108 507",166,445)+ldP("M214 445C238 466 256 478 266 507",214,445);
+  /* tag */
+  /* ---- pillole ---- */
+  const PW=86,PHt=32;
+  const pill=(x,y,name,sub,k)=>`<rect x="${x}" y="${y}" width="${PW}" height="${PHt}" rx="16" style="fill:var(--paper);stroke:${mx(INK,26)};stroke-width:1" filter="url(#mt-sh2)"/>`
+    +tx(x+PW/2,y+14.5,name,{a:"middle",b:1,fs:12.5})+tx(x+PW/2,y+27,sub,{a:"middle",s:1});
+  const pillHL=(x,y)=>`<rect x="${x}" y="${y}" width="${PW}" height="${PHt}" rx="16" style="fill:${mx(S,16)};stroke:${S};stroke-width:2"/>`;
+  const lead=(d,x,y)=>`<path d="${d}" style="fill:none;stroke:${mx(INK,50)};stroke-width:1"/><circle cx="${x}" cy="${y}" r="2.1" style="fill:${mx(INK,72)}"/>`;
+  const leadHL=d=>`<path d="${d}" style="${HLL};stroke-width:1.8"/>`;
+  /* definizione dei marcatori */
+  const M=[
+   {n:"Calcitonina",s:"tiroide",x:290,y:122,d:"M286 82C262 86 240 90 214 91",ex:214,ey:91,hl:()=>thy(`style="${HL}"`)+`<circle cx="328" cy="76" r="45" style="${HLL};stroke-width:3"/>`},
+   {n:"ALP",s:"ossa",x:8,y:122,d:"M93 88C106 92 120 96 133 99",ex:133,ey:99,hl:()=>`<g style="fill:none;stroke:${S};stroke-width:3;stroke-linecap:round"><path d="M186 104C172 107 156 96 134 98C122 99 112 102 106 107"/>${mir(`<path d="M186 104C172 107 156 96 134 98C122 99 112 102 106 107"/>`)}</g><rect x="185" y="104" width="10" height="84" rx="5" style="${HL};stroke-width:1.6"/><g style="fill:none;stroke:${S};stroke-opacity:.55;stroke-width:1.6;stroke-linecap:round">${rd.map(r=>`<path d="M196 ${r[0]}C${190+r[1]*.5} ${r[0]-7} ${190+r[1]*.9} ${r[0]-3} ${190+r[1]} ${r[0]+r[2]}"/><path d="M184 ${r[0]}C${190-r[1]*.5} ${r[0]-7} ${190-r[1]*.9} ${r[0]-3} ${190-r[1]} ${r[0]+r[2]}"/>`).join("")}</g><circle cx="52" cy="76" r="45" style="${HLL};stroke-width:3"/>`},
+   {n:"S-100",s:"pelle",x:290,y:166,d:"M290 182H267",ex:265,ey:182,hl:()=>`<circle cx="260" cy="182" r="10" style="${HL}"/>`},
+   {n:"CA 15-3",s:"mammella",x:4,y:194,d:"M90 210H124",ex:125,ey:210,hl:()=>brsAll(`style="${HL}"`)},
+   {n:"AFP",s:"fegato",x:4,y:240,d:"M90 256H121",ex:122,ey:256,hl:()=>liver(`style="${HL}"`)},
+   {n:"CA 19-9",s:"pancreas",x:290,y:236,d:"M290 252L263 276",ex:261,ey:276,hl:()=>panc(`style="${HL}"`)},
+   {n:"VMA · HVA",s:"surrene",x:4,y:286,d:"M90 302L156 291",ex:157,ey:291,hl:()=>`<circle cx="161" cy="289" r="9" style="${HL}"/><circle cx="219" cy="289" r="9" style="${HL}"/>`},
+   {n:"CEA",s:"colon-retto",x:290,y:340,d:"M290 356H260",ex:259,ey:356,hl:()=>colW(17.5,`stroke:${S};stroke-opacity:.55`)},
+   {n:"PSA",s:"prostata",x:50,y:634,d:null,hl:()=>`<circle cx="94" cy="566" r="63" style="${HLL};stroke-width:3.2"/>`},
+   {n:"CA-125",s:"ovaio",x:190,y:634,d:null,hl:()=>`<circle cx="280" cy="566" r="63" style="${HLL};stroke-width:3.2"/><ellipse cx="236" cy="562" rx="14" ry="11" transform="rotate(-24 236 562)" style="${HL}"/><ellipse cx="324" cy="562" rx="14" ry="11" transform="rotate(24 324 562)" style="${HL}"/>`},
+   {n:"β-hCG",s:"utero",x:282,y:634,d:null,hl:()=>`<circle cx="280" cy="566" r="63" style="${HLL};stroke-width:3.2"/><path d="M280 530C263 530 256 540 258 556C260 572 266 584 269 594L271 604L289 604L291 594C294 584 300 572 302 556C304 540 297 530 280 530Z" style="${HL}"/>`}
+  ];
+  /* strato fisso: tutte le pillole e le linee */
+  M.forEach(m=>{if(m.d)o+=lead(m.d,m.ex,m.ey);});
+  M.forEach(m=>{o+=pill(m.x,m.y,m.n,m.s);});
+  /* strato animato: evidenza a turno */
+  M.forEach((m,i)=>{o+=`<g opacity="0">${an(i)}${m.hl()}${m.d?leadHL(m.d):""}${pillHL(m.x,m.y)}${tx(m.x+PW/2,m.y+14.5,m.n,{a:"middle",b:1,fs:12.5})}${tx(m.x+PW/2,m.y+27,m.s,{a:"middle",s:1})}</g>`;});
+  /* didascalie degli ingrandimenti */
+  o+=tx(94,688,["Ingrandimento: prostata","e uretra sotto la vescica"],{a:"middle",s:1});
+  o+=tx(280,688,["Ingrandimento: utero,","tube e ovaie"],{a:"middle",s:1});
+  o+=tx(190,716,"Disegno schematico: forme e posizioni semplificate",{a:"middle",s:1,st:"font-style:italic"});
+
+  /* ====================== oltre l'organo ====================== */
+  let Y=PH+20;
+  const card=(y,h,k)=>`<rect x="4" y="${y}" width="372" height="${h}" rx="16" style="fill:${k==="warn"?mx(A,9):"var(--paper)"};stroke:${k==="warn"?mx(A,46):mx(INK,18)};stroke-width:1${k==="dash"?";stroke-dasharray:5 4":""}" filter="url(#mt-sh2)"/>`;
+  const badge=(y,l,t)=>`<circle cx="24" cy="${y+20}" r="10" style="fill:${mx(S,14)};stroke:${S};stroke-width:1.2"/>`+tx(24,y+24.5,l,{a:"middle",b:1,s:1,st:"fill:var(--ink)"})+tx(40,y+24.5,t,{b:1});
+  const rows=[["CEA",["colon-retto; anche polmone, mammella,","stomaco, pancreas"]],["AFP",["carcinoma epatocellulare e tumori germinali"]],["β-hCG",["mola idatiforme, coriocarcinoma,","tumori germinali"]],["Calcitonina",["carcinoma midollare della tiroide"]],["CA 19-9",["adenocarcinoma del pancreas"]],["S-100",["melanoma (nel sangue); sul tessuto","schwannoma, istiocitosi a cellule di Langerhans"]],["ALP",["ossa, malattia di Paget; non specifico"]],["VMA · HVA",["nelle urine: neuroblastoma (bambini)"]]];
+  const h1=44+rows.reduce((a,r)=>a+r[1].length*13+9,0)+4;
+  o+=card(Y,h1);o+=badge(Y,"+","Oltre l'organo: per quali tumori");
+  let ry=Y+50;
+  rows.forEach(r=>{o+=tx(18,ry,r[0],{b:1,fs:12});o+=tx(98,ry,r[1],{s:1,lh:13});ry+=r[1].length*13+9;});
+  Y+=h1+14;
+  /* LDH a parte */
+  o+=card(Y,52,"dash");
+  o+=tx(18,Y+22,"LDH",{b:1,fs:13})+tx(62,Y+22,"non specifico",{b:1,fs:12});
+  o+=tx(18,Y+40,"non indica un organo: va sempre letto con il quadro clinico",{s:1});
+  Y+=52+16;
+
+  /* ====================== (b) come si usano ====================== */
+  const bh=236;
+  o+=card(Y,bh);o+=badge(Y,"b","Come si usano");
+  o+=`<rect x="16" y="${Y+40}" width="348" height="38" rx="10" style="fill:${mx(A,16)};stroke:${A};stroke-width:1.2"/>`;
+  o+=`<path d="M34 ${Y+52}L42 ${Y+66}H26Z" style="fill:${A};stroke:${A};stroke-width:2;stroke-linejoin:round"/><path d="M34 ${Y+55}V${Y+60}" style="stroke:var(--paper);stroke-width:1.6;stroke-linecap:round"/>`;
+  o+=tx(54,Y+55,"Da soli non fanno diagnosi",{b:1,fs:13})+tx(54,Y+70,"servono per seguire la malattia nel tempo",{s:1});
+  const cy0=Y+96,base=cy0+108;
+  /* assi */
+  o+=`<path d="M44 ${cy0}V${base}H356" style="fill:none;stroke:${mx(INK,50)};stroke-width:1.3;stroke-linecap:round"/>`;
+  o+=`<path d="M40 ${cy0+5}L44 ${cy0-1}L48 ${cy0+5}M350 ${base-4}L356 ${base}L350 ${base+4}" style="fill:none;stroke:${mx(INK,50)};stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round"/>`;
+  o+=tx(52,cy0+4,"livello del marcatore (indicativo)",{s:1});
+  o+=tx(354,base-8,"tempo",{a:"end",s:1});
+  /* fasce */
+  o+=`<rect x="114" y="${cy0+14}" width="44" height="${base-cy0-14}" style="fill:${mx(S,12)}"/>`;
+  o+=`<path d="M114 ${cy0+14}V${base}M158 ${cy0+14}V${base}M278 ${cy0+14}V${base}" style="stroke:${mx(INK,40)};stroke-width:1;stroke-dasharray:4 4"/>`;
+  const cv=`M48 ${cy0+40}C66 ${cy0+34} 94 ${cy0+30} 112 ${cy0+34}C128 ${cy0+38} 136 ${cy0+86} 168 ${cy0+88}C204 ${cy0+90} 244 ${cy0+90} 268 ${cy0+86}C292 ${cy0+80} 310 ${cy0+50} 346 ${cy0+34}`;
+  o+=`<path d="${cv}" style="fill:none;stroke:${mx(INK,12)};stroke-width:3.2;stroke-linecap:round"/>`;
+  o+=`<g clip-path="url(#mt-cv)"><path d="${cv}" style="fill:none;stroke:${S};stroke-width:3.4;stroke-linecap:round"/></g>`;
+  o+=`<circle cx="76" cy="${cy0+33}" r="4.5" style="fill:${A};stroke:var(--paper);stroke-width:1.5"/><circle cx="200" cy="${cy0+89}" r="4.5" style="fill:${GR};stroke:var(--paper);stroke-width:1.5"/><circle cx="342" cy="${cy0+36}" r="4.5" style="fill:${V};stroke:var(--paper);stroke-width:1.5"/>`;
+  o+=tx(76,base+16,"diagnosi",{a:"middle",s:1})+tx(136,base+16,"terapia",{a:"middle",s:1})+tx(218,base+16,"controlli",{a:"middle",s:1})+tx(318,base+16,"recidiva",{a:"middle",s:1});
+  Y+=bh+14;
+
+  /* ====================== (c) per l'infermiere ====================== */
+  const ch=178;
+  o+=card(Y,ch);o+=badge(Y,"c","Per l'infermiere");
+  const row=(y,icon,t1,t2)=>`<circle cx="42" cy="${y}" r="20" style="fill:${mx(S,12)};stroke:${mx(S,50)};stroke-width:1"/>${icon(42,y)}${tx(74,y-3,t1,{b:1,fs:12.5})}${tx(74,y+12,t2,{s:1})}`;
+  const icTube=(x,y)=>`<path d="M${x-5} ${y-12}H${x+5}V${y+6}C${x+5} ${y+13} ${x-5} ${y+13} ${x-5} ${y+6}Z" style="fill:var(--paper);stroke:${mx(INK,70)};stroke-width:1.4;stroke-linejoin:round"/><path d="M${x-4.2} ${y-1}H${x+4.2}V${y+6}C${x+4.2} ${y+12} ${x-4.2} ${y+12} ${x-4.2} ${y+6}Z" style="fill:${V};fill-opacity:.75"/><path d="M${x-7} ${y-12}H${x+7}" style="stroke:${mx(INK,70)};stroke-width:2;stroke-linecap:round"/>`;
+  const icLab=(x,y)=>`<path d="M${x-4} ${y-12}H${x+4}M${x-3} ${y-12}V${y-2}L${x-10} ${y+9}C${x-11} ${y+12} ${x-9} ${y+13} ${x-7} ${y+13}H${x+7}C${x+9} ${y+13} ${x+11} ${y+12} ${x+10} ${y+9}L${x+3} ${y-2}V${y-12}" style="fill:var(--paper);stroke:${mx(INK,70)};stroke-width:1.4;stroke-linejoin:round"/><path d="M${x-7} ${y+6}H${x+7}L${x+9} ${y+10}H${x-9}Z" style="fill:${S};fill-opacity:.55"/>`;
+  const icTalk=(x,y)=>`<path d="M${x-11} ${y-9}H${x+11}V${y+5}H${x-1}L${x-6} ${y+11}V${y+5}H${x-11}Z" style="fill:var(--paper);stroke:${mx(INK,70)};stroke-width:1.4;stroke-linejoin:round"/><path d="M${x-6} ${y-2}H${x+6}M${x-6} ${y+2}H${x+2}" style="stroke:${mx(INK,70)};stroke-width:1.2;stroke-linecap:round"/>`;
+  o+=row(Y+56,icTube,"Prelievo con la richiesta giusta","l'esame richiesto, nella provetta prevista");
+  o+=row(Y+102,icLab,"Stesso laboratorio nei controlli","i valori si confrontano solo se il metodo è lo stesso");
+  o+=row(Y+148,icTalk,"Spiegare: valore alto non vuol dire tumore","da soli non fanno diagnosi");
+  Y+=ch+8;
+  const VH=Y;
+  return `<svg viewBox="0 0 380 ${VH}" role="img" aria-label="Marcatori tumorali: quale sostanza per quale tumore. (a) Un busto umano con gli organi: calcitonina alla tiroide, ALP alle ossa, S-100 alla pelle, CA 15-3 alla mammella, AFP al fegato, CA 19-9 al pancreas, VMA e HVA al surrene, CEA al colon-retto; due ingrandimenti separati mostrano la prostata (PSA) e utero, tube e ovaie (CA-125 e beta-hCG). A turno si evidenzia ogni organo con la sua etichetta. Sotto, i tumori oltre l'organo e il LDH, che non è specifico. (b) Come si usano: da soli non fanno diagnosi, servono per seguire la malattia; curva indicativa senza valori che scende dopo la terapia e risale alla recidiva. (c) Per l'infermiere: prelievo con la richiesta giusta, stesso laboratorio nei controlli, spiegare che un valore alto non vuol dire tumore.">${o}</svg>`;
+})()}
 ];
