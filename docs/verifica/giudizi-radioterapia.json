@@ -1,0 +1,100 @@
+[
+ {
+  "id": "radioterapia#p1",
+  "fonte": "PMID 32850333; PMID 32669231",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "La quarta R è ridistribuzione (reassortment); schema giornaliero standard con 'di solito'."
+ },
+ {
+  "id": "radioterapia#p2",
+  "fonte": "definizioni generali; PMID 32850333 per SBRT/SABR",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Classificazione da conoscenza generale, nessun dato numerico; pagina ufficiale non letta."
+ },
+ {
+  "id": "radioterapia#p3",
+  "fonte": "PMID 37991196; PMID 27339115",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "FAST-Forward 26 Gy/5 non inferiore a 40 Gy/15 (diff. -0,7%, IC -1,3/0,3); CHHiP 60 Gy/20 non inferiore a 74 Gy/37 (HR 0,84, pNI 0,0018)."
+ },
+ {
+  "id": "radioterapia#p4",
+  "fonte": "PMID 35643253; PMID 32484754",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "OS 8 anni 27,2% vs 13,6% (HR 0,50); tossicità grado ≥2 30,3% vs 9,1%; fase 2, non prova definitiva; testo corretto in 'sopravvivenza globale'."
+ },
+ {
+  "id": "radioterapia#p8",
+  "fonte": "PMID 34102298; PMID 37103113; PMID 41331135",
+  "tipo": "studio",
+  "stato": "corretto",
+  "nota": "Steroide testa-collo 73,3 vs 80,4% e 13,9 vs 25,5% confermati; seno limitato al grado ≥3 (NMA 19 studi); MASCC riferito a Mepitel Film e Hydrofilm: testo corretto."
+ },
+ {
+  "id": "radioterapia#v0",
+  "fonte": "Sistema Internazionale (1 Gy = 1 J/kg)",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Definizione standard; pagina ufficiale non letta (scritto in nota)."
+ },
+ {
+  "id": "radioterapia#v2",
+  "fonte": "PMID 37991196; PMID 40379410",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Recidiva 2,1% (IC 1,4-3,1) a 5 anni con 40 Gy; 27 Gy OR 1,55, 26 Gy OR 1,12 (p 0,20): testo precisato."
+ },
+ {
+  "id": "radioterapia#v3",
+  "fonte": "PMID 27339115",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "88,3/90,6/85,9%; 57 Gy HR 1,20, pNI 0,48; esito precisato."
+ },
+ {
+  "id": "radioterapia#v4",
+  "fonte": "PMID 35643253; PMID 32484754",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "27,2 vs 13,6%; fase 2, 99 pazienti (numero nell'abstract di PMID 32484754)."
+ },
+ {
+  "id": "radioterapia#q3",
+  "fonte": "PMID 32850333; PMID 32669231",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Rimozione non è una R; risposta unica."
+ },
+ {
+  "id": "radioterapia#q6",
+  "fonte": "PMID 37991196; PMID 40379410",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Risposta unica corretta."
+ },
+ {
+  "id": "radioterapia#q9",
+  "fonte": "NCI CTEP CTCAE v5/v6",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "Grado 3: desquamazione umida fuori dalle pieghe; ulcere grado 4; testo del quiz precisato; PDF letto solo in sintesi."
+ },
+ {
+  "id": "radioterapia#gl:Gray (Gy)",
+  "fonte": "Sistema Internazionale",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Coerente con voce e figura."
+ },
+ {
+  "id": "radioterapia#p7",
+  "fonte": "PMID 16758176 (Bolderston 2006, revisione sistematica e linea guida)",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Il revisore: il lavaggio con acqua, con o senza sapone neutro, va permesso; era l'unica pratica con effetto preventivo significativo in quella revisione del 2006. Formulazione 'nelle revisioni' corretta secondo C1."
+ }
+]
