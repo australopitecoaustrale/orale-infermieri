@@ -1,0 +1,37 @@
+[
+ {
+  "id": "marcatori-tumorali#p1",
+  "fonte": "PMID 10228907; PMID 19042984",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "CA-125 e ovaio confermati; mestruazioni non verificate (tolte dal testo); non per screening generale. Resta da verificare la fonte sulle cause benigne più recente."
+ },
+ {
+  "id": "marcatori-tumorali#p2",
+  "fonte": "PMID 17060676",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "CA 19-9 nel pancreas e uso per seguire la terapia confermati (ASCO 2006)."
+ },
+ {
+  "id": "marcatori-tumorali#p3",
+  "fonte": "PMID 19042984; PMID 12005221",
+  "tipo": "linea-guida",
+  "stato": "corretto",
+  "nota": "Frase riformulata: uso limitato e facoltativo, non per screening o diagnosi. Fonti del 2002-2008."
+ },
+ {
+  "id": "marcatori-tumorali#p8",
+  "fonte": "PMID 20541679; PMID 19722741",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "Melanoma (S100β sierico) confermato; usi su tessuto distinti dal siero. Istiocitosi a cellule di Langerhans non verificata."
+ },
+ {
+  "id": "marcatori-tumorali#q1",
+  "fonte": "PMID 17060676",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "Risposta CA 19-9 corretta e unica."
+ }
+]

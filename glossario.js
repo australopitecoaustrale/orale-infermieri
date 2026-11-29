@@ -934,5 +934,5 @@ GLOSS.push(
 GLOSS.push(
 ["Marcatore tumorale","d","Sostanza misurata nel sangue o nelle urine che può aumentare in certi tumori; serve a seguire la malattia, non a fare diagnosi da sola.","Tumor marker","marcatori-tumorali"],
 ["PSA","d","Antigene prostatico specifico: proteina prodotta dalla prostata; può salire nel tumore ma anche nelle malattie benigne.","Prostate-specific antigen","marcatori-tumorali"],
-["CEA","d","Antigene carcinoembrionario: marcatore usato soprattutto nel tumore del colon-retto.","Carcinoembryonic antigen","marcatori-tumorali"]
+["CEA","d","Antigene carcinoembrionario: marcatore usato soprattutto nel tumore del colon-retto per seguire la terapia e le recidive; può salire anche nei fumatori e in malattie benigne.","Carcinoembryonic antigen","marcatori-tumorali"]
 );
