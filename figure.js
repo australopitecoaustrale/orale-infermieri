@@ -3369,6 +3369,302 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   const H=d0+30+rows.length*rh+6+8;
   return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="Mal di testa dopo il gelato. (a) Sezione sagittale della testa: il cucchiaio con il gelato a meno 12 gradi tocca il palato; vicino passano un'arteria, che il video ipotizza si dilati, e il nervo trigemino che porta il dolore alla fronte. (b) Ingrandimento del palato in sezione con osso, arteria, nervo e uno strato freddo. (c) Grafico dimostrativo con valori illustrativi dal video: il cervello resta a 37 gradi, il palato scende a un minimo assunto di 20 gradi e poi risale; la differenza è 1, 12 e 16 gradi nei tre momenti. (d) Il grafico è del video, l'arteria è un'ipotesi non confermata, la cefalea da freddo dura di solito pochi secondi; cefalea improvvisa e molto intensa, febbre, rigidità del collo o deficit neurologici richiedono valutazione medica.">${o}</svg>`;
  })()},
-{id:"fig-proteine-vegetali-animali",wide:1,t:"Proteine vegetali o animali: che cosa cambia per il muscolo",c:"Tavola dalla meta-analisi di 12 studi su adulti sani di 18-85 anni (Mendes et al., J Acad Nutr Diet 2026, PMID 42055214; ricerca fino a ottobre 2024). (a) Il percorso della proteina fino al muscolo. (b) Grafico a foresta: pallino = stima, barra = intervallo credibile al 95%; la barra degli adulti attraversa lo zero. Disegnato in scala sui valori dello studio. (c) Come leggere il risultato. (d) Limiti: l'evidenza è debole e servono altri studi.",enc:["sport-proteine-vegetali-animali"],gl:["Sintesi proteica muscolare","Intervallo credibile"],st:/proteine vegetali|proteine animali|sintesi proteica/i,svg:`<svg viewBox="0 0 380 936" role="img" aria-label="Proteine vegetali o animali e sintesi proteica muscolare. (a) dal piatto vegetale o animale alla digestione, agli aminoacidi nel sangue con la leucina, al muscolo. (b) grafico a foresta: effetto globale 0,004 con intervallo credibile 95% da meno 0,002 a 0,011; over 65 0,013 da 0,000 a 0,027; giovani risposta simile. (c) differenza piccola, molta incertezza, pochi studi. (d) attenzione: dati animali soprattutto da latte, vegetali eterogenei, sintesi acuta non è massa muscolare a lungo termine."><rect class="fbx" x="4" y="10" width="372" height="182" rx="2"/><circle class="fbx k-info" cx="20" cy="30" r="10"/><text class="ft fb" x="20" y="35" text-anchor="middle"><tspan x="20" dy="0">a</tspan></text><text class="ft fb" x="40" y="34" text-anchor="start"><tspan x="40" dy="0">Dal piatto al muscolo</tspan></text><rect class="fbx k-ok" x="8" y="52" width="74" height="30" rx="2"/><text class="ft fb" x="45" y="71" text-anchor="middle"><tspan x="45" dy="0">Vegetale</tspan></text><rect class="fbx k-warn" x="8" y="88" width="74" height="30" rx="2"/><text class="ft fb" x="45" y="107" text-anchor="middle"><tspan x="45" dy="0">Animale</tspan></text><path class="fl" d="M82 67L92.2 74"/><path class="fh" d="M98 78L90.2 76.9L94.2 71.2Z"/><path class="fl" d="M82 103L92.2 96"/><path class="fh" d="M98 92L94.2 98.8L90.2 93.1Z"/><rect class="fbx" x="98" y="54" width="74" height="64" rx="2"/><text class="ft fb" x="135" y="73" text-anchor="middle"><tspan x="135" dy="0">Digestione</tspan></text><text class="ft" x="135" y="89" text-anchor="middle"><tspan x="135" dy="0">scompone</tspan><tspan x="135" dy="14">le proteine</tspan></text><rect class="fbx" x="188" y="54" width="74" height="64" rx="2"/><text class="ft fb" x="225" y="73" text-anchor="middle"><tspan x="225" dy="0">Aminoacidi</tspan></text><text class="ft" x="225" y="89" text-anchor="middle"><tspan x="225" dy="0">nel sangue</tspan><tspan x="225" dy="14">(leucina)</tspan></text><rect class="fbx k-ok" x="278" y="54" width="86" height="64" rx="2"/><rect class="fa" x="278" y="54" width="86" height="64" rx="2" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;.1;1" dur="2s" repeatCount="indefinite"/></rect><text class="ft fb" x="321" y="73" text-anchor="middle"><tspan x="321" dy="0">Muscolo</tspan></text><text class="ft" x="321" y="89" text-anchor="middle"><tspan x="321" dy="0">sintesi</tspan><tspan x="321" dy="14">proteica</tspan></text><path class="fl" d="M172 86L181 86"/><path class="fh" d="M188 86L181 89.5L181 82.5Z"/><path class="fl" d="M262 86L271 86"/><path class="fh" d="M278 86L271 89.5L271 82.5Z"/><path class="fl dash" d="M45 118V140H321V118M135 118V140M225 118V140"/><circle class="fbx k-ok anm" r="5" cx="0" cy="0"><animateMotion dur="6s" repeatCount="indefinite" begin="0s" path="M45 140 L321 140"/></circle><circle class="fbx k-warn anm" r="5" cx="0" cy="0"><animateMotion dur="6s" repeatCount="indefinite" begin="-1.5s" path="M45 140 L321 140"/></circle><circle class="fbx k-ok anm" r="5" cx="0" cy="0"><animateMotion dur="6s" repeatCount="indefinite" begin="-3s" path="M45 140 L321 140"/></circle><circle class="fbx k-warn anm" r="5" cx="0" cy="0"><animateMotion dur="6s" repeatCount="indefinite" begin="-4.5s" path="M45 140 L321 140"/></circle><text class="ft" x="16" y="162" text-anchor="start"><tspan x="16" dy="0">Stesso percorso per le due fonti: la domanda è se</tspan><tspan x="16" dy="14.5">la risposta del muscolo cambia.</tspan></text><rect class="fbx" x="4" y="202" width="372" height="372" rx="2"/><circle class="fbx k-info" cx="20" cy="222" r="10"/><text class="ft fb" x="20" y="227" text-anchor="middle"><tspan x="20" dy="0">b</tspan></text><text class="ft fb" x="40" y="226" text-anchor="start"><tspan x="40" dy="0">Effetto vegetale:animale per gruppo</tspan></text><text class="ft" x="16" y="248" text-anchor="start"><tspan x="16" dy="0">Pallino: stima. Barra: intervallo credibile 95%.</tspan></text><defs><clipPath id="pv-clip"><rect x="120" y="262" width="240" height="230"><animate attributeName="width" values="0;240;240" keyTimes="0;.35;1" dur="7s" repeatCount="indefinite"/></rect></clipPath></defs><path class="fl dash" d="M240 266V450"/><text class="ft fb" x="16" y="288" text-anchor="start"><tspan x="16" dy="0">Tutti gli adulti</tspan></text><text class="ft" x="16" y="304" text-anchor="start"><tspan x="16" dy="0">0,004</tspan></text><g clip-path="url(#pv-clip)"><path class="fl" style="stroke-width:3.2;stroke-linecap:round" d="M232 290H284"/><path class="fl" d="M232 284V296M284 284V296"/></g><circle class="fbx k-info" style="stroke-width:2" cx="256" cy="290" r="6"><animate attributeName="r" values="0;0;6;6" keyTimes="0;0.17;0.25;1" dur="7s" repeatCount="indefinite"/></circle><text class="ft" x="250" y="316" text-anchor="start"><tspan x="250" dy="0">IC −0,002 a 0,011</tspan></text><text class="ft fb" x="16" y="348" text-anchor="start"><tspan x="16" dy="0">Over 65</tspan></text><text class="ft" x="16" y="364" text-anchor="start"><tspan x="16" dy="0">0,013</tspan></text><g clip-path="url(#pv-clip)"><path class="fl" style="stroke-width:3.2;stroke-linecap:round" d="M240 350H348"/><path class="fl" d="M240 344V356M348 344V356"/></g><circle class="fbx k-info" style="stroke-width:2" cx="292" cy="350" r="6"><animate attributeName="r" values="0;0;6;6" keyTimes="0;0.22;0.3;1" dur="7s" repeatCount="indefinite"/></circle><text class="ft" x="250" y="376" text-anchor="start"><tspan x="250" dy="0">IC 0,000 a 0,027</tspan></text><text class="ft fb" x="16" y="408" text-anchor="start"><tspan x="16" dy="0">Giovani</tspan></text><text class="ft" x="16" y="424" text-anchor="start"><tspan x="16" dy="0">simile</tspan></text><circle class="fl ff" cx="240" cy="410" r="6"/><text class="ft" x="250" y="436" text-anchor="start"><tspan x="250" dy="0">senza numero</tspan></text><path class="fl" d="M120 458H360M160 454V462M240 454V462M320 454V462"/><text class="ft" x="160" y="478" text-anchor="middle"><tspan x="160" dy="0">−0,02</tspan></text><text class="ft fb" x="240" y="478" text-anchor="middle"><tspan x="240" dy="0">0</tspan></text><text class="ft" x="320" y="478" text-anchor="middle"><tspan x="320" dy="0">+0,02</tspan></text><text class="ft fb" x="234" y="498" text-anchor="end"><tspan x="234" dy="0">← più vegetale</tspan></text><text class="ft fb" x="246" y="498" text-anchor="start"><tspan x="246" dy="0">più animale →</tspan></text><text class="ft" x="16" y="522" text-anchor="start"><tspan x="16" dy="0">Nessuna differenza evidente per i tempi dopo il pasto</tspan><tspan x="16" dy="14.5">(2, 4, 6, 24 h) né per l'allenamento di forza,</tspan><tspan x="16" dy="14.5">ma i dati sono pochi.</tspan></text><rect class="fbx" x="4" y="584" width="372" height="178" rx="2"/><circle class="fbx k-info" cx="20" cy="604" r="10"/><text class="ft fb" x="20" y="609" text-anchor="middle"><tspan x="20" dy="0">c</tspan></text><text class="ft fb" x="40" y="608" text-anchor="start"><tspan x="40" dy="0">Come leggere il risultato</tspan></text><rect class="fbx k-info" x="10" y="620" width="114" height="134" rx="2"/><circle class="fbx k-info" cx="67" cy="642" r="15"/><text class="ft fb" x="67" y="648" text-anchor="middle" style="font-size:17px">≈</text><text class="ft fb" x="67" y="676" text-anchor="middle"><tspan x="67" dy="0">Differenza</tspan><tspan x="67" dy="14">piccola</tspan></text><text class="ft" x="67" y="708" text-anchor="middle"><tspan x="67" dy="0">include lo zero;</tspan><tspan x="67" dy="13.5">entro la variazione</tspan><tspan x="67" dy="13.5">normale a digiuno</tspan></text><rect class="fbx k-warn" x="133" y="620" width="114" height="134" rx="2"/><circle class="fbx k-warn" cx="190" cy="642" r="15"/><text class="ft fb" x="190" y="648" text-anchor="middle" style="font-size:17px">?</text><text class="ft fb" x="190" y="676" text-anchor="middle"><tspan x="190" dy="0">Molta</tspan><tspan x="190" dy="14">incertezza</tspan></text><text class="ft" x="190" y="708" text-anchor="middle"><tspan x="190" dy="0">intervalli larghi;</tspan><tspan x="190" dy="13.5">12 studi, modello</tspan><tspan x="190" dy="13.5">bayesiano a 3 livelli</tspan></text><rect class="fbx k-info" x="256" y="620" width="114" height="134" rx="2"/><circle class="fbx k-info" cx="313" cy="642" r="15"/><text class="ft fb" x="313" y="648" text-anchor="middle" style="font-size:17px">12</text><text class="ft fb" x="313" y="676" text-anchor="middle"><tspan x="313" dy="0">Pochi studi</tspan><tspan x="313" dy="14">(12)</tspan></text><text class="ft" x="313" y="708" text-anchor="middle"><tspan x="313" dy="0">adulti sani</tspan><tspan x="313" dy="13.5">18-85 anni; ricerca</tspan><tspan x="313" dy="13.5">fino a ottobre 2024</tspan></text><rect class="fbx k-warn" x="4" y="774" width="372" height="150" rx="2"/><circle class="fbx k-info" cx="20" cy="794" r="10"/><text class="ft fb" x="20" y="799" text-anchor="middle"><tspan x="20" dy="0">d</tspan></text><text class="ft fb" x="40" y="798" text-anchor="start"><tspan x="40" dy="0">Attenzione</tspan></text><text class="ft" x="16" y="824" text-anchor="start"><tspan x="16" dy="0">• Dati animali: soprattutto latte.</tspan><tspan x="16" dy="18">• Le proteine vegetali sono molto diverse tra loro:</tspan><tspan x="16" dy="18">   attenzione a generalizzare.</tspan><tspan x="16" dy="18">• La sintesi acuta, nelle ore dopo il pasto, non è</tspan><tspan x="16" dy="18">   massa muscolare a lungo termine.</tspan><tspan x="16" dy="18">• Evidenza debole: servono altri studi.</tspan></text></svg>`},
-{id:"fig-proteine-vegane-anziani",wide:1,t:"Anziani a dieta vegana: calo delle proteine e perdita di muscolo",c:"Tavola dalla sperimentazione randomizzata su 72 anziani di 65 anni o più, 12 settimane (Domić et al., Am J Clin Nutr 2026, PMID 42680254): dieta vegana (VEG), onnivora abituale (OMNI), vegana con allenamento di forza (VEG-RE). (a) I tre gruppi. (b) Le barre mostrano la variazione dall'inizio: sotto lo zero c'è la perdita. (c) La sintesi proteica muscolare, in barre dallo zero. La dieta vegana era scelta in autonomia: il risultato non vale per diete vegetali ben pianificate.",enc:["sport-proteine-vegetali-animali"],gl:[],st:/vegana|vegetale|anziani/i,svg:`<svg viewBox="0 0 380 696" role="img" aria-label="Dieta vegana, onnivora o vegana con allenamento di forza in 72 anziani per 12 settimane. Volume muscolare della coscia: VEG meno 0,61 litri, OMNI meno 0,01, VEG-RE meno 0,35. Massa magra appendicolare: VEG meno 1,15 kg, OMNI più 0,05, VEG-RE meno 0,62. Sintesi proteica muscolare al giorno: VEG 1,09 percento, OMNI 1,27, VEG-RE 1,24. Perdita di muscolo e calo di proteine vanno insieme (lo studio non separa le cause); l'allenamento riduce la perdita."><rect class="fbx" x="4" y="10" width="372" height="152" rx="2"/><circle class="fbx k-info" cx="20" cy="30" r="10"/><text class="ft fb" x="20" y="35" text-anchor="middle"><tspan x="20" dy="0">a</tspan></text><text class="ft fb" x="40" y="34" text-anchor="start"><tspan x="40" dy="0">Lo studio: 72 anziani, 12 settimane</tspan></text><rect class="fbx k-warn" x="10" y="46" width="114" height="52" rx="2"/><text class="ft fb" x="67" y="67" text-anchor="middle"><tspan x="67" dy="0">VEG</tspan></text><text class="ft" x="67" y="86" text-anchor="middle"><tspan x="67" dy="0">dieta vegana</tspan></text><rect class="fbx k-info" x="133" y="46" width="114" height="52" rx="2"/><text class="ft fb" x="190" y="67" text-anchor="middle"><tspan x="190" dy="0">OMNI</tspan></text><text class="ft" x="190" y="86" text-anchor="middle"><tspan x="190" dy="0">onnivora abituale</tspan></text><rect class="fbx k-ok" x="256" y="46" width="114" height="52" rx="2"/><text class="ft fb" x="313" y="67" text-anchor="middle"><tspan x="313" dy="0">VEG-RE</tspan></text><text class="ft" x="313" y="86" text-anchor="middle"><tspan x="313" dy="0">vegana + forza</tspan></text><text class="ft" x="16" y="120" text-anchor="start"><tspan x="16" dy="0">Proteine assunte: VEG −19,3 g/die alla 12ª</tspan><tspan x="16" dy="14.5">settimana (−27,7 alla 1ª); OMNI invariate.</tspan></text><text class="ft" x="16" y="152" text-anchor="start"><tspan x="16" dy="0">Età: 65 anni o più.</tspan></text><rect class="fbx" x="4" y="172" width="372" height="226" rx="2"/><circle class="fbx k-info" cx="20" cy="192" r="10"/><text class="ft fb" x="20" y="197" text-anchor="middle"><tspan x="20" dy="0">b</tspan></text><text class="ft fb" x="40" y="196" text-anchor="start"><tspan x="40" dy="0">Che cosa è cambiato rispetto all'inizio</tspan></text><text class="ft fb" x="24" y="216" text-anchor="start"><tspan x="24" dy="0">Volume muscolare</tspan><tspan x="24" dy="14">della coscia (L)</tspan></text><text class="ft fb" x="208" y="216" text-anchor="start"><tspan x="208" dy="0">Massa magra</tspan><tspan x="208" dy="14">appendicolare (kg)</tspan></text><path class="fl" d="M24 270H168M208 270H352"/><text class="ft" x="20" y="274" text-anchor="end"><tspan x="20" dy="0">0</tspan></text><text class="ft" x="204" y="274" text-anchor="end"><tspan x="204" dy="0">0</tspan></text><rect class="fbx k-warn" x="24" y="270" width="44" height="89.7"><animate attributeName="height" values="0;89.7;89.7" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></rect><text class="ft fb" x="46" y="257" text-anchor="middle"><tspan x="46" dy="0">VEG</tspan></text><text class="ft" x="46" y="380" text-anchor="middle"><tspan x="46" dy="0">−0,61</tspan></text><rect class="fbx k-info" x="74" y="270" width="44" height="1.5"><animate attributeName="height" values="0;1.5;1.5" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></rect><text class="ft fb" x="96" y="257" text-anchor="middle"><tspan x="96" dy="0">OMNI</tspan></text><text class="ft" x="96" y="380" text-anchor="middle"><tspan x="96" dy="0">−0,01</tspan></text><rect class="fbx k-ok" x="124" y="270" width="44" height="51.5"><animate attributeName="height" values="0;51.5;51.5" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></rect><text class="ft fb" x="146" y="257" text-anchor="middle"><tspan x="146" dy="0">VEG-RE</tspan></text><text class="ft" x="146" y="380" text-anchor="middle"><tspan x="146" dy="0">−0,35</tspan></text><rect class="fbx k-warn" x="208" y="270" width="44" height="90"><animate attributeName="height" values="0;90;90" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></rect><text class="ft fb" x="230" y="257" text-anchor="middle"><tspan x="230" dy="0">VEG</tspan></text><text class="ft" x="230" y="380" text-anchor="middle"><tspan x="230" dy="0">−1,15</tspan></text><rect class="fbx k-info" x="258" y="266.1" width="44" height="3.9"><animate attributeName="height" values="0;3.9;3.9" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/><animate attributeName="y" values="270;266.1;266.1" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></rect><text class="ft fb" x="280" y="257" text-anchor="middle"><tspan x="280" dy="0">OMNI</tspan></text><text class="ft" x="280" y="380" text-anchor="middle"><tspan x="280" dy="0">+0,05</tspan></text><rect class="fbx k-ok" x="308" y="270" width="44" height="48.5"><animate attributeName="height" values="0;48.5;48.5" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></rect><text class="ft fb" x="330" y="257" text-anchor="middle"><tspan x="330" dy="0">VEG-RE</tspan></text><text class="ft" x="330" y="380" text-anchor="middle"><tspan x="330" dy="0">−0,62</tspan></text><rect class="fbx" x="4" y="408" width="372" height="128" rx="2"/><circle class="fbx k-info" cx="20" cy="428" r="10"/><text class="ft fb" x="20" y="433" text-anchor="middle"><tspan x="20" dy="0">c</tspan></text><text class="ft fb" x="40" y="432" text-anchor="start"><tspan x="40" dy="0">Sintesi proteica muscolare (% al giorno)</tspan></text><path class="fl" d="M76 444V526"/><text class="ft fb" x="16" y="468" text-anchor="start"><tspan x="16" dy="0">VEG</tspan></text><rect class="fbx k-warn" x="76" y="452" width="188.6" height="22"><animate attributeName="width" values="0;188.6;188.6" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></rect><text class="ft" x="270.6" y="468" text-anchor="start"><tspan x="270.6" dy="0">1,09</tspan></text><text class="ft fb" x="16" y="496" text-anchor="start"><tspan x="16" dy="0">OMNI</tspan></text><rect class="fbx k-info" x="76" y="480" width="219.7" height="22"><animate attributeName="width" values="0;219.7;219.7" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></rect><text class="ft" x="301.7" y="496" text-anchor="start"><tspan x="301.7" dy="0">1,27</tspan></text><text class="ft fb" x="16" y="524" text-anchor="start"><tspan x="16" dy="0">VEG-RE</tspan></text><rect class="fbx k-ok" x="76" y="508" width="214.5" height="22"><animate attributeName="width" values="0;214.5;214.5" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></rect><text class="ft" x="296.5" y="524" text-anchor="start"><tspan x="296.5" dy="0">1,24</tspan></text><rect class="fbx k-ok" x="4" y="548" width="372" height="62" rx="2"/><text class="ft fb" x="190" y="574" text-anchor="middle"><tspan x="190" dy="0">Perdita e calo di proteine vanno insieme;</tspan><tspan x="190" dy="18">l'allenamento riduce la perdita.</tspan></text><rect class="fbx k-warn" x="4" y="622" width="372" height="62" rx="2"/><text class="ft" x="190" y="648" text-anchor="middle"><tspan x="190" dy="0">Dieta vegana scelta in autonomia:</tspan><tspan x="190" dy="18">non vale per diete vegetali ben pianificate.</tspan></text></svg>`}
+{id:"fig-proteine-vegetali-animali",wide:1,t:"Proteine vegetali o animali: che cosa cambia per il muscolo",c:"Tavola illustrata dalla meta-analisi di 12 studi su adulti sani di 18-85 anni (Mendes et al., J Acad Nutr Diet 2026, PMID 42055214; meta-analisi bayesiana, ricerca fino a ottobre 2024). (a) Dal piatto vegetale o animale agli aminoacidi nel sangue, con la leucina evidenziata. (b) La fibra muscolare in sezione, che si accende quando arrivano gli aminoacidi. (c) Grafico a foresta in scala: pallino = stima, barra = intervallo credibile al 95%; un valore positivo indica un lieve vantaggio per le proteine animali. (d) Limiti: evidenza debole.",enc:["sport-proteine-vegetali-animali"],gl:["Sintesi proteica muscolare","Intervallo credibile"],st:/proteine vegetali|proteine animali|sintesi proteica/i,
+ svg:(()=>{
+  const R=" repeatCount=\"indefinite\"",E=FT.e;
+  const S="var(--scrub)",A="var(--amber)",INK="var(--ink)",VT="var(--vital)",OK="var(--ok)";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);const lh=o.lh||14,fs=o.fs||(o.s?11:12);
+    return `<text class="ft${o.b?" fb":""}${o.h?" halo":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:${fs}px${o.st?";"+o.st:""}">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?lh:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  const badge=(x,y,l)=>`<circle cx="${x}" cy="${y}" r="9" style="fill:var(--paper);stroke:${INK};stroke-width:1"/>`+tx(x,y+4,l,{a:"middle",b:1,s:1});
+  const frame=(y,h)=>`<rect class="fbx" x="8" y="${y}" width="364" height="${h}" rx="3"/>`;
+  const head=(y,l,t)=>badge(24,y+17,l)+tx(40,y+21,t,{b:1});
+  const an=(attr,v,keys,dur,beg)=>`<animate attributeName="${attr}" values="${v.join(";")}" keyTimes="${keys}" dur="${dur||3}s"${beg?` begin="${beg}s"`:""}${R}/>`;
+  const ld=(d)=>`<path d="${d}" style="fill:none;stroke:${INK};stroke-opacity:.6;stroke-width:.8"/>`;
+  const dt=(x,y)=>`<circle cx="${x}" cy="${y}" r="1.8" style="fill:${INK};fill-opacity:.75"/>`;
+  const GR="#6bab4a",AM="#e0a030";
+  let o="";
+  o+=`<defs>`
+   +`<linearGradient id="pv-mu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:${mx(VT,30)}"/><stop offset="1" style="stop-color:${mx(VT,48)}"/></linearGradient>`
+   +`<linearGradient id="pv-st" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:${mx(VT,22)}"/><stop offset="1" style="stop-color:${mx(VT,38)}"/></linearGradient>`
+   +`<radialGradient id="pv-pl" cx=".5" cy=".4" r=".7"><stop offset="0" style="stop-color:var(--paper)"/><stop offset="1" style="stop-color:${mx(INK,14)}"/></radialGradient>`
+   +`<pattern id="pv-sa" x="0" y="0" width="14" height="10" patternUnits="userSpaceOnUse"><rect x="0" width="2" height="10" style="fill:${INK};fill-opacity:.4"/><rect x="5" width="5" height="10" style="fill:${INK};fill-opacity:.14"/></pattern>`
+   +`</defs>`;
+
+  /* ============ (a) dal piatto al sangue ============ */
+  o+=frame(8,400)+head(8,"a","Dal piatto al sangue");
+  const plate=(cx)=>`<ellipse cx="${cx}" cy="119" rx="74" ry="15" style="fill:${mx(INK,10)}"/>`
+    +`<ellipse cx="${cx}" cy="115" rx="72" ry="15" style="fill:url(#pv-pl);stroke:${INK};stroke-opacity:.5;stroke-width:1.1"/>`
+    +`<ellipse cx="${cx}" cy="115" rx="54" ry="9.5" style="fill:none;stroke:${INK};stroke-opacity:.18;stroke-width:1"/>`;
+  const steam=(x,beg)=>{const d1=`M${x} 86C${x-5} 80 ${x+5} 74 ${x} 68C${x-4} 62 ${x+4} 58 ${x} 54`,d2=`M${x} 86C${x+5} 80 ${x-5} 74 ${x} 68C${x+4} 62 ${x-4} 58 ${x} 54`;
+    return `<path d="${d1}" style="fill:none;stroke:${INK};stroke-width:2;stroke-linecap:round;stroke-opacity:.38">${an("d",[d1,d2,d1],"0;.5;1",3,beg)}${an("stroke-opacity",[".38",".12",".38"],"0;.5;1",3,beg)}</path>`;};
+  /* piatto vegetale */
+  o+=plate(95)+steam(70,0)+steam(95,-1)+steam(120,-2);
+  /* baccello di soia */
+  o+=`<path d="M40 108C52 98 70 95 86 99" style="fill:none;stroke:${mx(GR,70,INK)};stroke-width:11;stroke-linecap:round"/>`
+   +`<path d="M40 108C52 98 70 95 86 99" style="fill:none;stroke:${GR};stroke-width:8.5;stroke-linecap:round"/>`
+   +`<circle cx="54" cy="102.6" r="3.3" style="fill:${mx(GR,40,"#fff")}"/><circle cx="66" cy="99.2" r="3.3" style="fill:${mx(GR,40,"#fff")}"/><circle cx="78" cy="98.6" r="3.3" style="fill:${mx(GR,40,"#fff")}"/>`;
+  /* legumi */
+  const bean=(x,y,r,c)=>`<ellipse cx="${x}" cy="${y}" rx="6.5" ry="4" transform="rotate(${r} ${x} ${y})" style="fill:${c};stroke:${INK};stroke-opacity:.45;stroke-width:.8"/><path d="M${x-3} ${y+0.5}Q${x} ${y-1.5} ${x+3} ${y+0.5}" transform="rotate(${r} ${x} ${y})" style="fill:none;stroke:${INK};stroke-opacity:.35;stroke-width:.8"/>`;
+  o+=bean(96,111,-15,"#b9693a")+bean(108,108,25,"#c9573f")+bean(104,117,5,"#d9b46a")+bean(118,114,-30,"#b9693a")+bean(92,119,10,"#c9573f");
+  /* noce */
+  o+=`<circle cx="72" cy="113" r="7.5" style="fill:#c79a62;stroke:${INK};stroke-opacity:.5;stroke-width:.9"/><path d="M72 106C70 111 74 115 72 120M66 110C70 112 74 110 78 112" style="fill:none;stroke:${INK};stroke-opacity:.4;stroke-width:.9"/>`;
+  /* spiga di cereale */
+  o+=`<path d="M124 120C130 110 136 100 146 91" style="fill:none;stroke:#b98a2c;stroke-width:1.5;stroke-linecap:round"/>`;
+  [[128,114],[132,108],[137,102],[142,96],[146,91]].forEach(([x,y],i)=>{o+=`<ellipse cx="${x-3}" cy="${y-2}" rx="2.6" ry="5" transform="rotate(-40 ${x-3} ${y-2})" style="fill:#e0b650;stroke:#b98a2c;stroke-width:.6"/><ellipse cx="${x+3}" cy="${y+1}" rx="2.6" ry="5" transform="rotate(-40 ${x+3} ${y+1})" style="fill:#e0b650;stroke:#b98a2c;stroke-width:.6"/>`;});
+  /* piatto animale */
+  o+=plate(285)+steam(260,-.5)+steam(285,-1.5)+steam(310,-2.5);
+  /* bicchiere di latte */
+  o+=`<path d="M232 88L251 88L248 117L235 117Z" style="fill:#f6f2e6;stroke:${INK};stroke-opacity:.6;stroke-width:1.1;stroke-linejoin:round"/><path d="M233.4 98L249.6 98" style="stroke:${INK};stroke-opacity:.25;stroke-width:.9"/>`;
+  /* uovo all'occhio di bue */
+  o+=`<path d="M255 113C252 105 262 100 272 103C282 100 290 108 284 116C278 121 262 121 255 113Z" style="fill:#fbf6e8;stroke:${INK};stroke-opacity:.45;stroke-width:.9"/><circle cx="270" cy="110" r="5.2" style="fill:#f0b02c;stroke:#c68212;stroke-width:.7"/><circle cx="268.5" cy="108.5" r="1.4" style="fill:#fff;fill-opacity:.7"/>`;
+  /* bistecca */
+  o+=`<path d="M290 112C288 102 298 97 308 99C318 101 322 108 317 115C311 121 294 120 290 112Z" style="fill:#b5503e;stroke:${mx("#b5503e",60,INK)};stroke-width:1"/><path d="M296 106C301 109 306 106 311 110M298 113C303 114 308 113 312 114" style="fill:none;stroke:#f1c9b5;stroke-opacity:.6;stroke-width:1.2;stroke-linecap:round"/><circle cx="304" cy="107" r="2" style="fill:#f4e6d8"/>`;
+  /* pesce */
+  o+=`<path d="M318 116C324 108 336 106 344 111C348 108 352 107 355 108C353 112 353 114 355 118C352 119 348 118 344 116C336 122 324 122 318 116Z" style="fill:${mx("#6f9cc4",85)};stroke:${mx("#6f9cc4",50,INK)};stroke-width:1"/><circle cx="325" cy="113" r="1.4" style="fill:${INK}"/><path d="M332 111C334 114 334 116 332 119" style="fill:none;stroke:${INK};stroke-opacity:.35;stroke-width:.9"/>`;
+  /* etichette dei piatti */
+  o+=tx(95,148,"Vegetali",{a:"middle",b:1})+tx(95,162,"legumi, soia, cereali, noci",{a:"middle",s:1});
+  o+=tx(285,148,"Animali",{a:"middle",b:1})+tx(285,162,"latte, uova, carne, pesce",{a:"middle",s:1});
+  /* percorsi */
+  const arrow=(x,y,rot)=>`<path d="M-4.5 -2.5L0 4.5L4.5 -2.5Z" transform="translate(${x} ${y}) rotate(${rot})" class="fh"/>`;
+  o+=`<path d="M95 170C95 190 108 196 118 204" style="fill:none;stroke:${GR};stroke-width:2;stroke-dasharray:4 3"/>`+arrow(118.5,203.5,-38)
+   +`<path d="M285 170C285 190 200 188 162 204" style="fill:none;stroke:${AM};stroke-width:2;stroke-dasharray:4 3"/>`+arrow(161,204.5,60);
+  /* stomaco */
+  o+=`<path d="M112 206C112 200 126 200 134 204C150 210 176 214 184 232C190 252 168 262 150 256C128 252 112 246 108 230C106 220 110 212 112 206Z" style="fill:url(#pv-st);stroke:${mx(VT,60,INK)};stroke-width:1.3;stroke-linejoin:round"/>`
+   +`<path d="M122 224C134 228 144 226 154 232M120 236C132 240 146 240 158 244M138 214C146 218 156 218 164 224" style="fill:none;stroke:${INK};stroke-opacity:.25;stroke-width:1;stroke-linecap:round"/>`;
+  /* intestino */
+  const inte="M184 238C196 238 200 222 214 222C228 222 228 246 242 246C256 246 256 222 270 222C284 222 284 246 298 246C312 246 316 232 332 232";
+  o+=`<path d="${inte}" style="fill:none;stroke:${mx(A,60,INK)};stroke-width:15;stroke-linecap:round;stroke-opacity:.8"/>`
+   +`<path d="${inte}" style="fill:none;stroke:${mx(A,32)};stroke-width:12;stroke-linecap:round"/>`
+   +`<path d="${inte}" style="fill:none;stroke:var(--paper);stroke-opacity:.45;stroke-width:1.2;stroke-dasharray:2 4"/>`;
+  o+=tx(142,282,"stomaco",{a:"middle",s:1})+tx(256,274,"intestino",{a:"middle",s:1});
+  o+=tx(16,306,["le proteine vengono scomposte","in aminoacidi"],{s:1});
+  /* assorbimento e vaso */
+  o+=`<path d="M298 256L298 306" style="fill:none;stroke:${INK};stroke-width:1.4"/>`+arrow(298,309,0);
+  const vas="M282 316H322V474";
+  o+=`<path d="${vas}" style="fill:none;stroke:${mx(VT,55,INK)};stroke-width:12;stroke-linecap:round;stroke-linejoin:round"/>`
+   +`<path d="${vas}" style="fill:none;stroke:${mx(VT,60)};stroke-width:9;stroke-linecap:round;stroke-linejoin:round"/>`
+   +`<path d="${vas}" style="fill:none;stroke:var(--paper);stroke-opacity:.4;stroke-width:1;stroke-linejoin:round" transform="translate(-2 0)"/>`;
+  /* aminoacidi fermi nel sangue */
+  [[322,346,GR],[322,376,AM],[322,404,GR],[322,434,AM]].forEach(([x,y,c])=>{o+=`<circle cx="${x}" cy="${y}" r="3.6" style="fill:${c};stroke:var(--paper);stroke-width:1"/>`;});
+  o+=`<circle cx="322" cy="360" r="8" style="fill:${S};stroke:var(--paper);stroke-width:1.6"/>`+tx(322,364,"L",{a:"middle",b:1,s:1,st:"fill:var(--paper)"});
+  o+=tx(272,321,"sangue",{a:"end",b:1,s:1,h:1})+tx(311,353,["leucina"],{a:"end",s:1,h:1,b:1})+tx(311,392,"aminoacidi",{a:"end",s:1,h:1});
+  /* legenda */
+  o+=`<circle cx="22" cy="352" r="4.5" style="fill:${GR}"/>`+tx(32,356,"aminoacidi dai vegetali",{s:1})
+   +`<circle cx="22" cy="372" r="4.5" style="fill:${AM}"/>`+tx(32,376,"aminoacidi dagli animali",{s:1})
+   +`<circle cx="22" cy="392" r="6.5" style="fill:${S}"/>`+tx(22,395.5,"L",{a:"middle",b:1,s:1,st:"fill:var(--paper);font-size:10px"})+tx(32,396,"leucina, evidenziata",{s:1});
+  /* pallini animati */
+  const tail=" L140 232 L184 238 C196 238 200 222 214 222 C228 222 228 246 242 246 C256 246 256 222 270 222 C284 222 284 246 298 246 L298 316 L322 316 L322 506";
+  const pV="M95 170C95 190 108 196 118 204"+tail,pA="M285 170C285 190 200 188 162 204"+tail;
+  const dotA=(cls,r,path,beg,st)=>`<circle class="fbx ${cls} anm" r="${r}" cx="0" cy="0"${st?` style="${st}"`:""}><animateMotion dur="9s" repeatCount="indefinite" begin="${beg}s" path="${path}"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.04;.95;1" dur="9s" begin="${beg}s"${R}/></circle>`;
+  const gv="fill:#6bab4a;stroke:var(--paper);stroke-width:1",ga="fill:#e0a030;stroke:var(--paper);stroke-width:1";
+  [0,-3,-6].forEach(b=>{o+=dotA("k-ok",3.6,pV,b,gv);});
+  [-1.5,-4.5,-7.5].forEach(b=>{o+=dotA("k-warn",3.6,pA,b,ga);});
+  o+=dotA("k-info",5.5,pV,-1,"stroke-width:1.6")+dotA("k-info",5.5,pA,-5,"stroke-width:1.6");
+
+  /* ============ (b) fibra muscolare ============ */
+  const by=418;
+  o+=frame(by,246)+head(by,"b","La fibra muscolare costruisce proteine");
+  const fx=22,fw=330,fy=490,fh=78;
+  /* capillare lungo la fibra */
+  o+=`<path d="M322 474H84" style="fill:none;stroke:${mx(VT,55,INK)};stroke-width:12;stroke-linecap:round"/><path d="M322 474H84" style="fill:none;stroke:${mx(VT,60)};stroke-width:9;stroke-linecap:round"/>`
+   +tx(16,479,"capillare",{s:1,h:1})+ld("M62 478L82 477");
+  o+=`<path d="M322 412V474" style="fill:none;stroke:${mx(VT,55,INK)};stroke-width:12;stroke-linecap:round;stroke-linejoin:round"/><path d="M322 412V474" style="fill:none;stroke:${mx(VT,60)};stroke-width:9;stroke-linecap:round;stroke-linejoin:round"/>`;
+  [[322,436,AM],[322,458,GR]].forEach(([x,y,c])=>{o+=`<circle cx="${x}" cy="${y}" r="3.6" style="fill:${c};stroke:var(--paper);stroke-width:1"/>`;});
+  /* fibra */
+  o+=`<rect x="${fx}" y="${fy}" width="${fw}" height="${fh}" rx="30" style="fill:url(#pv-mu);stroke:${mx(VT,70,INK)};stroke-width:3.2"/>`
+   +`<rect x="${fx+4}" y="${fy+4}" width="${fw-8}" height="${fh-8}" rx="27" style="fill:none;stroke:var(--paper);stroke-opacity:.45;stroke-width:1"/>`;
+  /* miofibrille */
+  const rows=[502,515,528,541];
+  rows.forEach(y=>{o+=`<rect x="42" y="${y}" width="290" height="10" rx="5" style="fill:${mx(VT,52,INK)};fill-opacity:.55"/><rect x="42" y="${y}" width="290" height="10" rx="5" style="fill:url(#pv-sa)"/>`;});
+  /* nuclei sotto la membrana */
+  const nuc=(x,y)=>`<ellipse cx="${x}" cy="${y}" rx="14" ry="5.2" style="fill:${mx("#7a5fb3",70)};stroke:${mx("#7a5fb3",60,INK)};stroke-width:1"/><ellipse cx="${x-3}" cy="${y}" rx="3" ry="1.5" style="fill:#fff;fill-opacity:.35"/>`;
+  o+=nuc(110,495)+nuc(230,495)+nuc(170,562)+nuc(280,562);
+  /* si accende: bagliore e miofibrille evidenziate */
+  o+=`<rect x="${fx}" y="${fy}" width="${fw}" height="${fh}" rx="30" style="fill:${A};fill-opacity:.16">${an("fill-opacity",[".1",".45",".1"],"0;.25;1",1.5)}</rect>`;
+  rows.forEach((y,i)=>{o+=`<path d="M46 ${y+5}H328" style="fill:none;stroke:${A};stroke-width:2.6;stroke-linecap:round;stroke-opacity:.8">${an("stroke-opacity",[".25",".95",".25"],"0;.3;1",1.5,-i*.3)}</path>`;});
+  /* richiami */
+  const ly=592;
+  o+=ld("M52 582L52 568")+dt(52,568)+tx(52,ly+8,["membrana","(sarcolemma)"],{a:"middle",s:1});
+  o+=ld("M200 582L200 552")+dt(200,552)+tx(200,ly+8,["miofibrille","(proteine)"],{a:"middle",s:1});
+  o+=ld("M280 582L280 565")+dt(280,565)+tx(300,ly+8,"nucleo",{a:"middle",s:1});
+  o+=tx(16,by+232,"Con gli aminoacidi la fibra costruisce nuove proteine.",{s:1});
+
+  /* ============ (c) grafico a foresta ============ */
+  const cy0=by+256;
+  o+=frame(cy0,294)+head(cy0,"c","Differenza nella sintesi proteica");
+  o+=tx(16,cy0+42,["Pallino: stima. Barra: intervallo credibile 95%."],{s:1});
+  const pt=cy0+54,pb=cy0+238;
+  o+=`<rect x="120" y="${pt}" width="120" height="${pb-pt}" style="fill:${OK};fill-opacity:.12"/><rect x="240" y="${pt}" width="120" height="${pb-pt}" style="fill:${A};fill-opacity:.14"/>`
+   +`<path d="M240 ${pt}V${pb}" class="dash"/>`;
+  const X=v=>240+v*4000;
+  const bar=(y,lo,est,hi)=>`<path d="M${X(lo)} ${y}H${X(hi)}" style="fill:none;stroke:${S};stroke-width:3.4;stroke-linecap:round"/><path d="M${X(lo)} ${y-6}V${y+6}M${X(hi)} ${y-6}V${y+6}" style="fill:none;stroke:${S};stroke-width:1.8"/><circle cx="${X(est)}" cy="${y}" r="6.5" style="fill:var(--paper);stroke:${S};stroke-width:2.6"/>`;
+  const r1=cy0+76,r2=cy0+132,r3=cy0+224;
+  o+=tx(16,r1+4,"Tutti gli adulti",{b:1})+bar(r1,-0.002,0.004,0.011)+tx(124,r1+26,"0,004   (IC −0,002 a 0,011)",{s:1,h:1});
+  o+=tx(16,r2+4,"Over 65",{b:1})+bar(r2,0,0.013,0.027)+tx(124,r2+26,"0,013   (IC 0,000 a 0,027)",{s:1,h:1})
+   +tx(124,r2+41,["vantaggio modesto per le animali,","molto incerto"],{s:1,h:1,b:1,lh:13});
+  o+=tx(16,r3+4,"Giovani",{b:1})+tx(124,r3+4,"risposta simile (nessun numero)",{s:1,h:1,b:1});
+  const ay=cy0+246;
+  o+=`<path d="M120 ${ay}H360M160 ${ay-4}V${ay+4}M240 ${ay-4}V${ay+4}M320 ${ay-4}V${ay+4}" class="fl"/>`
+   +tx(160,ay+17,"−0,02",{a:"middle",s:1})+tx(240,ay+17,"0",{a:"middle",s:1,b:1})+tx(320,ay+17,"+0,02",{a:"middle",s:1});
+  o+=tx(238,ay+33,"più vegetale ←",{a:"end",b:1,s:1})+tx(242,ay+33,"→ più animale",{a:"start",b:1,s:1});
+  o+=tx(120,pt+10,"",{});
+
+  /* ============ (d) attenzione ============ */
+  const dy=cy0+306;
+  o+=`<rect x="8" y="${dy}" width="364" height="150" rx="3" class="fbx k-warn"/>`+badge(24,dy+17,"d")+tx(40,dy+21,"Attenzione",{b:1});
+  o+=tx(20,dy+50,["•  I dati sulle proteine animali vengono in gran","    parte dal latte.","•  Le proteine vegetali sono molto diverse tra loro.","•  La sintesi dopo il pasto non è massa muscolare","    a lungo termine.","•  12 studi, evidenza debole."],{lh:19});
+  const H=dy+162;
+  return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="Proteine vegetali o animali e sintesi proteica muscolare. (a) Piatto vegetale con legumi, soia, cereali e noci, piatto animale con latte, uova, carne e pesce: le proteine passano per stomaco e intestino, vengono scomposte in aminoacidi e arrivano nel sangue, con la leucina evidenziata. (b) La fibra muscolare, con membrana, miofibrille e nuclei, si accende quando arrivano gli aminoacidi. (c) Grafico a foresta: tutti gli adulti 0,004 con intervallo credibile 95% da meno 0,002 a 0,011; over 65 0,013 da 0,000 a 0,027, vantaggio modesto per le animali ma molto incerto; giovani risposta simile. (d) Attenzione: dati animali in gran parte dal latte, proteine vegetali molto diverse, la sintesi dopo il pasto non è massa muscolare a lungo termine, 12 studi, evidenza debole.">${o}</svg>`;
+ })()},
+{id:"fig-proteine-vegane-anziani",wide:1,t:"Anziani a dieta vegana: meno proteine e meno muscolo",c:"Tavola illustrata dalla sperimentazione randomizzata su 72 anziani di 65 anni o più, 12 settimane (Domić et al., Am J Clin Nutr 2026, PMID 42680254): dieta vegana scelta in autonomia (VEG), onnivora abituale (OMNI), vegana con allenamento di forza (VEG-RE). (a) I tre gruppi, con il loro piatto. (b) Sezione trasversale della coscia: schema, non in scala; il tratteggio mostra il muscolo in meno rispetto all'inizio, con i valori veri sotto. (c) Massa magra appendicolare, proteine assunte e sintesi proteica muscolare nei primi 10 giorni. (d) Limiti: lo studio non separa le cause; la dieta vegana era scelta in autonomia e non vale per diete vegetali ben pianificate.",enc:["sport-proteine-vegetali-animali"],gl:[],st:/vegana|vegetale|anziani/i,
+ svg:(()=>{
+  const R=" repeatCount=\"indefinite\"",E=FT.e;
+  const A="var(--amber)",INK="var(--ink)",VT="var(--vital)";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);const lh=o.lh||(o.s?12.5:14.5),fs=o.fs||(o.s?11:12);
+    return `<text class="ft${o.s?" fsm":""}${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:${fs}px">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?lh:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  const badge=(x,y,l)=>`<circle cx="${x}" cy="${y}" r="9" style="fill:var(--paper);stroke:${INK};stroke-width:1"/>`+tx(x,y+4,l,{a:"middle",b:1,s:1});
+  const frame=(y,h)=>`<rect class="fbx" x="8" y="${y}" width="364" height="${h}" rx="3"/>`;
+  const head=(y,l,t)=>badge(24,y+17,l)+tx(38,y+21,t,{b:1});
+  const SK="#e3b48a",HAIR="#c4c4c4",PANT=mx(INK,48);
+  const GR="#5aa85a",OR="#e08a3c",RD="#d95d4d",BR="#a8693f",BN="#8a5a3a",YL="#f2c230";
+  const CX=[67,190,313],K=["warn","info","ok"],NAME=["VEG","OMNI","VEG-RE"];
+  let o="",y=8;
+  /* ---------- definizioni ---------- */
+  o+=`<defs><pattern id="pv-lost" x="0" y="0" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="4.5" style="fill:${VT};fill-opacity:.8"/></pattern>`
+   +`<linearGradient id="pv-fat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:${mx(A,42)}"/><stop offset="1" style="stop-color:${mx(A,26)}"/></linearGradient>`
+   +`<radialGradient id="pv-q" cx=".5" cy=".3" r=".8"><stop offset="0" style="stop-color:#e58f86"/><stop offset="1" style="stop-color:#cf6a62"/></radialGradient>`
+   +`<radialGradient id="pv-h" cx=".5" cy=".7" r=".8"><stop offset="0" style="stop-color:#a84a48"/><stop offset="1" style="stop-color:#8a3636"/></radialGradient>`;
+  const MR=[33,37.8,35.5];
+  CX.forEach((c,i)=>{o+=`<clipPath id="pv-c${i}"><circle cx="${c}" cy="0" r="${MR[i]}">`
+    +(i!==1?`<animate attributeName="r" values="38;${MR[i]};${MR[i]};38" keyTimes="0;.35;.9;1" dur="7s"${R}/>`:"")+`</circle></clipPath>`});
+  o+=`</defs>`;
+
+  /* ================= (a) i tre gruppi ================= */
+  const ya=y;
+  o+=frame(ya,212)+head(ya,"a","72 anziani, tre diete, 12 settimane");
+  o+=tx(16,ya+44,"Età 65 anni o più · sperimentazione randomizzata",{s:1});
+  const person=(px,sh,re)=>{
+    let p=`<g transform="translate(${px},${ya+22})">`;
+    /* gambe, scarpe */
+    p+=`<path d="M-10 92H-1V122H-10ZM1 92H10V122H1Z" style="fill:${PANT}"/><path d="M-11 122H0V126H-14ZM0 122H11V126H14Z" style="fill:${mx(INK,70)}"/>`;
+    /* braccio sinistro (a destra del lettore: lungo il fianco) */
+    p+=`<path d="M-11 64L-15 90" style="fill:none;stroke:${sh};stroke-width:6.5;stroke-linecap:round"/><circle cx="-15.4" cy="92" r="3.4" style="fill:${SK}"/>`;
+    /* torso */
+    p+=`<path d="M-12 63Q-12 58 -7 58H7Q12 58 12 63V94H-12Z" style="fill:${sh}"/><path d="M-3 58Q0 63 3 58" style="fill:none;stroke:${SK};stroke-width:2"/>`;
+    /* testa */
+    p+=`<circle cx="0" cy="46" r="9" style="fill:${SK}"/><path d="M-9.4 44Q-9 35 0 35Q9 35 9.4 44Q6 39 0 39Q-6 39 -9.4 44Z" style="fill:${HAIR}"/><circle cx="-3.2" cy="47" r="1" style="fill:${INK}"/><circle cx="3.2" cy="47" r="1" style="fill:${INK}"/><path d="M-3 51Q0 53 3 51" style="fill:none;stroke:${INK};stroke-opacity:.6;stroke-width:.9"/>`;
+    p+=`<path d="M-7 47H-1M1 47H7" style="fill:none;stroke:${INK};stroke-opacity:.45;stroke-width:.8"/>`;
+    if(re){
+      const an=(at,v)=>`<animate attributeName="${at}" values="${v}" keyTimes="0;.5;1" dur="3.5s"${R}/>`;
+      p+=`<path d="M11 64L22 78L25 60" style="fill:none;stroke:${sh};stroke-width:6.5;stroke-linecap:round;stroke-linejoin:round"><animate attributeName="d" values="M11 64L22 78L25 60;M11 64L22 78L28 69;M11 64L22 78L25 60" keyTimes="0;.5;1" dur="3.5s"${R}/></path>`
+       +`<circle cx="25" cy="58" r="3.4" style="fill:${SK}">${an("cy","58;67;58")}${an("cx","25;28;25")}</circle>`
+       +`<rect x="17" y="56.6" width="16" height="2.8" style="fill:${mx(INK,65)}">${an("y","56.6;65.6;56.6")}${an("x","17;20;17")}</rect>`
+       +`<rect x="15" y="52.5" width="4" height="11" rx="1" style="fill:${mx(INK,80)}">${an("y","52.5;61.5;52.5")}${an("x","15;18;15")}</rect>`
+       +`<rect x="31" y="52.5" width="4" height="11" rx="1" style="fill:${mx(INK,80)}">${an("y","52.5;61.5;52.5")}${an("x","31;34;31")}</rect>`
+       +`<path d="M-15 92C-18 106 -14 116 -6 122" style="fill:none;stroke:${OR};stroke-width:2.2;stroke-linecap:round"/>`;
+    }else{
+      p+=`<path d="M11 64L15 90" style="fill:none;stroke:${sh};stroke-width:6.5;stroke-linecap:round"/><circle cx="15.4" cy="92" r="3.4" style="fill:${SK}"/>`;
+    }
+    return p+`</g>`;
+  };
+  const plate=(cx,cy,kind)=>{
+    let p=`<circle cx="${cx}" cy="${cy}" r="21" style="fill:var(--paper);stroke:${INK};stroke-opacity:.6;stroke-width:1.2"/><circle cx="${cx}" cy="${cy}" r="15.5" style="fill:none;stroke:${INK};stroke-opacity:.22;stroke-width:.9"/>`;
+    const leaf=(dx,dy,rot)=>`<ellipse cx="${cx+dx}" cy="${cy+dy}" rx="8" ry="3.8" transform="rotate(${rot} ${cx+dx} ${cy+dy})" style="fill:${GR};stroke:${INK};stroke-opacity:.3;stroke-width:.6"/>`;
+    const bean=(dx,dy)=>`<ellipse cx="${cx+dx}" cy="${cy+dy}" rx="2.6" ry="1.7" transform="rotate(30 ${cx+dx} ${cy+dy})" style="fill:${BN}"/>`;
+    if(kind===1){
+      /* onnivora: fetta di carne, uovo, verdura */
+      p+=`<path d="M${cx-14} ${cy-6}C${cx-12} ${cy-13} ${cx-1} ${cy-13} ${cx+2} ${cy-8}C${cx+5} ${cy-2} ${cx-4} ${cy+3} ${cx-10} ${cy+1}C${cx-14} ${cy} ${cx-15} ${cy-3} ${cx-14} ${cy-6}Z" style="fill:${BR};stroke:${INK};stroke-opacity:.35;stroke-width:.7"/>`
+       +`<path d="M${cx-10} ${cy-6}L${cx-3} ${cy-3}M${cx-9} ${cy-2}L${cx-2} ${cy}" style="fill:none;stroke:${INK};stroke-opacity:.4;stroke-width:.8"/>`
+       +`<ellipse cx="${cx+8}" cy="${cy+6}" rx="7.5" ry="6" style="fill:#fff;stroke:${INK};stroke-opacity:.3;stroke-width:.6"/><circle cx="${cx+8}" cy="${cy+6}" r="3" style="fill:${YL}"/>`
+       +leaf(-6,9,-20)+`<circle cx="${cx+10}" cy="${cy-9}" r="3.2" style="fill:${RD}"/>`;
+    }else{
+      p+=leaf(-6,-7,-25)+leaf(-4,-2,15)
+       +`<circle cx="${cx+8}" cy="${cy-7}" r="3.6" style="fill:${RD}"/><rect x="${cx+2}" y="${cy+2}" width="11" height="4" rx="2" transform="rotate(-20 ${cx+7} ${cy+4})" style="fill:${OR}"/>`
+       +bean(-10,7)+bean(-6,10)+bean(-12,3)+bean(-2,8);
+      if(kind===2)p+=`<rect x="${cx+4}" y="${cy+8}" width="6" height="5" rx="1" style="fill:#e8d9a8;stroke:${INK};stroke-opacity:.3;stroke-width:.6"/><rect x="${cx+10}" y="${cy+5}" width="5" height="5" rx="1" style="fill:#e8d9a8;stroke:${INK};stroke-opacity:.3;stroke-width:.6"/>`;
+    }
+    return p;
+  };
+  const SH=[mx("#3a93d6",65),mx("#8a6bc0",60),mx("#d6794a",70)];
+  CX.forEach((c,i)=>{o+=person(c-28,SH[i],i===2)+plate(c+27,ya+22+101,i)});
+  o+=`<path class="fl" d="M${14} ${ya+148}H366" style="stroke-opacity:.35"/>`;
+  const GL=[["vegana, scelta","in autonomia"],["onnivora","abituale"],["vegana + forza","(manubrio, elastico)"]];
+  CX.forEach((c,i)=>{o+=FT.box(c-56,ya+156,112,50,NAME[i],GL[i],K[i])});
+  y+=212+10;
+
+  /* ================= (b) sezione della coscia ================= */
+  const yb=y;
+  o+=frame(yb,268)+head(yb,"b","Sezione della coscia: il muscolo");
+  const cy=yb+86,VOL=["−0,61 L","−0,01 L","−0,35 L"];
+  CX.forEach((c,i)=>{
+    const m=MR[i];
+    o+=`<g transform="translate(0,${cy})">`;
+    o+=`<circle cx="${c}" cy="0" r="46" style="fill:${mx(A,45)};stroke:${mx(A,75,INK)};stroke-width:1.4"/>`
+     +`<circle cx="${c}" cy="0" r="43" style="fill:url(#pv-fat);stroke:${mx(A,45,INK)};stroke-opacity:.5;stroke-width:.8"/>`
+     +`<circle cx="${c}" cy="0" r="38" style="fill:url(#pv-lost);stroke:${VT};stroke-opacity:.6;stroke-width:.9;stroke-dasharray:3 2"/>`;
+    o+=`<g clip-path="url(#pv-c${i})">`
+     +`<rect x="${c-40}" y="-40" width="80" height="45" style="fill:url(#pv-q)"/><rect x="${c-40}" y="5" width="80" height="36" style="fill:url(#pv-h)"/>`
+     +`<path d="M${c-40} 5C${c-20} 1 ${c+20} 9 ${c+40} 5" style="fill:none;stroke:${INK};stroke-opacity:.55;stroke-width:1.2"/>`
+     +`<path d="M${c-14} -38L${c-9} -9M${c+14} -38L${c+9} -9M${c-34} -14L${c-14} -4M${c+34} -14L${c+14} -4" style="fill:none;stroke:${INK};stroke-opacity:.32;stroke-width:.9"/>`
+     +`<path d="M${c-4} 22L${c-4} 38M${c+9} 20L${c+9} 36M${c-20} 18L${c-22} 32M${c+22} 17L${c+24} 30" style="fill:none;stroke:${INK};stroke-opacity:.3;stroke-width:.9"/>`
+     +`</g>`;
+    o+=`<circle cx="${c}" cy="0" r="${m}" style="fill:none;stroke:${INK};stroke-opacity:.55;stroke-width:1.1">`+(i!==1?`<animate attributeName="r" values="38;${m};${m};38" keyTimes="0;.35;.9;1" dur="7s"${R}/>`:"")+`</circle>`;
+    /* femore */
+    o+=`<circle cx="${c}" cy="2" r="10" style="fill:var(--paper);stroke:${INK};stroke-width:1.4"/><circle cx="${c}" cy="2" r="5" style="fill:${mx(A,60)};stroke:${INK};stroke-opacity:.5;stroke-width:.8"/>`;
+    o+=`</g>`;
+    o+=tx(c,cy+66,NAME[i],{a:"middle",b:1});
+    o+=tx(c,cy+84,VOL[i],{a:"middle",b:1,fs:15});
+    o+=tx(c,cy+98,"volume muscolare",{a:"middle",s:1});
+  });
+  /* legenda */
+  const ly=cy+118,sw=(x,yy,f,s)=>`<rect x="${x}" y="${yy-9}" width="11" height="11" rx="2" style="fill:${f};stroke:${INK};stroke-opacity:.5;stroke-width:.8"/>`;
+  const LG=[["cute",mx(A,45)],["grasso sottocutaneo",mx(A,34)],["femore","var(--paper)"],["quadricipite","url(#pv-q)"],["ischiocrurali","url(#pv-h)"],["tratteggio: muscolo in meno","url(#pv-lost)"]];
+  const lx=[[14,0],[78,0],[205,0],[14,1],[110,1],[205,1]];
+  LG.forEach((g,k)=>{const[x,r]=lx[k];o+=sw(x,ly+r*16,g[1])+tx(x+16,ly+r*16,g[0],{s:1})});
+  o+=tx(190,ly+44,"Schema, non in scala (alto: davanti; basso: dietro)",{a:"middle",s:1,b:1});
+  y+=268+10;
+
+  /* ================= (c) misure ================= */
+  const yc=y;
+  o+=frame(yc,384)+head(yc,"c","Che cosa è cambiato");
+  const bars=(y0,title,rows,zero,sc,dir,lab)=>{
+    let p=tx(16,y0,title,{b:1});
+    p+=`<path class="fl" d="M${zero} ${y0+8}V${y0+8+rows.length*24}"/>`;
+    rows.forEach((r,k)=>{
+      const yy=y0+16+k*24,w=Math.max(r.v*sc,0);
+      p+=tx(14,yy+14,r.n,{s:1,b:r.n.startsWith("OMNI")||r.n.startsWith("VEG")});
+      if(w>0){
+        const x=dir<0?zero-w:zero,x0=dir<0?zero:zero;
+        p+=`<rect class="fbx k-${r.k}" x="${x}" y="${yy}" width="${w}" height="18" rx="1"><animate attributeName="width" values="0;${w};${w};0" keyTimes="0;.35;.9;1" dur="7s"${R}/>`
+         +(dir<0?`<animate attributeName="x" values="${zero};${x};${x};${zero}" keyTimes="0;.35;.9;1" dur="7s"${R}/>`:"")+`</rect>`;
+      }
+      p+=tx(dir<0?zero+8:zero+w+7,yy+14,r.l,{b:1});
+    });
+    return p;
+  };
+  let y0=yc+48;
+  o+=bars(y0,"Massa magra appendicolare, variazione",[
+    {n:"VEG",v:1.15,k:"warn",l:"−1,15 kg"},{n:"OMNI",v:0.05,k:"info",l:"+0,05 kg"},{n:"VEG-RE",v:0.62,k:"ok",l:"−0,62 kg"}],175,75,-1);
+  /* OMNI è positiva: barra a destra */
+  o=o.replace(/<rect class="fbx k-info" x="\d+(\.\d+)?" y="(\d+)" width="3\.75"[\s\S]*?<\/rect>/,(m,a,yy)=>`<rect x="175" y="${yy}" width="4" height="18" style="fill:var(--ink);fill-opacity:.55"/>`);
+  y0+=3*24+36;
+  o+=bars(y0,"Proteine assunte, variazione (g/die)",[
+    {n:"VEG sett. 1",v:27.7,k:"warn",l:"−27,7"},{n:"VEG sett. 12",v:19.3,k:"warn",l:"−19,3"},{n:"OMNI",v:0,k:"info",l:"invariate"}],175,80/27.7,-1);
+  y0+=3*24+36;
+  o+=bars(y0,"Sintesi proteica muscolare, primi 10 giorni",[
+    {n:"VEG",v:1.09,k:"warn",l:"1,09 %/die"},{n:"OMNI",v:1.27,k:"info",l:"1,27 %/die"},{n:"VEG-RE",v:1.24,k:"ok",l:"1,24 %/die"}],92,150,1);
+  o+=tx(190,yc+374,"Barre dallo zero; il segno meno indica la perdita.",{a:"middle",s:1});
+  y+=384+10;
+
+  /* ================= (d) limiti ================= */
+  const yd=y;
+  o+=frame(yd,150)+head(yd,"d","Come leggere i risultati");
+  o+=FT.box(18,yd+34,344,58,["Perdita di muscolo e calo di proteine vanno insieme","(lo studio non separa le cause)"],"L'allenamento riduce la perdita, non la elimina","info");
+  o+=FT.box(18,yd+98,344,44,["Dieta vegana scelta in autonomia:"],"non vale per diete vegetali ben pianificate","warn");
+  const H=yd+150+8;
+  const label="Tavola su 72 anziani, 12 settimane: tre gruppi, VEG dieta vegana scelta in autonomia, OMNI onnivora abituale, VEG-RE vegana con allenamento di forza. Sezione della coscia, schema non in scala: volume muscolare VEG meno 0,61 litri, OMNI meno 0,01, VEG-RE meno 0,35. Massa magra appendicolare VEG meno 1,15 kg, OMNI più 0,05, VEG-RE meno 0,62. Proteine assunte VEG meno 27,7 g al giorno alla prima settimana e meno 19,3 alla dodicesima, OMNI invariate. Sintesi proteica muscolare nei primi 10 giorni: VEG 1,09 percento al giorno, OMNI 1,27, VEG-RE 1,24. Perdita di muscolo e calo di proteine vanno insieme, lo studio non separa le cause; l'allenamento riduce la perdita ma non la elimina.";
+  return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="${E(label)}">${o}</svg>`;
+ })()}
 ];
