@@ -1269,3 +1269,14 @@ var QUIZ_PROT=[["sport-proteine-vegetali-animali","Che cosa ha mostrato nel comp
 ["sport-proteine-vegetali-animali","In chi si allena, oltre quale apporto proteico totale (dieta più integratore) l'integratore non aggiunge più massa magra (Morton 2018)?",["0,5 g/kg/die","1,6 g/kg/die","3,0 g/kg/die","4,0 g/kg/die"],1,"La meta-regressione indica circa 1,62 g/kg/die di proteine totali come punto oltre cui non c'è ulteriore guadagno di massa magra (media di adulti sani)."]];
 QUIZ_PROT.forEach((x,i)=>{const t=(i*3+1)%4,o=x[2].slice(),c=o.splice(x[3],1)[0];o.splice(t,0,c);x[2]=o;x[3]=t});
 if(typeof QUIZ3!=="undefined")QUIZ3.push(...QUIZ_PROT);
+
+/* Marcatori tumorali (2026-11) */
+var QUIZ_MARC=[["marcatori-tumorali","A che cosa serve soprattutto un marcatore tumorale?",["A fare la diagnosi di tumore con certezza","A seguire la risposta alla terapia e le eventuali recidive","A sostituire l'imaging","A stabilire il grado di dolore"],1,"Quasi nessun marcatore è abbastanza specifico per la diagnosi; è utile soprattutto per il controllo nel tempo."],
+["marcatori-tumorali","Quale marcatore si associa all'adenocarcinoma del pancreas?",["PSA","CA 19-9","Calcitonina","VMA"],1,"Il CA 19-9 si usa nel pancreas, ma può salire anche nelle malattie delle vie biliari."],
+["marcatori-tumorali","Quale marcatore si associa al carcinoma midollare della tiroide?",["Calcitonina","AFP","CA-125","S-100"],0,"La calcitonina è prodotta dalle cellule C della tiroide da cui nasce questo tumore."],
+["marcatori-tumorali","Quale marcatore si cerca nelle urine per sospettare un neuroblastoma?",["PSA","VMA e HVA","CEA","β-hCG"],1,"Sono metaboliti delle catecolamine, prodotte in eccesso dal tumore."],
+["marcatori-tumorali","Un uomo ha il PSA alto. Quale affermazione è corretta?",["È diagnosi certa di tumore della prostata","Può dipendere anche da ipertrofia benigna o prostatite, quindi serve valutazione medica","Esclude ogni malattia","Va ripetuto ogni ora"],1,"Il PSA è specifico dell'organo, non del tumore."],
+["marcatori-tumorali","Quale marcatore sale in presenza di una mola idatiforme?",["β-hCG","Calcitonina","ALP","CA 15-3"],0,"La mola e il coriocarcinoma producono l'ormone della gravidanza."],
+["marcatori-tumorali","Per confrontare i valori di un marcatore nel tempo, che cosa è consigliabile?",["Cambiare laboratorio a ogni controllo","Usare lo stesso laboratorio e lo stesso metodo","Fare il prelievo sempre a digiuno a orari diversi","Non registrare i valori"],1,"I metodi diversi possono dare numeri non confrontabili."]];
+QUIZ_MARC.forEach((x,i)=>{const t=(i*3+1)%4,o=x[2].slice(),c=o.splice(x[3],1)[0];o.splice(t,0,c);x[2]=o;x[3]=t});
+if(typeof QUIZ3!=="undefined")QUIZ3.push(...QUIZ_MARC);

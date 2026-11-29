@@ -930,3 +930,9 @@ GLOSS.push(
 ["Intervallo credibile","s","Nelle analisi bayesiane, intervallo che contiene il valore dell'effetto con una probabilità indicata (qui 95%). Se include lo zero, la differenza può non esistere. Vale dati il modello e le ipotesi di partenza.","Credible interval","sport-proteine-vegetali-animali"],
 ["Meta-analisi bayesiana","s","Metodo che unisce i risultati di più studi usando probabilità, e dà intervalli credibili invece degli intervalli di confidenza.","Bayesian meta-analysis","sport-proteine-vegetali-animali"]
 );
+/* Marcatori tumorali (2026-11) */
+GLOSS.push(
+["Marcatore tumorale","d","Sostanza misurata nel sangue o nelle urine che può aumentare in certi tumori; serve a seguire la malattia, non a fare diagnosi da sola.","Tumor marker","marcatori-tumorali"],
+["PSA","d","Antigene prostatico specifico: proteina prodotta dalla prostata; può salire nel tumore ma anche nelle malattie benigne.","Prostate-specific antigen","marcatori-tumorali"],
+["CEA","d","Antigene carcinoembrionario: marcatore usato soprattutto nel tumore del colon-retto.","Carcinoembryonic antigen","marcatori-tumorali"]
+);
