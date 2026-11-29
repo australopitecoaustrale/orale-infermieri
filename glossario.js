@@ -945,3 +945,12 @@ GLOSS.push(
 ["Radiodermite","t","Reazione della pelle all'area irradiata: arrossamento, secchezza, nei casi gravi desquamazione umida.","Radiation dermatitis","radioterapia"],
 ["IMRT","t","Radioterapia a intensità modulata: il fascio è modellato per seguire la forma del bersaglio e risparmiare i tessuti vicini.","Intensity-modulated radiotherapy","radioterapia"]
 );
+GLOSS.push(
+["Radiofarmaco","d","Farmaco che contiene un isotopo radioattivo: serve a fare immagini (diagnostica) o a irradiare il tessuto malato (terapia).","Radiopharmaceutical","medicina-nucleare"],
+["Semivita fisica","t","Tempo in cui l'attività di un isotopo si dimezza. Il 18F dura circa 110 minuti; il 125I circa 60 giorni.","Physical half-life","medicina-nucleare"],
+["PET","t","Tomografia a emissione di positroni: mostra la funzione di un organo con un radiofarmaco, per esempio il consumo di glucosio.","Positron emission tomography","medicina-nucleare"],
+["ALARA","t","Principio di radioprotezione: tenere la dose tanto bassa quanto ragionevolmente ottenibile.","As Low As Reasonably Achievable","radioprotezione"],
+["Dosimetro personale","t","Piccolo strumento che registra la dose ricevuta da chi lavora in zona con radiazioni.","Personal dosimeter","radioprotezione"],
+["Braquiterapia HDR","t","Braquiterapia ad alta intensità: una sorgente di 192Ir viene spostata da un apparecchio secondo un programma.","High dose rate brachytherapy","braquiterapia"]
+);
+GLOSS.push(["Dose efficace","t","Dose che tiene conto del tipo di radiazione e dei tessuti colpiti; si esprime in sievert (Sv) e millisievert (mSv).","Effective dose","dosi-radiodiagnostica"]);
