@@ -936,3 +936,12 @@ GLOSS.push(
 ["PSA","d","Antigene prostatico specifico: proteina prodotta dalla prostata; può salire nel tumore ma anche nelle malattie benigne.","Prostate-specific antigen","marcatori-tumorali"],
 ["CEA","d","Antigene carcinoembrionario: marcatore usato soprattutto nel tumore del colon-retto per seguire la terapia e le recidive; può salire anche nei fumatori e in malattie benigne.","Carcinoembryonic antigen","marcatori-tumorali"]
 );
+GLOSS.push(
+["Gray (Gy)","t","Unità della dose di radiazione assorbita: 1 joule per chilogrammo di tessuto.","Gray","radioterapia"],
+["Frazionamento","t","Divisione della dose totale di radioterapia in più sedute (frazioni), di solito una al giorno per cinque giorni a settimana.","Fractionation","radioterapia"],
+["Ipofrazionamento","t","Schema di radioterapia con meno frazioni e dose più alta per frazione.","Hypofractionation","radioterapia"],
+["Brachiterapia","t","Radioterapia con sorgente sigillata posta dentro o vicino al tumore.","Brachytherapy","radioterapia"],
+["SBRT / SABR","t","Radioterapia stereotassica: poche sedute con dosi alte su bersagli piccoli e ben definiti.","Stereotactic body radiotherapy","radioterapia"],
+["Radiodermite","t","Reazione della pelle all'area irradiata: arrossamento, secchezza, nei casi gravi desquamazione umida.","Radiation dermatitis","radioterapia"],
+["IMRT","t","Radioterapia a intensità modulata: il fascio è modellato per seguire la forma del bersaglio e risparmiare i tessuti vicini.","Intensity-modulated radiotherapy","radioterapia"]
+);
