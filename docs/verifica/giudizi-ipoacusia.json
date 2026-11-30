@@ -1,0 +1,44 @@
+[
+ {
+  "id": "ipoacusia#p5",
+  "fonte": "PMID 29661046 (Kelly 2018); PMID 17942032 (Behn 2007); PMID 16434632 (Bagai 2006)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Sensibilità 43-91% e specificità 50-100% a 256 Hz per la perdita trasmissiva (Kelly); bambini con otite (Behn); non per lo screening (Bagai)."
+ },
+ {
+  "id": "ipoacusia#p6",
+  "fonte": "PMID 31369359 (AAO-HNSF 2019)",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "Audiometria al più presto, entro 14 giorni, e distinzione tra perdita neurosensoriale e trasmissiva (KAS 1 e 4). Valida per adulti; linea guida statunitense."
+ },
+ {
+  "id": "ipoacusia#p8",
+  "fonte": "PMID 28045591 (AAO-HNSF cerume 2017)",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "Candele auricolari sconsigliate (KAS 8); cerume non trattato di routine se asintomatico e orecchio esaminabile (KAS 4); linea guida statunitense."
+ },
+ {
+  "id": "ipoacusia#v6",
+  "fonte": "PMID 29661046 (Kelly 2018)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Rinne a 256 Hz, perdita trasmissiva: sensibilità 43%-91%, specificità 50%-100%, revisione sistematica."
+ },
+ {
+  "id": "ipoacusia#v7",
+  "fonte": "PMID 31369359 (AAO-HNSF 2019)",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "As soon as possible, entro 14 giorni dall'inizio; raccomandazione per adulti."
+ },
+ {
+  "id": "ipoacusia#q5",
+  "fonte": "PMID 31369359; PMID 28045591",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "Risposta unica corretta: segnalare subito al medico; l'irrigazione è un distrattore sbagliato."
+ }
+]
