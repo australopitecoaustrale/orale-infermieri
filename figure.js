@@ -5314,5 +5314,147 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
    +lk("M63 36V21M63 36H81",mx(INK,55),1.2)+lk("M65 31Q70 20 74 27T80 22",S,1.8)
    +tx(100,24,"Il diapason aiuta,",{b:1,fs:12})+tx(100,40,"non sostituisce l'audiometria",{b:1,fs:12})+`</g>`;
   return `<svg viewBox="0 0 380 1122" role="img" aria-label="Tre scene sull'ipoacusia. Uno: sezione dell'orecchio con canale, timpano, ossicini, coclea e nervo acustico, divisa in sede trasmissiva, neurosensoriale e mista. Due: test di Weber con il diapason sulla fronte e tre casi, suono al centro, verso l'orecchio che sente peggio, verso quello che sente meglio. Tre: test di Rinne con il diapason sulla mastoide e davanti al canale, e tre casi con confronto tra via aerea AC e via ossea BC. Il diapason aiuta ma non sostituisce l'audiometria.">${o}</svg>`;
+})()},
+{id:"fig-audiometria-audiogramma",wide:1,t:"Audiometria tonale: come si esegue, come si legge l'audiogramma e i tre quadri tipici",c:"Tavola illustrata originale in quattro scene. (1) Come si esegue: la persona seduta in una stanza silenziosa con le cuffie (conduzione aerea) alza la mano quando sente il tono, l'esaminatore usa l'audiometro; un ingrandimento mostra il vibratore sulla mastoide (conduzione ossea). (2) Come si legge: audiogramma con le frequenze in orizzontale (da 250 a 8000 Hz) e l'livello uditivo (dB HL) in verticale con lo 0 in alto; fascia verde per la soglia normale; O rossa per l'orecchio destro e X blu per il sinistro, simboli più piccoli e tratteggiati per la conduzione ossea (curve di esempio indicative). (3) Tre quadri tipici a confronto, in sequenza: neurosensoriale (via aerea e via ossea ridotte in modo simile, senza gap), trasmissiva (via ossea normale e via aerea ridotta, con il gap aereo-osseo evidenziato), mista (via aerea e via ossea ridotte con gap). (4) Tacca a 4000-6000 Hz compatibile con il rumore e limite dell'esame: un audiogramma normale non esclude una malattia del nervo acustico. La figura insegna a leggere il confronto tra le due vie per capire dove sta il problema.",enc:["audiometria","ipoacusia"],gl:["Audiogramma","Audiometria tonale","Gap aereo-osseo"],st:/audiometri|audiogramm|dB HL|soglia uditiv/i,svg:(()=>{
+  const E=FT.e;
+  const S="var(--ok)",A="var(--amber)",V="var(--vital)",INK="var(--ink)";
+  const RED="var(--vital)",BLU="color-mix(in srgb,#3b7fd4 78%,var(--ink))";
+  const mx=(c,p,b)=>"color-mix(in srgb,"+c+" "+p+"%,"+(b||"var(--paper)")+")";
+  const OL=mx(INK,58);
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);const lh=13,fs=o.fs||11;
+    return '<text class="ft'+(o.b?" fb":"")+'" x="'+x+'" y="'+y+'" text-anchor="'+(o.a||"start")+'" style="font-size:'+fs+'px">'+lines.map((t,i)=>'<tspan x="'+x+'" dy="'+(i?lh:0)+'">'+E(t)+'</tspan>').join("")+'</text>';};
+  const tl=(x,y,lines,nb)=>'<text class="ft" x="'+x+'" y="'+y+'" style="font-size:11px">'+lines.map((t,i)=>{const b=i===0&&nb?'<tspan class="fb" style="font-weight:700">'+E(t.slice(0,nb))+'</tspan>'+E(t.slice(nb)):E(t);return '<tspan x="'+x+'" dy="'+(i?13:0)+'">'+b+'</tspan>'}).join("")+'</text>';
+  const pill=(x,y,s,c)=>{const w=s.length*6.1+16;return '<rect x="'+(x-w/2).toFixed(1)+'" y="'+y+'" width="'+w.toFixed(1)+'" height="19" rx="9.5" style="fill:var(--paper);stroke:'+mx(c||INK,50)+';stroke-width:1"/>'+tx(x,y+13.5,s,{a:"middle",b:1});};
+  const lk=(d,c,w,x)=>'<path d="'+d+'" style="fill:none;stroke:'+c+';stroke-width:'+(w||1)+';stroke-linecap:round;stroke-linejoin:round'+(x?';'+x:'')+'"/>';
+  const defs='<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity=".14"/></filter>'
+   +'<radialGradient id="hl"><stop offset="0" style="stop-color:'+A+';stop-opacity:.22"/><stop offset="1" style="stop-color:'+A+';stop-opacity:0"/></radialGradient>'
+   +'<clipPath id="zc"><circle cx="92" cy="294" r="34"/></clipPath></defs>';
+  const panel=(y,h,n,title)=>'<rect x="40" y="'+y+'" width="336" height="'+h+'" rx="22" style="fill:'+mx(A,6)+';stroke:'+mx(INK,14)+';stroke-width:1;filter:url(#sh)"/><circle cx="22" cy="'+(y+22)+'" r="11" style="fill:var(--paper);stroke:'+S+';stroke-width:1.3"/>'+tx(22,y+26.5,n,{a:"middle",b:1})+tx(56,y+25,title,{b:1,fs:13});
+  const wave=(cx,cy,rm,c,d0)=>[0,.8,1.6].map(b=>'<circle cx="'+cx+'" cy="'+cy+'" r="4" opacity="0" style="fill:none;stroke:'+c+';stroke-width:1.2"><animate attributeName="r" values="4;'+rm+'" dur="2.4s" begin="'+((d0||0)+b)+'s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.4s" begin="'+((d0||0)+b)+'s" repeatCount="indefinite"/></circle>').join("");
+  let o=defs;
+  o+='<path d="M22 30V1262" style="fill:none;stroke:'+mx(S,55)+';stroke-width:2;stroke-dasharray:2 4;stroke-linecap:round"/>';
+
+  /* ============ 1. come si esegue ============ */
+  const P1=6;
+  o+=panel(P1,336,"1","Come si esegue");
+  let s='<g transform="translate(0 '+P1+')">';
+  s+='<rect x="46" y="38" width="324" height="200" rx="20" style="fill:'+mx(A,10)+';stroke:'+mx(A,36)+';stroke-width:1"/>';
+  s+='<circle cx="190" cy="120" r="80" style="fill:url(#hl)"/>';
+  /* cabina */
+  s+='<rect x="54" y="46" width="196" height="148" rx="16" style="fill:'+mx(S,8)+';stroke:'+mx(S,50)+';stroke-width:1.3;stroke-dasharray:5 3"/>';
+  s+=pill(152,52,"stanza silenziosa",S);
+  /* persona seduta */
+  s+=lk("M130 190H226",mx(INK,30),3)+'<rect x="206" y="150" width="14" height="40" rx="5" style="fill:'+mx(INK,18)+';stroke:'+mx(INK,30)+';stroke-width:1"/>';
+  s+='<path d="M150 142Q176 134 202 142L210 188H142Z" style="fill:'+mx(V,26)+';stroke:'+OL+';stroke-width:1.2;stroke-linejoin:round"/>';
+  s+='<path d="M166 128H186V140Q176 146 166 140Z" style="fill:'+mx(A,30)+';stroke:'+OL+';stroke-width:1.2;stroke-linejoin:round"/>';
+  s+='<ellipse cx="176" cy="106" rx="20" ry="24" style="fill:'+mx(A,30)+';stroke:'+OL+';stroke-width:1.3"/>';
+  s+='<path d="M156 104C152 76 200 76 196 104C192 92 160 92 156 104Z" style="fill:'+mx(INK,40)+';stroke:'+OL+';stroke-width:1.1;stroke-linejoin:round"/>';
+  s+='<circle cx="169" cy="108" r="1.9" style="fill:'+OL+'"/><circle cx="183" cy="108" r="1.9" style="fill:'+OL+'"/>'+lk("M170 119Q176 123 182 119",mx(INK,55),1.3);
+  s+=lk("M153 106C150 72 202 72 199 106",mx(INK,70),3.2);
+  s+='<rect x="147" y="98" width="9" height="20" rx="4.5" style="fill:'+A+';stroke:'+OL+';stroke-width:1"/><rect x="196" y="98" width="9" height="20" rx="4.5" style="fill:'+A+';stroke:'+OL+';stroke-width:1"/>';
+  s+=lk("M204 148C220 146 228 136 228 110",mx(INK,62),5.5)+lk("M204 148C220 146 228 136 228 110",mx(V,26),3.5);
+  s+='<circle cx="228" cy="102" r="7" class="anp" style="fill:'+mx(A,40)+';stroke:'+OL+';stroke-width:1.2"/>';
+  s+=wave(148,108,16,A,0);
+  s+=tx(62,84,["cuffie:","conduzione aerea"],{});s+=lk("M100 100L112 104L145 108",mx(INK,45),1);
+  /* esaminatore e audiometro */
+  s+='<circle cx="344" cy="106" r="14" style="fill:'+mx(A,30)+';stroke:'+OL+';stroke-width:1.2"/><path d="M330 102C332 88 356 88 358 102C352 96 336 96 330 102Z" style="fill:'+mx(INK,40)+';stroke:'+OL+';stroke-width:1"/>';
+  s+='<path d="M324 152Q344 120 364 152V176H324Z" style="fill:'+mx(S,30)+';stroke:'+OL+';stroke-width:1.2;stroke-linejoin:round"/>';
+  s+='<rect x="258" y="152" width="108" height="9" rx="4" style="fill:'+mx(INK,22)+';stroke:'+OL+';stroke-width:1"/>';
+  s+='<rect x="262" y="124" width="52" height="28" rx="7" style="fill:var(--paper);stroke:'+OL+';stroke-width:1.3"/>';
+  s+='<rect x="267" y="129" width="20" height="9" rx="2" style="fill:'+mx(S,35)+'"/><circle cx="297" cy="134" r="3.6" style="fill:'+mx(INK,45)+'"/><circle cx="307" cy="134" r="3.6" style="fill:'+mx(INK,45)+'"/>'+lk("M268 145H308",mx(INK,35),1.4,"stroke-dasharray:2 3");
+  s+=tx(288,178,"audiometro",{a:"middle"})+tx(334,196,"esaminatore",{a:"middle"});
+  s+=lk("M262 140H212Q202 140 200 118",mx(INK,55),1.4,"stroke-dasharray:3 3");
+  /* didascalia mano */
+  s+=tx(60,214,["la persona alza la mano quando sente il tono"],{});
+  s+='</g>';o+=s;
+  /* inserto mastoide */
+  s='<g transform="translate(0 '+P1+')">';
+  s+='<rect x="46" y="246" width="324" height="84" rx="18" style="fill:'+mx(V,8)+';stroke:'+mx(V,34)+';stroke-width:1"/>';
+  s+='<circle cx="92" cy="288" r="34" style="fill:'+mx(A,18)+'"/>';
+  s+='<g clip-path="url(#zc)"><g transform="translate(92 288) scale(.8) translate(-98 -288)">';
+  s+='<path d="M54 250H98C104 262 110 280 112 300L116 340H54Z" style="fill:'+mx(A,36)+'"/>';
+  s+='<path d="M112 250H150V340H116C116 310 114 270 112 250Z" style="fill:'+mx(A,26)+'"/>';
+  s+='<path d="M84 270C72 268 70 292 78 300C84 306 92 300 92 292C94 282 92 272 84 270Z" style="fill:'+mx(A,52)+';stroke:'+OL+';stroke-width:1.2;stroke-linejoin:round"/>';
+  s+='<rect x="108" y="286" width="18" height="18" rx="5" style="fill:'+mx(INK,60)+';stroke:'+OL+';stroke-width:1.1"/>';
+  s+=lk("M126 295H150",mx(INK,60),2.2);
+  s+=wave(105,295,22,V,.4);
+  s+='</g></g>';
+  s+='<circle cx="92" cy="288" r="34" style="fill:none;stroke:'+OL+';stroke-width:1.4"/>';
+  s+='<rect x="140" y="262" width="218" height="52" rx="14" style="fill:var(--paper);fill-opacity:.6;stroke:'+mx(V,40)+';stroke-width:1"/>';
+  s+=tl(152,284,["vibratore sulla mastoide:","conduzione ossea"],0);
+  s+='</g>';o+=s;
+
+  /* ============ 2. come si legge ============ */
+  const P2=354;
+  o+=panel(P2,332,"2","Come si legge");
+  s='<g transform="translate(0 '+P2+')">';
+  const fr=["250","500","1000","2000","4000","8000"],X0=108,DX=48,Y0=86,K=1.6;
+  const px=i=>X0+i*DX,py=d=>Y0+d*K;
+  s+=tx(216,50,"frequenza (Hz); livello uditivo (dB HL)",{a:"middle"});
+  s+='<rect x="'+(X0-22)+'" y="'+Y0+'" width="'+(5*DX+44)+'" height="'+(25*K)+'" rx="8" style="fill:'+S+';fill-opacity:.2"/>';
+  s+='<rect x="'+(X0-22)+'" y="'+Y0+'" width="'+(5*DX+44)+'" height="'+(160)+'" rx="8" style="fill:none;stroke:'+mx(INK,22)+';stroke-width:1"/>';
+  [0,20,40,60,80,100].forEach(d=>{s+=lk("M"+(X0-22)+" "+py(d)+"H"+(X0+5*DX+22),mx(INK,16),1,d?"":"stroke-opacity:.8")+tx(X0-28,py(d)+4,""+d,{a:"end"})});
+  fr.forEach((f,i)=>{s+=lk("M"+px(i)+" "+Y0+"V"+(Y0+160),mx(INK,10),1)+tx(px(i),Y0-8,f,{a:"middle"})});
+  s+=tx(46,Y0-8,"dB HL",{});
+  /* dati di esempio */
+  const rA=[10,10,15,30,45,55],lA=[15,20,25,40,50,65],rB=[5,10,10,25,40,50],lB=[10,15,20,35,45,60];
+  const path=(a,dx)=>a.map((d,i)=>(i?"L":"M")+(px(i)+dx)+" "+py(d)).join("");
+  s+=lk(path(rA,0),mx(RED,80),1.6)+lk(path(lA,0),mx(BLU,80),1.6);
+  rA.forEach((d,i)=>{s+='<circle cx="'+px(i)+'" cy="'+py(d)+'" r="5.2" style="fill:var(--paper);stroke:'+RED+';stroke-width:2"/>'});
+  lA.forEach((d,i)=>{const x=px(i),y=py(d);s+=lk("M"+(x-4.5)+" "+(y-4.5)+"L"+(x+4.5)+" "+(y+4.5)+"M"+(x-4.5)+" "+(y+4.5)+"L"+(x+4.5)+" "+(y-4.5),BLU,2.2)});
+  rB.forEach((d,i)=>{s+='<circle cx="'+(px(i)-12)+'" cy="'+py(d)+'" r="2.8" style="fill:none;stroke:'+RED+';stroke-width:1.2;stroke-dasharray:1.6 1.4"/>'});
+  lB.forEach((d,i)=>{const x=px(i)+12,y=py(d);s+=lk("M"+(x-2.6)+" "+(y-2.6)+"L"+(x+2.6)+" "+(y+2.6)+"M"+(x-2.6)+" "+(y+2.6)+"L"+(x+2.6)+" "+(y-2.6),BLU,1.2,"stroke-dasharray:1.6 1.4")});
+  /* legenda */
+  s+='<rect x="46" y="262" width="318" height="62" rx="16" style="fill:var(--paper);fill-opacity:.6;stroke:'+mx(INK,14)+';stroke-width:1"/>';
+  s+='<rect x="54" y="270" width="16" height="10" rx="3" style="fill:'+S+';fill-opacity:.3;stroke:'+mx(S,60)+';stroke-width:1"/>'+tx(78,279,"soglia normale",{});
+  s+='<circle cx="62" cy="293" r="4.4" style="fill:var(--paper);stroke:'+RED+';stroke-width:2"/>'+lk("M70 289l8 8M78 289l-8 8",BLU,2)+tx(86,297,"O rossa: orecchio destro; X blu: orecchio sinistro",{fs:10.5});
+  s+='<circle cx="62" cy="313" r="2.8" style="fill:none;stroke:'+RED+';stroke-width:1.2;stroke-dasharray:1.6 1.4"/>'+lk("M70 310.4l5.2 5.2M75.2 310.4l-5.2 5.2",BLU,1.2,"stroke-dasharray:1.6 1.4")+tx(86,316,"simboli piccoli e tratteggiati: conduzione ossea",{fs:10.5});
+  s+='</g>';o+=s;
+  /* spostare il simbolo O accanto al testo: ok */
+
+  /* ============ 3. tre quadri tipici ============ */
+  const P3=702;
+  o+=panel(P3,358,"3","Tre quadri tipici: aerea contro ossea");
+  s='<g transform="translate(0 '+P3+')">';
+  const mini=(ox,oy,air,bone,gap,c)=>{
+    const W=100,H=76,x0=ox+12,y0=oy+10,kx=W/5,ky=H/100;
+    const X=i=>x0+i*kx,Y=d=>y0+d*ky;
+    let g='<rect x="'+(x0-8)+'" y="'+y0+'" width="'+(W+16)+'" height="'+H+'" rx="6" style="fill:var(--paper);fill-opacity:.7;stroke:'+mx(INK,20)+';stroke-width:1"/>';
+    g+='<rect x="'+(x0-8)+'" y="'+y0+'" width="'+(W+16)+'" height="'+(25*ky)+'" rx="6" style="fill:'+S+';fill-opacity:.2"/>';
+    if(gap){const up=air.map((d,i)=>(i?"L":"M")+X(i)+" "+Y(d)).join("");const dn=bone.slice().reverse().map((d,j)=>"L"+X(5-j)+" "+Y(d)).join("");g+='<path d="'+up+dn+'Z" style="fill:'+A+';fill-opacity:.34;stroke:none"/><path class="ans'+(gap===2?" s2":" s3")+'" d="'+up+dn+'Z" style="fill:'+A+';fill-opacity:.4;stroke:'+A+';stroke-width:1.2"/>';}
+    g+=lk(bone.map((d,i)=>(i?"L":"M")+X(i)+" "+Y(d)).join(""),mx(RED,80),1.3,"stroke-dasharray:3 2.5");
+    bone.forEach((d,i)=>{g+='<circle cx="'+X(i)+'" cy="'+Y(d)+'" r="2" style="fill:var(--paper);stroke:'+RED+';stroke-width:1"/>'});
+    g+=lk(air.map((d,i)=>(i?"L":"M")+X(i)+" "+Y(d)).join(""),RED,1.8);
+    air.forEach((d,i)=>{g+='<circle cx="'+X(i)+'" cy="'+Y(d)+'" r="3.4" style="fill:var(--paper);stroke:'+RED+';stroke-width:1.8"/>'});
+    return g;};
+  const rows=[
+   [58,V,[30,35,45,55,65,70],[28,33,43,53,63,68],0,["Neurosensoriale:","via aerea e via ossea","ridotte in modo simile,","senza gap"],16,"ans"],
+   [158,A,[45,45,40,40,35,35],[5,5,5,10,10,10],2,["Trasmissiva:","via ossea normale e via","aerea ridotta (gap","aereo-osseo)"],12,"ans s2"],
+   [258,INK,[60,60,65,70,75,80],[35,35,40,45,50,55],3,["Mista:","via aerea e via ossea","ridotte con gap"],6,"ans s3"]];
+  s+=lk("M62 40H78",RED,1.8)+tx(84,44,"aerea",{})+lk("M130 40H146",RED,1.3,"stroke-dasharray:3 2.5")+tx(152,44,"ossea",{})+'<rect x="206" y="34" width="14" height="10" rx="3" style="fill:'+A+';fill-opacity:.4;stroke:'+A+';stroke-width:1"/>'+tx(226,44,"gap",{});
+  rows.forEach(r=>{const [y,c,air,bone,gap,ls,nb,cl]=r;const h=94;
+    s+='<rect x="46" y="'+y+'" width="324" height="'+h+'" rx="18" style="fill:'+mx(c,c===INK?7:11)+';stroke:'+mx(c,38)+';stroke-width:1"/>';
+    s+=mini(50,y+2,air,bone,gap?gap:0,c);
+    s+=tl(190,y+30,ls,nb);
+    s+='<rect class="'+cl+'" x="46" y="'+y+'" width="324" height="'+h+'" rx="18" style="fill:'+mx(c,24)+';fill-opacity:.16;stroke:'+c+';stroke-width:1.8"/>';});
+  s+='</g>';o+=s;
+
+  /* ============ 4. tacca e limite ============ */
+  const P4=1072;
+  o+=panel(P4,196,"4","Un caso a parte e un limite");
+  s='<g transform="translate(0 '+P4+')">';
+  s+='<rect x="46" y="38" width="324" height="94" rx="18" style="fill:'+mx(A,11)+';stroke:'+mx(A,38)+';stroke-width:1"/>';
+  const nx0=62,ny0=48,nW=124,nH=76,nkx=nW/5,nky=nH/100;
+  const NX=i=>nx0+12+i*(nW-24)/5,NY=d=>ny0+d*nky;
+  s+='<rect x="'+nx0+'" y="'+ny0+'" width="'+nW+'" height="'+nH+'" rx="6" style="fill:var(--paper);fill-opacity:.7;stroke:'+mx(INK,20)+';stroke-width:1"/><rect x="'+nx0+'" y="'+ny0+'" width="'+nW+'" height="'+(25*nky)+'" rx="6" style="fill:'+S+';fill-opacity:.2"/>';
+  const nd=[10,10,15,20,55,30];
+  s+='<rect x="'+(NX(4)-9)+'" y="'+(ny0+2)+'" width="'+(NX(5)-NX(4)+18)+'" height="'+(nH-4)+'" rx="8" class="ans" style="fill:'+A+';fill-opacity:.22;stroke:'+A+';stroke-width:1.4;stroke-dasharray:3 3"/>';
+  s+=lk(nd.map((d,i)=>(i?"L":"M")+NX(i)+" "+NY(d)).join(""),RED,1.8);
+  nd.forEach((d,i)=>{s+='<circle cx="'+NX(i)+'" cy="'+NY(d)+'" r="3.2" style="fill:var(--paper);stroke:'+RED+';stroke-width:1.8"/>'});
+  s+=tl(200,70,["Tacca a 4000-6000 Hz:","compatibile con il","rumore"],0);
+  s+=tl(200,122,["curva a tacca (indicativa)"],0);
+  s+='<rect x="46" y="140" width="324" height="42" rx="18" style="fill:'+mx(V,10)+';stroke:'+mx(V,40)+';stroke-width:1"/><circle cx="68" cy="161" r="10" style="fill:var(--paper);stroke:'+V+';stroke-width:1.4"/>'+tx(68,165.5,"!",{a:"middle",b:1})+tl(88,156,["Un audiogramma normale non esclude","una malattia del nervo acustico"],0);
+  s+='</g>';o+=s;
+  return '<svg viewBox="0 0 380 1276" role="img" aria-label="Tavola in quattro scene sull\'audiometria tonale. Uno: come si esegue, persona in stanza silenziosa con cuffie per la conduzione aerea che alza la mano quando sente il tono, esaminatore con audiometro, vibratore sulla mastoide per la conduzione ossea. Due: come si legge l\'audiogramma, frequenze da 250 a 8000 Hz in orizzontale, livello uditivo (dB HL) in verticale con lo zero in alto, fascia di soglia normale, O rossa orecchio destro e X blu orecchio sinistro. Tre: quadri neurosensoriale senza gap, trasmissivo con gap aereo-osseo e misto con gap. Quattro: tacca a 4000-6000 Hz compatibile con il rumore; un audiogramma normale non esclude una malattia del nervo acustico.">'+o+'</svg>';
 })()}
 ];
