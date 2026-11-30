@@ -1,0 +1,142 @@
+[
+ {
+  "id": "audiometria#p2",
+  "fonte": "BSA 2018, Recommended Procedure Pure-tone audiometry (letta solo in parte)",
+  "tipo": "linea-guida",
+  "stato": "da-verificare",
+  "nota": "Frequenze e ordine degli orecchi plausibili ma non letti; già in nota n."
+ },
+ {
+  "id": "audiometria#p6",
+  "fonte": "ISO 389 / ISO 8253 (non letta)",
+  "tipo": "manuale",
+  "stato": "da-verificare",
+  "nota": "Definizione dei dB HL già in nota n."
+ },
+ {
+  "id": "audiometria#p7",
+  "fonte": "BSA 2018, Recommended Procedure Pure-tone audiometry (letta solo in parte)",
+  "tipo": "linea-guida",
+  "stato": "da-verificare",
+  "nota": "Simboli O rossa e X blu non confermati nel testo; già in nota n."
+ },
+ {
+  "id": "audiometria#p8",
+  "fonte": "PMID 38667629; OMS scheda sulla sordità; GBD Olusanya (PMC6796665); tabella 2021 non letta per intero",
+  "tipo": "studio",
+  "stato": "da-verificare",
+  "nota": "Normale sotto 20 dB confermato dalla scheda OMS; gradi 20/35/50/65/80/95 compatibili con OMS e GBD, tabella 2021 non letta; già in nota n."
+ },
+ {
+  "id": "audiometria#p9",
+  "fonte": "nessuna letta; coerente con la voce ipoacusia",
+  "tipo": "manuale",
+  "stato": "da-verificare",
+  "nota": "Logica corretta; soglia di 10 dB già in nota n."
+ },
+ {
+  "id": "audiometria#p10",
+  "fonte": "PMID 28635495 (Bhatt 2017)",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Tacca bilaterale 4000-6000 Hz da rumore; falsi positivi 5,5% su audiogrammi piatti simulati."
+ },
+ {
+  "id": "audiometria#p11",
+  "fonte": "PMID 38667629 (Zhang 2024), studio retrospettivo",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "42 pazienti con schwannoma vestibolare e soglie normali; ABR più spesso alterata nell'orecchio colpito."
+ },
+ {
+  "id": "audiometria#p12",
+  "fonte": "PMID 33687296 (McCoul 2021)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Tipo C: picco più negativo di -100 daPa; può non cogliere anomalie lievi."
+ },
+ {
+  "id": "audiometria#v0",
+  "fonte": "BSA 2018, Recommended Procedure Pure-tone audiometry (letta solo in parte)",
+  "tipo": "linea-guida",
+  "stato": "da-verificare",
+  "nota": "Come p2."
+ },
+ {
+  "id": "audiometria#v1",
+  "fonte": "come p6",
+  "tipo": "manuale",
+  "stato": "da-verificare",
+  "nota": "Come p6."
+ },
+ {
+  "id": "audiometria#v2",
+  "fonte": "PMID 38667629; OMS scheda",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "25 dB HL o meno come definizione di uno studio; OMS: normale sotto 20 dB di media."
+ },
+ {
+  "id": "audiometria#v3",
+  "fonte": "nessuna letta",
+  "tipo": "linea-guida",
+  "stato": "da-verificare",
+  "nota": "Oltre 10 dB non confermato; già in nota n."
+ },
+ {
+  "id": "audiometria#v4",
+  "fonte": "come p8",
+  "tipo": "linea-guida",
+  "stato": "da-verificare",
+  "nota": "Compatibile con OMS e GBD; tabella non letta; già in nota n."
+ },
+ {
+  "id": "audiometria#v5",
+  "fonte": "come p8",
+  "tipo": "linea-guida",
+  "stato": "da-verificare",
+  "nota": "Compatibile con OMS e GBD; tabella non letta; già in nota n."
+ },
+ {
+  "id": "audiometria#v6",
+  "fonte": "PMID 28635495",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Definizione dello studio."
+ },
+ {
+  "id": "audiometria#v7",
+  "fonte": "PMID 33687296",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Picco più negativo di -100 daPa."
+ },
+ {
+  "id": "audiometria#q0",
+  "fonte": "coerente con p7",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Risposta unica e corretta."
+ },
+ {
+  "id": "audiometria#q2",
+  "fonte": "coerente con p9 e v3",
+  "tipo": "manuale",
+  "stato": "da-verificare",
+  "nota": "Risposta unica e corretta; la soglia di 10 dB dipende da v3."
+ },
+ {
+  "id": "audiometria#q5",
+  "fonte": "PMID 28635495",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Risposta unica corretta; spiegazione «compatibile con»."
+ },
+ {
+  "id": "audiometria#gl:Audiogramma",
+  "fonte": "coerente con p7",
+  "tipo": "manuale",
+  "stato": "confermato",
+  "nota": "Coerente con la voce."
+ }
+]
