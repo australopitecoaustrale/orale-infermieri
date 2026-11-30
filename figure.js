@@ -5187,5 +5187,132 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
 ;
   o+=tx(X0,AY+36,"scala lineare, mSv",{s:1});
   return `<svg viewBox="0 0 380 596" role="img" aria-label="Sei esami con silhouette e barre in scala: radiografia del torace 0,02 mSv, cranio 0,07, colonna lombare 1,3, pelvi 0,7, TC del torace circa 8, TC del bacino da circa 10 a circa 20 mSv. Le radiografie del torace e del cranio sono troppo piccole per la scala.">${o}</svg>`;
+})()},
+{id:"fig-ipoacusia-weber-rinne",wide:1,t:"Ipoacusia: dove sta il problema e come lo orientano Weber e Rinne",c:"Tavola illustrata originale in tre scene. (1) Sezione schematica dell'orecchio con le tre sedi del problema: trasmissiva (canale, timpano, ossicini), neurosensoriale (coclea e nervo acustico) e mista (le due cause insieme). (2) Test di Weber: il diapason sulla fronte; il suono resta al centro nell'udito normale, va verso l'orecchio che sente peggio nella perdita trasmissiva e verso quello che sente meglio nella neurosensoriale. (3) Test di Rinne: diapason sulla mastoide e poi davanti al canale; la via aerea (AC) vince sulla ossea (BC) nel normale, la via ossea vince nella perdita trasmissiva, l'AC resta maggiore come nel normale ma entrambe le vie sono ridotte nella neurosensoriale. Il diapason orienta, non sostituisce l'audiometria.",enc:["ipoacusia","orl"],gl:["Test di Weber","Test di Rinne","Ipoacusia neurosensoriale","Ipoacusia trasmissiva (di trasmissione)"],st:/weber|rinne|ipoacusi|diapason|sordit/i,svg:(()=>{
+  const E=FT.e;
+  const S="var(--ok)",A="var(--amber)",V="var(--vital)",INK="var(--ink)";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  const OL=mx(INK,58);
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);const lh=13,fs=o.fs||11;
+    return `<text class="ft${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:${fs}px">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?lh:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  /* riga di testo con prefisso in grassetto (fino ai due punti) */
+  const tl=(x,y,lines,nb)=>`<text class="ft" x="${x}" y="${y}" style="font-size:11px">${lines.map((t,i)=>{const b=i===0&&nb?`<tspan class="fb" style="font-weight:700">${E(t.slice(0,nb))}</tspan>${E(t.slice(nb))}`:E(t);return `<tspan x="${x}" dy="${i?13:0}">${b}</tspan>`}).join("")}</text>`;
+  const pill=(x,y,s,c)=>{const w=s.length*6.1+16;return `<rect x="${(x-w/2).toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="19" rx="9.5" style="fill:var(--paper);stroke:${mx(c||INK,50)};stroke-width:1"/>`+tx(x,y+13.5,s,{a:"middle",b:1});};
+  const lk=(d,c,w)=>`<path d="${d}" style="fill:none;stroke:${c};stroke-width:${w||1};stroke-linecap:round;stroke-linejoin:round"/>`;
+  const defs=`<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity=".14"/></filter>`
+   +`<radialGradient id="hl"><stop offset="0" style="stop-color:${A};stop-opacity:.22"/><stop offset="1" style="stop-color:${A};stop-opacity:0"/></radialGradient></defs>`;
+  const panel=(y,h,n,title)=>`<rect x="40" y="${y}" width="336" height="${h}" rx="22" style="fill:${mx(A,6)};stroke:${mx(INK,14)};stroke-width:1;filter:url(#sh)"/><circle cx="22" cy="${y+22}" r="11" style="fill:var(--paper);stroke:${S};stroke-width:1.3"/>`+tx(22,y+26.5,n,{a:"middle",b:1})+tx(56,y+25,title,{b:1,fs:13});
+  const waveC=(cx,cy,rm,c,d0)=>[0,.8,1.6].map(b=>`<circle cx="${cx}" cy="${cy}" r="5" opacity="0" style="fill:none;stroke:${c};stroke-width:1.2"><animate attributeName="r" values="5;${rm}" dur="2.4s" begin="${(d0||0)+b}s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.4s" begin="${(d0||0)+b}s" repeatCount="indefinite"/></circle>`).join("");
+  /* diapason: manico in basso a (0,0), rebbi in alto */
+  const fork=(c)=>`<path d="M0 0V-16" style="fill:none;stroke:${mx(INK,50)};stroke-width:3;stroke-linecap:round"/><path d="M-4.5 -34V-20Q-4.5 -14 0 -14Q4.5 -14 4.5 -20V-34" style="fill:none;stroke:${mx(INK,62)};stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round"/><path d="M-4.5 -34V-22M4.5 -34V-22" style="fill:none;stroke:var(--paper);stroke-opacity:.5;stroke-width:.8"/>`;
+  /* testa frontale centrata in (0,0); s scala */
+  const headF=(cx,cy,s,full)=>{
+    let g=`<g transform="translate(${cx} ${cy}) scale(${s})">`;
+    if(full)g+=`<path d="M-13 30V50H13V30Z" style="fill:${mx(A,30)};stroke:${OL};stroke-width:1.2;stroke-linejoin:round"/><path d="M-46 62Q-42 50 -13 47H13Q42 50 46 62Z" style="fill:${mx(INK,16)};stroke:${OL};stroke-width:1.2;stroke-linejoin:round"/>`;
+    g+=`<ellipse cx="-31" cy="3" rx="5.5" ry="9" style="fill:${mx(A,44)};stroke:${OL};stroke-width:${1.2/s}"/><ellipse cx="31" cy="3" rx="5.5" ry="9" style="fill:${mx(A,44)};stroke:${OL};stroke-width:${1.2/s}"/>`;
+    g+=`<ellipse cx="0" cy="0" rx="30" ry="38" style="fill:${mx(A,30)};stroke:${OL};stroke-width:${1.3/s}"/>`;
+    g+=`<path d="M-30 -6C-34 -46 34 -46 30 -6C24 -26 -24 -26 -30 -6Z" style="fill:${mx(INK,40)};stroke:${OL};stroke-width:${1.2/s};stroke-linejoin:round"/>`;
+    g+=`<circle cx="-11" cy="-3" r="${full?2:2.4}" style="fill:${OL}"/><circle cx="11" cy="-3" r="${full?2:2.4}" style="fill:${OL}"/>`;
+    if(full)g+=`<path d="M0 -1L-3.5 11H3.5" style="fill:none;stroke:${mx(INK,45)};stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round"/><path d="M-8 21Q0 26 8 21" style="fill:none;stroke:${mx(INK,55)};stroke-width:1.4;stroke-linecap:round"/>`;
+    return g+`</g>`;};
+  /* testa di profilo, rivolta a destra, in riquadro 0..120 x 0..130 */
+  const headP=()=>`<path d="M40 130C38 114 28 102 25 82C20 48 40 20 68 20C94 20 108 42 106 62L113 78C115 82 111 84 109 84L109 90C111 93 109 96 107 97C109 100 107 104 103 105C101 113 97 117 91 119L91 130Z" style="fill:${mx(A,30)};stroke:${OL};stroke-width:1.4;stroke-linejoin:round"/>`
+    +`<path d="M25 82C18 46 38 18 70 20C98 22 108 44 106 60C96 42 80 38 62 40C46 42 36 56 36 78Z" style="fill:${mx(INK,40)};stroke:${OL};stroke-width:1.2;stroke-linejoin:round"/>`
+    +`<circle cx="94" cy="62" r="2.2" style="fill:${OL}"/>`
+    +`<path d="M44 66C36 64 34 78 38 88C40 94 46 96 49 90C52 86 50 72 44 66Z" style="fill:${mx(A,48)};stroke:${OL};stroke-width:1.2;stroke-linejoin:round"/><path d="M45 74C42 78 44 84 47 86" style="fill:none;stroke:${mx(INK,45)};stroke-width:1;stroke-linecap:round"/>`;
+  /* riga confronto */
+  const row=(y,h,c,thumb,lines,nb,cls)=>{
+    const n=lines.length,y0=y+h/2-(n-1)*6.5+4;
+    return `<rect x="46" y="${y}" width="324" height="${h}" rx="18" style="fill:${mx(c,10)};stroke:${mx(c,38)};stroke-width:1"/>`+thumb+tl(126,y0,lines,nb)
+     +`<rect class="${cls}" x="46" y="${y}" width="324" height="${h}" rx="18" style="fill:${mx(c,24)};fill-opacity:.16;stroke:${c};stroke-width:1.8"/>`;};
+  const arr=(x1,x2,y,c)=>{const d=x2>x1?-1:1;return lk(`M${x1} ${y}H${x2}`,c,2.2)+`<path d="M${x2} ${y}l${d*-1*-7} -4.5v9Z" style="fill:${c}"/>`;};
+  let o=defs;
+  o+=`<path d="M22 30V1062" style="fill:none;stroke:${mx(S,55)};stroke-width:2;stroke-dasharray:2 4;stroke-linecap:round"/>`;
+
+  /* ============ 1. dove sta il problema ============ */
+  const P1=6;
+  o+=panel(P1,268,"1","Dove sta il problema");
+  let s=`<g transform="translate(0 ${P1})">`;
+  s+=`<rect x="46" y="34" width="158" height="98" rx="20" style="fill:${mx(A,16)};stroke:${mx(A,45)};stroke-width:1"/><rect x="208" y="34" width="162" height="98" rx="20" style="fill:${mx(V,13)};stroke:${mx(V,42)};stroke-width:1"/>`;
+  s+=`<rect class="ans" x="46" y="34" width="158" height="98" rx="20" style="fill:none;stroke:${A};stroke-width:2"/><rect class="ans s2" x="208" y="34" width="162" height="98" rx="20" style="fill:none;stroke:${V};stroke-width:2"/><rect class="ans s3" x="46" y="34" width="324" height="98" rx="20" style="fill:none;stroke:${INK};stroke-width:1.6;stroke-dasharray:4 4"/>`;
+  /* onde che entrano */
+  [[54,.5],[61,.35],[68,.2]].forEach((w,i)=>{const cl=i?(i===1?"ans s2":"ans s3"):"ans";s+=`<path d="M${w[0]} 70Q${w[0]+8} 84 ${w[0]} 98" style="fill:none;stroke:${mx(A,70)};stroke-width:1.6;stroke-linecap:round;opacity:${w[1]+.3}"/>`});
+  s+=`<path class="anp" d="M80 66Q88 84 80 102" style="fill:none;stroke:${A};stroke-width:1.6;stroke-linecap:round"/>`;
+  /* padiglione e canale */
+  s+=`<path d="M100 60C78 54 72 78 79 92C84 104 92 108 100 102L100 94L98 78Z" style="fill:${mx(A,44)};stroke:${OL};stroke-width:1.3;stroke-linejoin:round"/>`;
+  s+=`<rect x="100" y="76" width="50" height="17" style="fill:${mx(INK,7)}"/>`+lk("M100 76H150M100 93H150",OL,1.6);
+  s+=`<path d="M150 72Q157 84.5 150 97" style="fill:none;stroke:${mx(A,75,INK)};stroke-width:3.2;stroke-linecap:round"/>`;
+  s+=`<rect x="154" y="62" width="48" height="44" rx="14" style="fill:var(--paper);fill-opacity:.55;stroke:${mx(INK,30)};stroke-width:1;stroke-dasharray:3 3"/>`;
+  s+=lk("M153 85L166 77",mx(INK,62),4.6)+lk("M153 85L166 77",mx("var(--paper)",100),1.6).replace("stroke:"+mx("var(--paper)",100),"stroke:var(--paper);stroke-opacity:.5")
+    +lk("M166 77L178 87",mx(INK,62),4.6)+lk("M178 87H196",mx(INK,62),4.6)+`<circle cx="198" cy="87" r="4.4" style="fill:var(--paper);stroke:${mx(INK,62)};stroke-width:1.6"/>`;
+  /* coclea */
+  s+=`<circle cx="232" cy="84" r="23" style="fill:${mx(V,22)};stroke:${OL};stroke-width:1.4"/>`;
+  s+=lk("M232 64A20 20 0 1 1 212 84A13 13 0 1 1 232 97A8 8 0 1 1 224 85A3.5 3.5 0 1 1 230.5 86",mx(INK,60),1.6);
+  /* nervo */
+  s+=lk("M252 72C270 56 290 58 304 68C322 80 342 70 356 60",mx(V,35),6.5)+lk("M252 72C270 56 290 58 304 68C322 80 342 70 356 60",mx(V,75,INK),2.2)+`<circle cx="358" cy="59" r="5" style="fill:${mx(V,45)};stroke:${OL};stroke-width:1.1"/>`;
+  /* etichette */
+  s+=tx(125,50,"canale",{a:"middle"})+lk("M125 54V72",mx(INK,40))+tx(182,50,"ossicini",{a:"middle"})+lk("M182 54V70",mx(INK,40))+tx(305,50,"nervo acustico",{a:"middle"})+lk("M305 54V63",mx(INK,40));
+  s+=tx(150,124,"timpano",{a:"middle"})+lk("M150 99V108",mx(INK,40))+tx(236,124,"coclea",{a:"middle"})+lk("M236 109V111",mx(INK,40));
+  s+=lk("M52 142V148H364V142",mx(INK,55),1.2)+pill(208,139,"mista",INK).replace(/y="139"/,'y="139"');
+  /* righe */
+  const r1=[[154,40,A,"Trasmissiva",["Trasmissiva: canale, timpano, ossicini","per esempio cerume o otite media con versamento"],12],[200,26,V,"",["Neurosensoriale: coclea e nervo acustico"],16],[232,26,INK,"",["Mista: le due cause insieme"],6]];
+  r1.forEach(r=>{const [y,h,c,,ls,nb]=r;s+=`<rect x="46" y="${y}" width="324" height="${h}" rx="${h>30?18:13}" style="fill:${mx(c,c===INK?7:11)};stroke:${mx(c,38)};stroke-width:1"/><circle cx="64" cy="${y+h/2}" r="6" style="fill:${c===INK?mx(INK,25):mx(c,70)};stroke:${c===INK?mx(INK,60):c};stroke-width:1.2;${c===INK?"stroke-dasharray:2 2":""}"/>`+tl(78,y+h/2-(ls.length-1)*6.5+4,ls,nb)});
+  s+=`</g>`;o+=s;
+
+  /* ============ 2. Weber ============ */
+  const P2=286;
+  o+=panel(P2,374,"2","Test di Weber");
+  s=`<g transform="translate(0 ${P2})">`;
+  s+=`<circle cx="208" cy="90" r="82" style="fill:url(#hl)"/>`;
+  /* diapason sulla fronte e onde */
+  s+=`<g transform="translate(208 78)"><g transform="scale(1.3)">${fork()}</g></g>`;
+  s+=waveC(208,54,34,A);
+  s+=lk("M180 52Q172 60 180 68M236 52Q244 60 236 68",mx(A,60),1.4);
+  s+=headF(208,112,1.06,true);
+  s+=lk("M208 80C200 90 188 96 178 108",mx(A,70),1.2).replace("stroke-linecap:round","stroke-linecap:round;stroke-dasharray:3 3")+lk("M208 80C216 90 228 96 238 108",mx(A,70),1.2).replace("stroke-linecap:round","stroke-linecap:round;stroke-dasharray:3 3");
+  /* righe Weber */
+  const wr=[[190,54,S,0,["Normale: suono al centro"],7],[250,54,A,1,["Perdita trasmissiva da un lato: suono","verso l'orecchio che sente peggio"],31],[310,54,V,2,["Perdita neurosensoriale da un lato:","suono verso l'orecchio che sente meglio"],34]];
+  const cls=["ans","ans s2","ans s3"];
+  wr.forEach(w=>{const [y,h,c,k]=[w[0],w[1],w[2],w[3]];
+    let th=headF(90,y+h/2+1,.55,false);
+    const cy=y+h/2+1;
+    if(k===0)th+=`<circle cx="90" cy="${cy}" r="9" style="fill:${mx(S,25)}"/><circle cx="90" cy="${cy}" r="4.2" style="fill:${S}"/>`;
+    if(k===1)th+=`<circle cx="72.5" cy="${cy+1.5}" r="8" style="fill:none;stroke:${A};stroke-width:1.6;stroke-dasharray:2 2"/><path d="M90 ${cy+1}H64" style="fill:none;stroke:${A};stroke-width:2.4;stroke-linecap:round"/><path d="M58 ${cy+1}l8 -4.5v9Z" style="fill:${A}"/>`;
+    if(k===2)th+=`<circle cx="72.5" cy="${cy+1.5}" r="8" style="fill:none;stroke:${V};stroke-width:1.6;stroke-dasharray:2 2"/><path d="M90 ${cy+1}H116" style="fill:none;stroke:${V};stroke-width:2.4;stroke-linecap:round"/><path d="M122 ${cy+1}l-8 -4.5v9Z" style="fill:${V}"/>`;
+    s+=row(y,h,c,th,w[4],w[5],cls[k]);});
+  s+=`</g>`;o+=s;
+
+  /* ============ 3. Rinne ============ */
+  const P3=672;
+  o+=panel(P3,372,"3","Test di Rinne");
+  s=`<g transform="translate(0 ${P3})">`;
+  [[56,1,"Sulla mastoide","BC"],[222,2,"Davanti al canale","AC"]].forEach(sc=>{const [x,n,lab,tag]=sc;
+    s+=`<rect x="${x-10}" y="34" width="156" height="150" rx="18" style="fill:var(--paper);fill-opacity:.55;stroke:${mx(INK,14)};stroke-width:1"/>`;
+    s+=`<circle cx="${x+4}" cy="48" r="9" style="fill:var(--paper);stroke:${A};stroke-width:1.2"/>`+tx(x+4,52,n,{a:"middle",b:1});
+    s+=`<g transform="translate(${x+28} 46) scale(.9)">${headP()}`;
+    if(n===1){
+      /* diapason sul processo mastoideo, dietro l'orecchio */
+      s+=`<circle cx="36" cy="94" r="5" style="fill:${A};fill-opacity:.35;stroke:${A};stroke-width:1.2"/><g transform="translate(36 94) rotate(-62)">${fork()}</g>`;
+    }else{
+      s+=`<g transform="translate(-6 74) rotate(90)">${fork()}</g>`;
+    }
+    s+=`</g>`;
+    if(n===1){s+=waveC(x+32,121,20,A,.2)}
+    else{s+=[0,1,2].map(i=>`<path class="ans${i?" s"+(i+1):""}" d="M${x+30+i*0} 0" style="display:none"/>`).join("")+lk(`M${x+54} 108Q${x+62} 118 ${x+54} 128`,mx(A,75),1.6)+lk(`M${x+61} 104Q${x+72} 118 ${x+61} 132`,mx(A,55),1.4)+lk(`M${x+68} 100Q${x+82} 118 ${x+68} 136`,mx(A,38),1.2)}
+    s+=pill(x+66,158,lab);
+  });
+  s+=lk("M205 108H218",mx(INK,50),1.6)+`<path d="M221 108l-7 -4v8Z" style="fill:${mx(INK,50)}"/>`;
+  /* righe Rinne con barre AC/BC */
+  const bars=(y,h,c,ac,bc)=>{const by=y+h/2;return tx(58,by-3.5,"AC",{fs:11,b:1})+`<rect x="80" y="${by-11}" width="${ac}" height="8" rx="4" style="fill:${mx(c,75)}"/>`+tx(58,by+13,"BC",{fs:11,b:1})+`<rect x="80" y="${by+5}" width="${bc}" height="8" rx="4" style="fill:${mx(c,32)}"/>`;};
+  const rr=[[198,48,S,38,18,["Normale: AC > BC","(la via aerea è migliore)"],8],[252,48,A,16,32,["Perdita trasmissiva: BC > AC","(la via ossea è migliore)"],19],[306,54,V,20,10,["Perdita neurosensoriale: AC > BC","(come nel normale), ma entrambe","le vie sono ridotte"],23]];
+  rr.forEach((r,k)=>{s+=row(r[0],r[1],r[2],bars(r[0],r[1],r[2],r[3],r[4]),r[5],r[6],cls[k])});
+  s+=`</g>`;o+=s;
+
+  /* ============ nota finale ============ */
+  const PF=1058;
+  o+=`<g transform="translate(0 ${PF})"><rect x="40" y="0" width="336" height="56" rx="22" style="fill:${mx(S,11)};stroke:${mx(S,40)};stroke-width:1;filter:url(#sh)"/><circle cx="72" cy="28" r="17" style="fill:var(--paper);stroke:${S};stroke-width:1.3"/>`
+   +lk("M63 36V21M63 36H81",mx(INK,55),1.2)+lk("M65 31Q70 20 74 27T80 22",S,1.8)
+   +tx(100,24,"Il diapason aiuta,",{b:1,fs:12})+tx(100,40,"non sostituisce l'audiometria",{b:1,fs:12})+`</g>`;
+  return `<svg viewBox="0 0 380 1122" role="img" aria-label="Tre scene sull'ipoacusia. Uno: sezione dell'orecchio con canale, timpano, ossicini, coclea e nervo acustico, divisa in sede trasmissiva, neurosensoriale e mista. Due: test di Weber con il diapason sulla fronte e tre casi, suono al centro, verso l'orecchio che sente peggio, verso quello che sente meglio. Tre: test di Rinne con il diapason sulla mastoide e davanti al canale, e tre casi con confronto tra via aerea AC e via ossea BC. Il diapason aiuta ma non sostituisce l'audiometria.">${o}</svg>`;
 })()}
 ];
