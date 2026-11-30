@@ -955,7 +955,7 @@ GLOSS.push(
 );
 GLOSS.push(["Dose efficace","t","Dose che tiene conto del tipo di radiazione e dei tessuti colpiti; si esprime in sievert (Sv) e millisievert (mSv).","Effective dose","dosi-radiodiagnostica"]);
 GLOSS.push(
-["Ipoacusia di trasmissione","t","Riduzione dell'udito perché il suono non arriva all'orecchio interno, per esempio per un tappo di cerume o un'otite.","Conductive hearing loss","ipoacusia"],
+["Ipoacusia trasmissiva (di trasmissione)","t","Riduzione dell'udito perché il suono non arriva all'orecchio interno, per esempio per un tappo di cerume o un'otite.","Conductive hearing loss","ipoacusia"],
 ["Ipoacusia neurosensoriale","t","Riduzione dell'udito per un danno della coclea o del nervo acustico.","Sensorineural hearing loss","ipoacusia"],
 ["Test di Weber","t","Diapason sulla fronte: il paziente dice da che parte sente il suono; aiuta a distinguere i tipi di ipoacusia da un lato.","Weber test","ipoacusia"],
 ["Test di Rinne","t","Confronto tra la conduzione ossea (diapason sulla mastoide) e quella aerea (davanti all'orecchio).","Rinne test","ipoacusia"],
