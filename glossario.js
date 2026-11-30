@@ -961,3 +961,10 @@ GLOSS.push(
 ["Test di Rinne","t","Confronto tra la conduzione ossea (diapason sulla mastoide) e quella aerea (davanti all'orecchio).","Rinne test","ipoacusia"],
 ["Ototossicità","t","Danno dell'orecchio interno causato da un farmaco, per esempio aminoglicosidi o cisplatino.","Ototoxicity","ipoacusia"]
 );
+GLOSS.push(
+["Audiometria tonale","t","Esame che misura la soglia uditiva con toni puri, per ogni frequenza e per ogni orecchio.","Pure-tone audiometry","audiometria"],
+["Audiogramma","t","Grafico dell'audiometria: frequenze in orizzontale, intensità in dB HL in verticale con lo 0 in alto.","Audiogram","audiometria"],
+["Divario aereo-osseo","t","Differenza tra la soglia per via aerea e quella per via ossea: indica una componente trasmissiva.","Air-bone gap","audiometria"],
+["Mascheramento (audiometria)","t","Rumore mandato all'orecchio che sente meglio per evitare che un suono forte arrivi all'altro attraverso il cranio.","Masking","audiometria"],
+["Timpanometria","t","Esame che misura come si muove il timpano al variare della pressione nel condotto; si descrive con un timpanogramma.","Tympanometry","audiometria"]
+);
