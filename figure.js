@@ -5456,5 +5456,43 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   s+='<rect x="46" y="140" width="324" height="42" rx="18" style="fill:'+mx(V,10)+';stroke:'+mx(V,40)+';stroke-width:1"/><circle cx="68" cy="161" r="10" style="fill:var(--paper);stroke:'+V+';stroke-width:1.4"/>'+tx(68,165.5,"!",{a:"middle",b:1})+tl(88,156,["Un audiogramma normale non esclude","una malattia del nervo acustico"],0);
   s+='</g>';o+=s;
   return '<svg viewBox="0 0 380 1276" role="img" aria-label="Tavola in quattro scene sull\'audiometria tonale. Uno: come si esegue, persona in stanza silenziosa con cuffie per la conduzione aerea che alza la mano quando sente il tono, esaminatore con audiometro, vibratore sulla mastoide per la conduzione ossea. Due: come si legge l\'audiogramma, frequenze da 250 a 8000 Hz in orizzontale, livello uditivo (dB HL) in verticale con lo zero in alto, fascia di soglia normale, O rossa orecchio destro e X blu orecchio sinistro. Tre: quadri neurosensoriale senza gap, trasmissivo con gap aereo-osseo e misto con gap. Quattro: tacca a 4000-6000 Hz compatibile con il rumore; un audiogramma normale non esclude una malattia del nervo acustico.">'+o+'</svg>';
+})()},
+{id:"fig-triadi-classiche",wide:1,t:"Triadi classiche: sei triangoli, tre segni ciascuno",c:"Tavola illustrata originale con sei triangoli rossi, ognuno con il nome della triade al centro e i tre segni ai vertici: Cushing (ipertensione, bradicardia, respiro irregolare), Beck (ipotensione, giugulari turgide, toni cardiaci ovattati), Charcot (dolore all'ipocondrio destro, febbre, ittero), Horner (ptosi, miosi, anidrosi del volto), Wernicke (confusione, atassia, oftalmoplegia), idrocefalo normoteso (disturbo del cammino, incontinenza urinaria, demenza). In sequenza si evidenzia un triangolo alla volta. La triade completa è un segnale forte, ma spesso manca un pezzo: la triade incompleta non esclude la malattia.",enc:["triadi-classiche"],gl:["Triade di Beck","Triade di Charcot","Triade di Wernicke"],st:/triade|triadi|Cushing|Beck|Charcot|Horner|Wernicke/i,svg:(()=>{
+  const E=FT.e;
+  const V="var(--vital)",INK="var(--ink)";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);return `<text class="ft${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:11px">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?13:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  const defs=`<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity=".14"/></filter></defs>`;
+  const T=[
+    ["Cushing",["Respiro irregolare"],["Ipertensione"],["Bradicardia"]],
+    ["Beck",["Ipotensione"],["Giugulari","turgide"],["Toni cardiaci","ovattati"]],
+    ["Charcot",["Dolore ipocondrio destro"],["Febbre"],["Ittero"]],
+    ["Horner",["Ptosi"],["Miosi"],["Anidrosi","del volto"]],
+    ["Wernicke",["Confusione"],["Atassia"],["Oftalmoplegia"]],
+    ["Idrocefalo|normoteso",["Disturbo del cammino"],["Incontinenza","urinaria"],["Demenza"]]
+  ];
+  const RH=114,Y0=8,cx=190,hw=64;
+  let o=defs;
+  T.forEach((t,i)=>{
+    const y=Y0+i*RH,ap=y+30,bs=y+100,xl=cx-hw,xr=cx+hw;
+    const tri=`M${cx} ${ap}L${xr} ${bs}H${xl}Z`;
+    o+=`<rect x="12" y="${y}" width="356" height="${RH-8}" rx="18" style="fill:${mx(V,5)};stroke:${mx(INK,14)};stroke-width:1;filter:url(#sh)"/>`;
+    /* strato fisso completo */
+    o+=`<path d="${tri}" style="fill:${mx(V,16)};stroke:${mx(V,70)};stroke-width:2;stroke-linejoin:round"/>`;
+    [[cx,ap],[xr,bs],[xl,bs]].forEach(p=>{o+=`<circle cx="${p[0]}" cy="${p[1]}" r="4.5" style="fill:var(--paper);stroke:${V};stroke-width:1.6"/>`});
+    const nm=t[0].split("|");
+    const ny=nm.length>1?bs-25:bs-20;
+    o+=tx(cx,ny,nm,{a:"middle",b:1});
+    o+=tx(cx,y+17,t[1],{a:"middle"}).replace(/<tspan x="190" dy="13">/,`<tspan x="190" dy="13">`);
+    const nl=t[2].length,nr=t[3].length;
+    o+=tx(xl-9,bs-3-(nl-1)*13,t[2],{a:"end"});
+    o+=tx(xr+9,bs-3-(nr-1)*13,t[3],{a:"start"});
+    /* strato animato: un triangolo alla volta */
+    o+=`<g class="vf k${i+1}"><rect x="12" y="${y}" width="356" height="${RH-8}" rx="18" style="fill:none;stroke:${V};stroke-width:2"/><path d="${tri}" style="fill:${V};fill-opacity:.3;stroke:${V};stroke-width:2.6;stroke-linejoin:round"/>`;
+    [[cx,ap],[xr,bs],[xl,bs]].forEach(p=>{o+=`<circle cx="${p[0]}" cy="${p[1]}" r="6" style="fill:${V};stroke:var(--paper);stroke-width:1.5"/>`});
+    o+=`</g>`;
+  });
+  const H=Y0+6*RH;
+  return '<svg viewBox="0 0 380 '+H+'" role="img" aria-label="Sei triangoli, uno per triade, con il nome al centro e i tre segni ai vertici. Cushing: ipertensione, bradicardia, respiro irregolare. Beck: ipotensione, giugulari turgide, toni cardiaci ovattati. Charcot: dolore all ipocondrio destro, febbre, ittero. Horner: ptosi, miosi, anidrosi del volto. Wernicke: confusione, atassia, oftalmoplegia. Idrocefalo normoteso: disturbo del cammino, incontinenza urinaria, demenza. Un triangolo alla volta si evidenzia.">'+o+'</svg>';
 })()}
 ];
