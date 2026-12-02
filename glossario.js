@@ -968,3 +968,6 @@ GLOSS.push(
 ["Mascheramento (audiometria)","t","Rumore mandato all'orecchio non in esame, di solito quello che sente meglio, per evitare che il suono forte inviato all'orecchio in esame arrivi all'altro attraverso il cranio.","Masking","audiometria"],
 ["Timpanometria","t","Esame che misura come si muove il timpano al variare della pressione nel condotto; si descrive con un timpanogramma.","Tympanometry","audiometria"]
 );
+GLOSS.push(
+["Iperomocisteinemia","t","Omocisteina alta nel sangue: si associa a carenze di vitamine B, rene e farmaci; il rapporto causale con trombosi e infarto non è dimostrato.","Hyperhomocysteinemia","es-omocisteina"]
+);

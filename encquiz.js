@@ -1332,3 +1332,11 @@ var QUIZ_AUD=[["audiometria","Come si legge l'intensità su un audiogramma?",["I
 ["audiometria","Un'audiometria tonale normale esclude sempre una malattia del nervo acustico?",["Sì, sempre","No: possono servire altri esami, come le risposte del tronco encefalico","Sì, nelle persone giovani","Solo se è fatta due volte"],1,"In uno studio su pazienti con schwannoma vestibolare e soglie normali le risposte del tronco encefalico erano alterate nell'orecchio colpito."]];
 QUIZ_AUD.forEach((x,i)=>{const t=(i*3+1)%4,o=x[2].slice(),c=o.splice(x[3],1)[0];o.splice(t,0,c);x[2]=o;x[3]=t});
 if(typeof QUIZ3!=="undefined")QUIZ3.push(...QUIZ_AUD);
+
+var QUIZ_OMO=[["es-omocisteina","Quale tra queste è una causa frequente di omocisteina alta?",["Carenza di vitamina B12 o di folati","Eccesso di vitamina C","Iperkaliemia","Anemia da perdita di sangue acuta"],0,"L'omocisteina viene riciclata con B12 e folati: se mancano, sale."],
+["es-omocisteina","Un valore di omocisteina di circa 20 µmol/L rientra in quale fascia, secondo la revisione citata?",["Normale","Lieve (circa 15-30)","Moderata (circa 30-100)","Grave (oltre 100)"],1,"La fascia lieve è circa 15-30 µmol/L; la normale circa 5-15."],
+["es-omocisteina","Che cosa hanno mostrato gli studi randomizzati sull'abbassare l'omocisteina con acido folico?",["Una forte riduzione degli infarti","Riduzione dell'omocisteina senza ridurre gli eventi vascolari","Un aumento della mortalità","Nessuna riduzione dell'omocisteina"],1,"In 8 studi (37.485 persone) il valore è sceso di circa il 25% ma gli eventi vascolari non sono cambiati."],
+["es-omocisteina","Un'omocisteina alta in una persona con insufficienza renale va letta…",["Come prova certa di carenza di vitamine","Considerando anche il rene, perché l'omocisteina si accumula","Ignorandola sempre","Solo se la persona è a digiuno da 3 giorni"],1,"Rene, vitamine e farmaci vanno guardati prima di interpretare il valore."],
+["es-omocisteina","Quale esame si dosa spesso insieme all'omocisteina nei casi dubbi di carenza di B12?",["Acido metilmalonico","Troponina","Lattati","Procalcitonina"],0,"Omocisteina e acido metilmalonico aumentano nella carenza di B12."]];
+QUIZ_OMO.forEach((x,i)=>{const t=(i*3+1)%4,o=x[2].slice(),c=o.splice(x[3],1)[0];o.splice(t,0,c);x[2]=o;x[3]=t});
+if(typeof QUIZ3!=="undefined")QUIZ3.push(...QUIZ_OMO);
