@@ -5457,42 +5457,114 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   s+='</g>';o+=s;
   return '<svg viewBox="0 0 380 1276" role="img" aria-label="Tavola in quattro scene sull\'audiometria tonale. Uno: come si esegue, persona in stanza silenziosa con cuffie per la conduzione aerea che alza la mano quando sente il tono, esaminatore con audiometro, vibratore sulla mastoide per la conduzione ossea. Due: come si legge l\'audiogramma, frequenze da 250 a 8000 Hz in orizzontale, livello uditivo (dB HL) in verticale con lo zero in alto, fascia di soglia normale, O rossa orecchio destro e X blu orecchio sinistro. Tre: quadri neurosensoriale senza gap, trasmissivo con gap aereo-osseo e misto con gap. Quattro: tacca a 4000-6000 Hz compatibile con il rumore; un audiogramma normale non esclude una malattia del nervo acustico.">'+o+'</svg>';
 })()},
-{id:"fig-triadi-classiche",wide:1,t:"Triadi classiche: sei triangoli, tre segni ciascuno",c:"Tavola illustrata originale con sei triangoli rossi, ognuno con il nome della triade al centro e i tre segni ai vertici: Cushing (ipertensione, bradicardia, respiro irregolare), Beck (ipotensione, giugulari turgide, toni cardiaci ovattati), Charcot (dolore all'ipocondrio destro, febbre, ittero), Horner (ptosi, miosi, anidrosi del volto), Wernicke (confusione, atassia, oftalmoplegia), idrocefalo normoteso (disturbo del cammino, incontinenza urinaria, demenza). In sequenza si evidenzia un triangolo alla volta. La triade completa è un segnale forte, ma spesso manca un pezzo: la triade incompleta non esclude la malattia.",enc:["triadi-classiche"],gl:["Triade di Beck","Triade di Charcot","Triade di Wernicke"],st:/triade|triadi|Cushing|Beck|Charcot|Horner|Wernicke/i,svg:(()=>{
+{id:"fig-triadi-classiche",wide:1,t:"Triadi classiche: sei triangoli, tre segni ciascuno",c:"La triade completa è un segnale forte, la triade incompleta non esclude la malattia. Tavola illustrata originale con sei triangoli colorati per area clinica, ognuno con una piccola icona (cervello, cuore, fegato, occhio) e il nome della triade al centro: Cushing (respiro irregolare, ipertensione, bradicardia), Beck (ipotensione, giugulari turgide, toni cardiaci ovattati), Charcot (dolore all'ipocondrio destro, febbre, ittero), Horner (ptosi, miosi, anidrosi del volto), Wernicke (confusione, atassia, oftalmoplegia), idrocefalo normoteso (disturbo del cammino, incontinenza urinaria, demenza). In sequenza, un triangolo alla volta: compare il nome, poi il segno in alto, quello a sinistra e quello a destra. Con «riduci movimento» tutti i segni restano visibili.",enc:["triadi-classiche"],gl:["Triade di Beck","Triade di Charcot","Triade di Wernicke"],st:/triade|triadi|Cushing|Beck|Charcot|Horner|Wernicke/i,svg:(()=>{
   const E=FT.e;
-  const V="var(--vital)",INK="var(--ink)";
+  const V="var(--vital)",NE="var(--scrub)",AM="var(--amber)",OK="var(--ok)",INK="var(--ink)";
   const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
-  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);return `<text class="ft${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:11px">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?13:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  const D=42,HOLD=2,SLOT=6,G=.2;
+  const f4=n=>Math.round(n*10000)/10000;
+  /* animate con tempi in secondi; i valori iniziale e finale coincidono con lo stato fisso */
+  const an=(attr,pts)=>{const kt=pts.map(p=>f4(p[0]/D)).join(";"),vs=pts.map(p=>p[1]).join(";");return `<animate attributeName="${attr}" values="${vs}" keyTimes="${kt}" dur="${D}s" repeatCount="indefinite"/>`;};
+  /* segno: pieno nello stato fisso; nel ciclo si attenua a G e ricompare al suo turno */
+  const appear=(t0,base)=>an("opacity",[[0,1],[HOLD,1],[HOLD+.05,G],[t0,G],[t0+.45,1],[D,1]]);
+  const dotAnim=(t0,r0)=>an("r",[[0,r0],[t0,r0],[t0+.25,r0+3.5],[t0+.9,r0],[D,r0]]);
+  const tx=(x,y,lines,o={},anim)=>{lines=[].concat(lines);return `<text class="ft${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:11px" opacity="1">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?13:0}">${E(t)}</tspan>`).join("")}${anim||""}</text>`;};
   const defs=`<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity=".14"/></filter></defs>`;
+  /* icone minimali 28x28 */
+  const ic={
+    cervello:`<path d="M14 5C9 3 4 7 6 12C3 15 5 20 9 20C10 24 17 24 19 20C23 20 25 15 22 12C24 7 19 3 14 5Z"/><path d="M14 6V22M9 11Q12 12 14 10M19 15Q16 16 14 14"/>`,
+    cuore:`<path d="M14 24C4 17 3 9 8 6.5C11 5 13.5 7 14 9.5C14.5 7 17 5 20 6.5C25 9 24 17 14 24Z"/>`,
+    fegato:`<path d="M3 12C3 7 10 5 17 6C23 7 26 11 25 15C24 19 17 21 12 20C8 19 3 18 3 12Z"/><path d="M14 8C13 12 14 16 18 19"/>`,
+    occhio:`<path d="M2 14Q14 3 26 14Q14 25 2 14Z"/><circle cx="14" cy="14" r="4"/>`,
+    capsula:`<g transform="rotate(-40 14 14)"><rect x="3" y="9" width="22" height="10" rx="5"/><path d="M14 9V19"/></g>`,
+    testa:`<path d="M8 24V19C4 17 5 12 7 10C8 5 14 3 19 5C24 7 25 13 22 16V24Z"/><ellipse cx="14" cy="12" rx="5" ry="3"/>`
+  };
   const T=[
-    ["Cushing",["Respiro irregolare"],["Ipertensione"],["Bradicardia"]],
-    ["Beck",["Ipotensione"],["Giugulari","turgide"],["Toni cardiaci","ovattati"]],
-    ["Charcot",["Dolore ipocondrio destro"],["Febbre"],["Ittero"]],
-    ["Horner",["Ptosi"],["Miosi"],["Anidrosi","del volto"]],
-    ["Wernicke",["Confusione"],["Atassia"],["Oftalmoplegia"]],
-    ["Idrocefalo|normoteso",["Disturbo del cammino"],["Incontinenza","urinaria"],["Demenza"]]
+    ["Cushing","neuro",NE,"cervello",["Respiro irregolare"],["Ipertensione"],["Bradicardia"]],
+    ["Beck","cuore",V,"cuore",["Ipotensione"],["Giugulari","turgide"],["Toni cardiaci","ovattati"]],
+    ["Charcot","fegato",AM,"fegato",["Dolore ipocondrio destro"],["Febbre"],["Ittero"]],
+    ["Horner","occhio",OK,"occhio",["Ptosi"],["Miosi"],["Anidrosi","del volto"]],
+    ["Wernicke","neuro",NE,"capsula",["Confusione"],["Atassia"],["Oftalmoplegia"]],
+    ["Idrocefalo|normoteso","neuro",NE,"testa",["Disturbo del cammino"],["Incontinenza","urinaria"],["Demenza"]]
   ];
   const RH=114,Y0=8,cx=190,hw=64;
   let o=defs;
   T.forEach((t,i)=>{
-    const y=Y0+i*RH,ap=y+30,bs=y+100,xl=cx-hw,xr=cx+hw;
+    const y=Y0+i*RH,ap=y+30,bs=y+100,xl=cx-hw,xr=cx+hw,C=t[2];
     const tri=`M${cx} ${ap}L${xr} ${bs}H${xl}Z`;
-    o+=`<rect x="12" y="${y}" width="356" height="${RH-8}" rx="18" style="fill:${mx(V,5)};stroke:${mx(INK,14)};stroke-width:1;filter:url(#sh)"/>`;
-    /* strato fisso completo */
-    o+=`<path d="${tri}" style="fill:${mx(V,16)};stroke:${mx(V,70)};stroke-width:2;stroke-linejoin:round"/>`;
-    [[cx,ap],[xr,bs],[xl,bs]].forEach(p=>{o+=`<circle cx="${p[0]}" cy="${p[1]}" r="4.5" style="fill:var(--paper);stroke:${V};stroke-width:1.6"/>`});
+    const b=HOLD+1+i*SLOT; /* inizio del turno */
+    const tN=b+.2,tA=b+1.1,tL=b+2.1,tR=b+3.1;
+    o+=`<rect x="12" y="${y}" width="356" height="${RH-8}" rx="18" style="fill:${mx(C,6)};stroke:${mx(C,38)};stroke-width:1.2;filter:url(#sh)"/>`;
+    /* icona e area */
+    o+=`<g transform="translate(22 ${y+10})" style="fill:${mx(C,22)};stroke:${C};stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round">${ic[t[3]]}</g>`;
+    o+=`<circle cx="${296}" cy="${y+16}" r="4" style="fill:${C}"/>`+tx(304,y+20,t[1]);
+    /* triangolo */
+    o+=`<path d="${tri}" style="fill:${mx(C,16)};stroke:${C};stroke-width:2;stroke-linejoin:round"/>`;
+    /* vertici: pieni, con r animato al loro turno */
+    [[cx,ap,tA],[xl,bs,tL],[xr,bs,tR]].forEach(p=>{o+=`<circle cx="${p[0]}" cy="${p[1]}" r="5" opacity="1" style="fill:${C};stroke:var(--paper);stroke-width:1.6">${appear(p[2])}${dotAnim(p[2],5)}</circle>`});
     const nm=t[0].split("|");
-    const ny=nm.length>1?bs-25:bs-20;
-    o+=tx(cx,ny,nm,{a:"middle",b:1});
-    o+=tx(cx,y+17,t[1],{a:"middle"}).replace(/<tspan x="190" dy="13">/,`<tspan x="190" dy="13">`);
-    const nl=t[2].length,nr=t[3].length;
-    o+=tx(xl-9,bs-3-(nl-1)*13,t[2],{a:"end"});
-    o+=tx(xr+9,bs-3-(nr-1)*13,t[3],{a:"start"});
-    /* strato animato: un triangolo alla volta */
-    o+=`<g class="vf k${i+1}"><rect x="12" y="${y}" width="356" height="${RH-8}" rx="18" style="fill:none;stroke:${V};stroke-width:2"/><path d="${tri}" style="fill:${V};fill-opacity:.3;stroke:${V};stroke-width:2.6;stroke-linejoin:round"/>`;
-    [[cx,ap],[xr,bs],[xl,bs]].forEach(p=>{o+=`<circle cx="${p[0]}" cy="${p[1]}" r="6" style="fill:${V};stroke:var(--paper);stroke-width:1.5"/>`});
-    o+=`</g>`;
+    o+=tx(cx,nm.length>1?bs-25:bs-20,nm,{a:"middle",b:1},appear(tN));
+    const nl=t[5].length,nr=t[6].length;
+    o+=tx(cx,y+17,t[4],{a:"middle"},appear(tA));
+    o+=tx(xl-9,bs-3-(nl-1)*13,t[5],{a:"end"},appear(tL));
+    o+=tx(xr+9,bs-3-(nr-1)*13,t[6],{a:"start"},appear(tR));
+    /* contorno del turno (solo animazione) */
+    o+=`<rect x="12" y="${y}" width="356" height="${RH-8}" rx="18" opacity="0" style="fill:none;stroke:${C};stroke-width:2.4">${an("opacity",[[0,0],[b,0],[b+.3,1],[b+SLOT-.8,1],[b+SLOT-.3,0],[D,0]])}</rect>`;
   });
   const H=Y0+6*RH;
-  return '<svg viewBox="0 0 380 '+H+'" role="img" aria-label="Sei triangoli, uno per triade, con il nome al centro e i tre segni ai vertici. Cushing: ipertensione, bradicardia, respiro irregolare. Beck: ipotensione, giugulari turgide, toni cardiaci ovattati. Charcot: dolore all ipocondrio destro, febbre, ittero. Horner: ptosi, miosi, anidrosi del volto. Wernicke: confusione, atassia, oftalmoplegia. Idrocefalo normoteso: disturbo del cammino, incontinenza urinaria, demenza. Un triangolo alla volta si evidenzia.">'+o+'</svg>';
+  return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="Sei triangoli, uno per triade, colorati per area clinica con una piccola icona e il nome al centro. Cushing: respiro irregolare, ipertensione, bradicardia. Beck: ipotensione, giugulari turgide, toni cardiaci ovattati. Charcot: dolore all ipocondrio destro, febbre, ittero. Horner: ptosi, miosi, anidrosi del volto. Wernicke: confusione, atassia, oftalmoplegia. Idrocefalo normoteso: disturbo del cammino, incontinenza urinaria, demenza. I segni compaiono uno alla volta, un triangolo per turno.">${o}</svg>`;
+})()},
+{id:"fig-triadi-incomplete",wide:1,t:"Triade incompleta: non esclude la malattia",c:"Quattro esempi dalla voce, con valori indicativi. Charcot: la triade completa è presente nel 50-70% dei casi di colangite (revisione) e la sua accuratezza è circa 68% contro circa 92% dei criteri delle Linee guida di Tokyo (studio su 183 persone). Aneurisma aortico addominale rotto: la triade completa era presente in 1 caso su 19 (studio su deceduti, TC dopo la morte). Beck: la triade completa compare raramente e il sintomo più frequente è la dispnea. Idrocefalo normoteso: la triade non è sempre completa. Nei triangoli il vertice tratteggiato con «manca» indica un segno assente. Messaggio: la triade completa è un segnale forte, ma un solo segno nel contesto giusto basta per chiamare aiuto.",enc:["triadi-classiche"],gl:["Triade di Charcot","Triade di Beck"],st:/triade|triadi|Charcot|Beck|incomplet/i,svg:(()=>{
+  const E=FT.e;
+  const V="var(--vital)",NE="var(--scrub)",AM="var(--amber)",INK="var(--ink)",MU="var(--muted)";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);return `<text class="ft${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:11px${o.m?";fill:"+mx(MU,85,INK):""}">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?13:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  const card=(y,h,c)=>`<rect x="12" y="${y}" width="356" height="${h}" rx="18" style="fill:${mx(c,6)};stroke:${mx(c,38)};stroke-width:1.2;filter:url(#sh)"/>`;
+  const pulse=`<animate attributeName="opacity" values="1;.35;1" keyTimes="0;.5;1" dur="3.5s" repeatCount="indefinite"/>`;
+  const defs=`<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity=".14"/></filter></defs>`;
+  /* triangolino con un vertice tratteggiato: cx, y apice, mancante 0=alto 1=sx 2=dx */
+  const mini=(cx,y,c,miss,labs)=>{
+    const P=[[cx,y],[cx-34,y+56],[cx+34,y+56]];
+    let s=`<path d="M${P[0]} L${P[2]} L${P[1]}Z" style="fill:${mx(c,14)};stroke:${c};stroke-width:1.8;stroke-linejoin:round"/>`;
+    P.forEach((p,k)=>{ if(k===miss) s+=`<circle cx="${p[0]}" cy="${p[1]}" r="6" opacity="1" style="fill:var(--paper);stroke:${c};stroke-width:1.8;stroke-dasharray:3 2.4">${pulse}</circle><text class="ft fb" x="${p[0]+(k===0?11:8)}" y="${p[1]+(k===0?4:-8)}" style="font-size:11px">manca</text>`; else s+=`<circle cx="${p[0]}" cy="${p[1]}" r="5" style="fill:${c};stroke:var(--paper);stroke-width:1.5"/>`;});
+    return s;
+  };
+  let o=defs;
+  /* 1. Charcot */
+  let y=8;
+  o+=card(y,182,AM);
+  o+=tx(26,y+24,"Charcot (colangite)",{b:1});
+  o+=tx(26,y+44,"Quante volte la triade è completa (indicativo)",{m:1});
+  const bx=26,bw=328,sx=v=>bx+bw*v/100;
+  o+=`<rect x="${bx}" y="${y+54}" width="${bw}" height="16" rx="8" style="fill:${mx(INK,8)};stroke:${mx(INK,25)};stroke-width:1"/>`;
+  o+=`<rect x="${sx(50)}" y="${y+54}" width="${sx(70)-sx(50)}" height="16" rx="4" style="fill:${AM};stroke:var(--paper);stroke-width:1.2"/>`;
+  o+=tx(bx,y+88,"0%")+tx(sx(50),y+88,"50%",{a:"middle"})+tx(sx(70),y+88,"70%",{a:"middle"})+tx(bx+bw,y+88,"100%",{a:"end"});
+  o+=tx(26,y+108,"completa solo nel 50-70% dei casi (revisione)");
+  o+=tx(26,y+132,"Accuratezza nella diagnosi (183 persone)",{m:1});
+  o+=`<rect x="${bx}" y="${y+136}" width="${bw*.68}" height="14" rx="7" style="fill:${mx(AM,70)}"/>`;
+  o+=tx(bx+bw*.68+8,y+147,"triade ~68%");
+  o+=`<rect x="${bx}" y="${y+155}" width="${bw*.92}" height="14" rx="7" style="fill:${mx(NE,80)}"/>`;
+  o+=`<text class="ft fb" x="${bx+bw*.92-8}" y="${y+166}" text-anchor="end" style="font-size:11px;fill:var(--paper)">Tokyo ~92%</text>`;
+  /* 2. aneurisma */
+  y=202;
+  o+=card(y,112,V);
+  o+=tx(26,y+24,"Aneurisma aortico addominale rotto",{b:1});
+  o+=tx(26,y+42,"Triade completa: 1 caso su 19",{});
+  for(let k=0;k<19;k++){const cxk=36+k*17.5;o+=k===0?`<circle cx="${cxk}" cy="${y+64}" r="7" style="fill:${V};stroke:var(--paper);stroke-width:1.4"/>`:`<circle cx="${cxk}" cy="${y+64}" r="6" style="fill:var(--paper);stroke:${mx(V,60)};stroke-width:1.4;stroke-dasharray:3 2"/>`;}
+  o+=tx(26,y+90,"studio su deceduti (TC dopo la morte): spesso c'era solo lo shock");
+  /* 3. Beck e idrocefalo */
+  y=326;
+  o+=card(y,138,V);
+  o+=`<line x1="190" y1="${y+14}" x2="190" y2="${y+124}" style="stroke:${mx(INK,18)};stroke-width:1;stroke-dasharray:3 4"/>`;
+  o+=tx(100,y+24,"Beck",{a:"middle",b:1})+mini(100,y+36,V,0);
+  o+=tx(100,y+108,["completa raramente;","dispnea più frequente"],{a:"middle"});
+  o+=tx(280,y+24,"Idrocefalo normoteso",{a:"middle",b:1})+mini(280,y+36,NE,2);
+  o+=tx(280,y+108,["non sempre completa","(un segno può mancare)"],{a:"middle"});
+  /* messaggio */
+  y=476;
+  o+=`<rect x="12" y="${y}" width="356" height="56" rx="14" style="fill:${mx(NE,10)};stroke:${NE};stroke-width:1.4"/>`;
+  o+=tx(190,y+23,"Triade completa: segnale forte",{a:"middle",b:1});
+  o+=tx(190,y+41,"Triade incompleta: non esclude la malattia",{a:"middle",b:1});
+  return `<svg viewBox="0 0 380 544" role="img" aria-label="Triade incompleta, non esclude la malattia. Charcot: triade completa nel 50-70% dei casi, accuratezza circa 68% contro circa 92% delle Linee guida di Tokyo. Aneurisma aortico rotto: triade completa in 1 caso su 19. Beck: triade completa solo raramente, la dispnea è il sintomo più frequente. Idrocefalo normoteso: triade non sempre completa. Valori indicativi.">${o}</svg>`;
 })()}
 ];
