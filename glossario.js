@@ -977,5 +977,5 @@ GLOSS.push(
 ["Sindrome di Horner","s","Ptosi, miosi e anidrosi del volto per interruzione della via simpatica dell'occhio.","Horner syndrome","triadi-classiche"],
 ["Triade di Wernicke","s","Confusione, atassia e oftalmoplegia da carenza di tiamina.","Wernicke's triad","triadi-classiche"],
 ["Idrocefalo normoteso","p","Idrocefalo dell'anziano con disturbo del cammino, incontinenza e demenza; una delle poche cause trattabili di demenza.","Normal pressure hydrocephalus","triadi-classiche"],
-["Artrite reattiva","p","Artrite dopo un'infezione intestinale o genitourinaria, con congiuntivite e uretrite; associata all'HLA-B27.","Reactive arthritis","triadi-classiche"]
+["Artrite reattiva","p","Artrite dopo un'infezione intestinale o genitourinaria, con congiuntivite e uretrite; spesso associata all'HLA-B27.","Reactive arthritis","triadi-classiche"]
 );

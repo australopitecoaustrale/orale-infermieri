@@ -1,0 +1,58 @@
+[
+ {
+  "id": "triadi-classiche#p2",
+  "fonte": "PMID 29374984 (Gravito-Soares 2018); PMID 29224663 (O'Connell 2017)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "68% contro 92% su 183 pazienti; triade completa nel 50-70% (revisione)."
+ },
+ {
+  "id": "triadi-classiche#p4",
+  "fonte": "PMID 31335359 (Kowdley 2019, ACG); PMID 7844464 (Welch 1994)",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "Ferritina sotto 1000 alla diagnosi; triade classica tardiva. Pelle bronzea e diabete su un secondo testo: nota n."
+ },
+ {
+  "id": "triadi-classiche#p5",
+  "fonte": "PMID 22723327 (Thakker 2012, Endocrine Society)",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "Paratiroidi, ipofisi anteriore, isole pancreatiche; autosomica dominante, 50% nei parenti di primo grado."
+ },
+ {
+  "id": "triadi-classiche#p6",
+  "fonte": "PMID 25199646 (Stavropoulos 2015)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Triade, dopo infezione, HLA-B27 (corretto in «spesso associata»)."
+ },
+ {
+  "id": "triadi-classiche#p8",
+  "fonte": "PMID 30364782 (Patel 2018); PMID 2181837 (Lindberg 1990)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Triade confermata; sequenza tiamina e glucosio da verificare (corretta e dichiarata in nota n)."
+ },
+ {
+  "id": "triadi-classiche#p9",
+  "fonte": "PMID 25687811 (Makino 2015)",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "1 su 19 (5,3%), studio su deceduti con TC post mortem (precisato nel testo)."
+ },
+ {
+  "id": "triadi-classiche#v5",
+  "fonte": "PMID 22723327 (Thakker 2012)",
+  "tipo": "linea-guida",
+  "stato": "confermato",
+  "nota": "Come p5."
+ },
+ {
+  "id": "triadi-classiche#gl:Artrite reattiva",
+  "fonte": "PMID 25199646",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Corretto in «spesso associata»."
+ }
+]
