@@ -1,0 +1,128 @@
+[
+ {
+  "id": "es-omocisteina#d",
+  "fonte": "PMID 38236144 (Wu 2024); PMID 32670521 (Marchi 2020)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Definizione coerente con le revisioni lette."
+ },
+ {
+  "id": "es-omocisteina#p0",
+  "fonte": "PMID 38236144 (Wu 2024)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Carenza di folato, B12, B6, B2 e difetti enzimatici letti nell'abstract."
+ },
+ {
+  "id": "es-omocisteina#p1",
+  "fonte": "PMID 32670521 (Marchi 2020)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Omocisteina e acido metilmalonico per la B12; coerente con es-b12."
+ },
+ {
+  "id": "es-omocisteina#p2",
+  "fonte": "PMID 12421143 (Key 2002)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Nessun ruolo causale dimostrato; fonte del 2002, dichiarata nel testo."
+ },
+ {
+  "id": "es-omocisteina#p3",
+  "fonte": "PMID 20937919 (Clarke 2010); PMID 22652362 (Huang 2012)",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "8 studi, 37.485 persone, riduzione 25%, RR 1,01; 19 studi, ictus 0,88 (discordante con 0,96 non significativo di Clarke)."
+ },
+ {
+  "id": "es-omocisteina#v0",
+  "fonte": "PMID 35129442 (Guieu 2022)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Normale 5-15 µmol/L; vale l'intervallo del laboratorio."
+ },
+ {
+  "id": "es-omocisteina#v1",
+  "fonte": "PMID 35129442 (Guieu 2022)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Lieve 15-30."
+ },
+ {
+  "id": "es-omocisteina#v2",
+  "fonte": "PMID 35129442 (Guieu 2022)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Moderata 30-100."
+ },
+ {
+  "id": "es-omocisteina#v3",
+  "fonte": "PMID 35129442 (Guieu 2022)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Grave oltre 100."
+ },
+ {
+  "id": "es-omocisteina#v4",
+  "fonte": "PMID 38236144 (Wu 2024)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Limite 10 o 15 µmol/L."
+ },
+ {
+  "id": "es-omocisteina#i3",
+  "fonte": "nessuna letta",
+  "tipo": "manuale",
+  "stato": "da-verificare",
+  "nota": "Consiglio dietetico generico; già in nota n."
+ },
+ {
+  "id": "es-omocisteina#q0",
+  "fonte": "PMID 38236144 (Wu 2024)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Unica risposta corretta."
+ },
+ {
+  "id": "es-omocisteina#q1",
+  "fonte": "PMID 35129442 (Guieu 2022)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "20 µmol/L è nella fascia lieve; unica corretta."
+ },
+ {
+  "id": "es-omocisteina#q2",
+  "fonte": "PMID 20937919 (Clarke 2010)",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Riduzione senza effetto sugli eventi; unica corretta."
+ },
+ {
+  "id": "es-omocisteina#q4",
+  "fonte": "PMID 32670521 (Marchi 2020)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Acido metilmalonico unica risposta sensata."
+ },
+ {
+  "id": "es-omocisteina#gl:Iperomocisteinemia",
+  "fonte": "PMID 12421143 (Key 2002)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Coerente con la voce."
+ },
+ {
+  "id": "es-omocisteina#gl:Omocisteina",
+  "fonte": "PMID 12421143 (Key 2002)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Corretto dopo il rilievo del revisore."
+ },
+ {
+  "id": "bc-ciclo-metionina#p7",
+  "fonte": "PMID 12421143 (Key 2002); PMID 20937919 (Clarke 2010)",
+  "tipo": "studio",
+  "stato": "confermato",
+  "nota": "Corretto dopo il rilievo del revisore: associazione, non causa; aborti ricorrenti da verificare."
+ }
+]

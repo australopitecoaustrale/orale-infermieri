@@ -355,7 +355,7 @@ const GLOSS=[
 ["Sindrome carcinoide","t","Tumore che produce molta serotonina: diarrea e rossore del volto a episodi.","Carcinoid syndrome","bc-triptofano"],
 ["MSUD","t","Malattia delle urine a sciroppo d'acero: deficit del complesso BCKDH per leucina, isoleucina e valina.","Maple syrup urine disease","bc-aminoacidi-ramificati"],
 ["SAM","g","S-adenosilmetionina: donatore di gruppi metilici per DNA, proteine e neurotrasmettitori.","S-adenosylmethionine","bc-ciclo-metionina"],
-["Omocisteina","t","Aminoacido che, se alto nel sangue, aumenta il rischio di trombosi e di difetti del tubo neurale.","Homocysteine","bc-ciclo-metionina"],
+["Omocisteina","t","Aminoacido intermedio del ciclo della metionina; se alto nel sangue si associa a un rischio cardiovascolare maggiore e a carenze di vitamine B, ma il ruolo causale non è dimostrato.","Homocysteine","es-omocisteina"],
 ["Folati","g","Vitamine del gruppo B che portano unità di carbonio per la sintesi del DNA e per il ciclo della metionina.","Folates","bc-folati"],
 ["Eme","g","Gruppo con ferro che lega l'ossigeno in emoglobina e mioglobina.","Heme","bc-sintesi-eme"],
 ["Porfiria","t","Malattia da difetto di un enzima della sintesi dell'eme, con accumulo di precursori.","Porphyria","bc-sintesi-eme"],
@@ -970,4 +970,12 @@ GLOSS.push(
 );
 GLOSS.push(
 ["Iperomocisteinemia","t","Omocisteina alta nel sangue: si associa a carenze di vitamine B, rene e farmaci; il rapporto causale con trombosi e infarto non è dimostrato.","Hyperhomocysteinemia","es-omocisteina"]
+);
+GLOSS.push(
+["Triade di Beck","s","Ipotensione, turgore delle giugulari e toni cardiaci ovattati: segni del tamponamento cardiaco (poco frequente la triade completa).","Beck's triad","triadi-classiche"],
+["Triade di Charcot","s","Dolore all'ipocondrio destro, febbre e ittero: fa pensare a colangite acuta.","Charcot's triad","triadi-classiche"],
+["Sindrome di Horner","s","Ptosi, miosi e anidrosi del volto per interruzione della via simpatica dell'occhio.","Horner syndrome","triadi-classiche"],
+["Triade di Wernicke","s","Confusione, atassia e oftalmoplegia da carenza di tiamina.","Wernicke's triad","triadi-classiche"],
+["Idrocefalo normoteso","p","Idrocefalo dell'anziano con disturbo del cammino, incontinenza e demenza; una delle poche cause trattabili di demenza.","Normal pressure hydrocephalus","triadi-classiche"],
+["Artrite reattiva","p","Artrite dopo un'infezione intestinale o genitourinaria, con congiuntivite e uretrite; associata all'HLA-B27.","Reactive arthritis","triadi-classiche"]
 );
