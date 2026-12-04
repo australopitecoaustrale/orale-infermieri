@@ -1,0 +1,163 @@
+[
+ {
+  "id": "guillain-barre#p0",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Debolezza simmetrica che sale, progressione <4 settimane (<2 nell'80%)."
+ },
+ {
+  "id": "guillain-barre#p3",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Liquor <10 cellule/µL con proteine alte; dissociazione assente fino al 50% nella 1a settimana; ENMG massima verso 2 settimane."
+ },
+ {
+  "id": "guillain-barre#p4",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto; Bellanti 2024 (PMID 38813755)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "IgIV o scambio plasmatico di prima scelta (due fonti); corticosteroidi non raccomandati, seconda dose e eculizumab negativi (Weiss)."
+ },
+ {
+  "id": "guillain-barre#p5",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto; Lawn 2001 (PMID 11405803)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Criteri di ventilazione e EGRIS 4/24/65% letti nel testo; FVC <20 mL/kg anche in Lawn."
+ },
+ {
+  "id": "guillain-barre#p6",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Induzione non ipotensiva, atropina 1 mg, NIV di solito controindicata."
+ },
+ {
+  "id": "guillain-barre#p7",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "FVC >15 mL/kg e SBT 2-24 h letti; le pressioni respiratorie massime hanno convenzione di segno incerta: nota n."
+ },
+ {
+  "id": "guillain-barre#p8",
+  "fonte": "Figura 4 di Weiss 2025 (screenshot del post)",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "I riquadri dell'algoritmo non sono nel testo integrale: nota n."
+ },
+ {
+  "id": "guillain-barre#p9",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "Testo: dopo circa 2 settimane con fallimenti; figura: giorno 7. Le due indicazioni non coincidono: nota n."
+ },
+ {
+  "id": "guillain-barre#p10",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "VAP 30-78%, embolia polmonare 7% letti nel testo."
+ },
+ {
+  "id": "guillain-barre#p11",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto; Bellanti 2024 (PMID 38813755)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Mortalità 3-5% (due fonti); 16% e 30% riferiti ai casi gravi in terapia intensiva (precisato)."
+ },
+ {
+  "id": "guillain-barre#v0",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto; Willison 2016 (PMID 26948435)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "1-2/100.000 all'anno; compatibile con circa 100.000 casi nel mondo."
+ },
+ {
+  "id": "guillain-barre#v2",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto; Shang 2020 (PMID 33112177); Willison 2016 (PMID 26948435)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Insufficienza respiratoria 20-30% in tre fonti."
+ },
+ {
+  "id": "guillain-barre#v3",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto; Bellanti 2024 (PMID 38813755)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "20% (Weiss) e circa un terzo (Bellanti): entrambi riportati."
+ },
+ {
+  "id": "guillain-barre#v4",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto; Bellanti 2024 (PMID 38813755)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "2 g/kg totali, 0,4 g/kg per 5 giorni."
+ },
+ {
+  "id": "guillain-barre#v5",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "4-5 scambi in 1-2 settimane."
+ },
+ {
+  "id": "guillain-barre#v6",
+  "fonte": "Lawn 2001 (PMID 11405803); Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto",
+  "tipo": "studio",
+  "stato": "corretto",
+  "nota": "Corretto dopo il rilievo del revisore: FVC <20 mL/kg confermata da due fonti; MIP/MEP in valori assoluti da Lawn, Tabella 5 di Weiss in contrasto: nota n."
+ },
+ {
+  "id": "guillain-barre#v7",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto; Bellanti 2024 (PMID 38813755)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "3-5% (due fonti)."
+ },
+ {
+  "id": "guillain-barre#v8",
+  "fonte": "Figura 2 di Weiss 2025 (screenshot del post)",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "Frequenze delle varianti solo dalla figura: nota n."
+ },
+ {
+  "id": "guillain-barre#i4",
+  "fonte": "competenza professionale",
+  "tipo": "manuale",
+  "stato": "da-verificare",
+  "nota": "Corretto con «secondo protocollo e decisione al medico»; protocolli secondo il servizio: nota n."
+ },
+ {
+  "id": "guillain-barre#q1",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Risposta unica corretta."
+ },
+ {
+  "id": "guillain-barre#q3",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "2 g/kg totali."
+ },
+ {
+  "id": "guillain-barre#q4",
+  "fonte": "Weiss 2025, Ann Intensive Care (PMID 40394364), testo letto; Lawn 2001 (PMID 11405803)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Capacità vitale in calo; risposta unica corretta."
+ },
+ {
+  "id": "guillain-barre#q5",
+  "fonte": "Figura 4 di Weiss 2025",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "Dipende dalla figura: la domanda dice «proposto dalla revisione»."
+ }
+]
