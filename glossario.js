@@ -979,3 +979,11 @@ GLOSS.push(
 ["Idrocefalo normoteso","p","Idrocefalo dell'anziano con disturbo del cammino, incontinenza e demenza; una delle poche cause trattabili di demenza.","Normal pressure hydrocephalus","triadi-classiche"],
 ["Artrite reattiva","p","Artrite dopo un'infezione intestinale o genitourinaria, con congiuntivite e uretrite; spesso associata all'HLA-B27.","Reactive arthritis","triadi-classiche"]
 );
+GLOSS.push(
+["Sindrome di Guillain-Barré","p","Polineuropatia acuta immunomediata con debolezza flaccida simmetrica che sale; può colpire i muscoli del respiro.","Guillain-Barré syndrome","guillain-barre"],
+["Sindrome di Miller-Fisher","p","Variante di Guillain-Barré con oftalmoplegia, atassia e areflessia.","Miller Fisher syndrome","guillain-barre"],
+["Dissociazione albumino-citologica","t","Liquor con proteine alte e poche cellule: tipico della sindrome di Guillain-Barré.","Albuminocytologic dissociation","guillain-barre"],
+["Scambio plasmatico","t","Trattamento che sostituisce il plasma del paziente (di solito con albumina) per eliminare anticorpi e altre sostanze; usato nella Guillain-Barré.","Plasma exchange","guillain-barre"],
+["Prova di respiro spontaneo (SBT)","g","Prova in cui si riduce il supporto del ventilatore (pressione di supporto minima, ZEEP o tubo a T) per vedere se il paziente respira da solo prima dell'estubazione.","Spontaneous breathing trial","guillain-barre"],
+["Disautonomia","s","Instabilità del sistema nervoso autonomo con sbalzi di pressione e frequenza cardiaca; frequente nella Guillain-Barré grave.","Dysautonomia","guillain-barre"]
+);
