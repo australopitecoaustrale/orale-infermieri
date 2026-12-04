@@ -5566,5 +5566,125 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   o+=tx(190,y+23,"Triade completa: segnale forte",{a:"middle",b:1});
   o+=tx(190,y+41,"Triade incompleta: non esclude la malattia",{a:"middle",b:1});
   return `<svg viewBox="0 0 380 544" role="img" aria-label="Triade incompleta, non esclude la malattia. Charcot: triade completa nel 50-70% dei casi, accuratezza circa 68% contro circa 92% delle Linee guida di Tokyo. Aneurisma aortico rotto: triade completa in 1 caso su 19. Beck: triade completa solo raramente, la dispnea è il sintomo più frequente. Idrocefalo normoteso: triade non sempre completa. Valori indicativi.">${o}</svg>`;
+})()},
+{id:"fig-gbs-svezzamento",wide:1,t:"Guillain-Barré: svezzamento dal ventilatore in tre passi",c:"Schema originale, dalla figura della revisione, criteri da verificare. Dalla ventilazione assistita controllata: passo 1, ogni giorno, si controlla se si può passare alla pressione di supporto (almeno in fase di plateau, senza dispnea né muscoli accessori, PaCO2 35-45 mmHg); dopo almeno 24 ore in pressione di supporto, passo 2, criteri per la prova di respiro spontaneo (testa sollevata dal letto, tosse adeguata, niente secrezioni abbondanti, nessuna sedazione); prova con testata a 30-45°, saturazione oltre 92%, almeno 6 ore con ZEEP o tubo a T; passo 3, se i criteri sono rispettati si estuba, altrimenti si torna indietro (le frecce tratteggiate rosse). Il pallino scorre lungo il percorso e a turno evidenzia un passo. Tracheostomia: le fonti non coincidono, da verificare (figura: giorno 7 se la ventilazione attesa supera 7 giorni; testo: dopo circa 2 settimane con svezzamenti falliti).",enc:["guillain-barre","ventilazione","tracheostomia"],gl:["PEEP","PSV","Prova di respiro spontaneo (SBT)"],st:/svezzament|Guillain|prova di respiro spontaneo|pressione di supporto|tracheostomi/i,svg:(()=>{
+  const E=FT.e;
+  const V="var(--vital)",NE="var(--scrub)",AM="var(--amber)",OK="var(--ok)";
+  const f4=n=>Math.round(n*10000)/10000;
+  const D=21,SL=3;
+  const an=(attr,pts)=>`<animate attributeName="${attr}" values="${pts.map(p=>p[1]).join(";")}" keyTimes="${pts.map(p=>f4(p[0]/D)).join(";")}" dur="${D}s" repeatCount="indefinite"/>`;
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);return `<text class="ft${o.s?" fsm":""}${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="${o.a||"start"}" style="font-size:11px">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?13:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  const BX=26,BW=224,MX=BX+BW/2;
+  /* nodi: tipo, y, h, titolo, righe */
+  const N=[
+    ["s",8,30,["Ventilazione assistita controllata"],[],"info"],
+    ["p",54,62,["Passo 1: ogni giorno"],["Passare alla pressione di supporto?","almeno in plateau, senza dispnea né","muscoli accessori, PaCO2 35-45 mmHg"],""],
+    ["s",132,40,["Pressione di supporto"],["almeno 24 ore"],"info"],
+    ["p",188,76,["Passo 2: criteri per la prova"],["testa sollevata dal letto, tosse adeguata,","niente secrezioni abbondanti,","nessuna sedazione, coscienza non alterata"],""],
+    ["s",280,54,["Prova di respiro spontaneo"],["testata 30-45°, saturazione oltre 92%","almeno 6 ore con ZEEP o tubo a T"],"info"],
+    ["p",350,30,["Passo 3: criteri rispettati?"],[],""],
+    ["s",396,30,["Estubazione"],[],"ok"]
+  ];
+  const mid=n=>n[1]+n[2]/2;
+  let o="";
+  /* binario del pallino */
+  const y0=mid(N[0]),y6=mid(N[6]);
+  o+=`<path class="fl" d="M12 ${y0}V${y6}" style="opacity:.5"/>`;
+  N.forEach((n,i)=>{o+=`<circle cx="12" cy="${mid(n)}" r="4" style="fill:var(--paper);stroke:${n[5]==="ok"?OK:NE};stroke-width:1.6"/><path class="fl" d="M16 ${mid(n)}H${BX}" style="opacity:.5"/>`});
+  /* frecce in avanti */
+  for(let i=0;i<6;i++){o+=FT.arrow(MX,N[i][1]+N[i][2],MX,N[i+1][1],{h:6})}
+  /* riquadri */
+  N.forEach((n,i)=>{
+    const t=n[3],s=n[4],k=n[5];
+    const st=n[0]==="p"?`fill:color-mix(in srgb,${AM} 9%,var(--paper));stroke:${AM};stroke-width:1.2`:null;
+    o+=st?`<rect x="${BX}" y="${n[1]}" width="${BW}" height="${n[2]}" rx="6" style="${st}"/>`:`<rect class="fbx k-${k}" x="${BX}" y="${n[1]}" width="${BW}" height="${n[2]}" rx="6"/>`;
+    const th=13,total=th+s.length*12.5;
+    const ty=n[1]+(n[2]-total)/2+10;
+    o+=tx(MX,ty,t,{a:"middle",b:1});
+    s.forEach((l,j)=>{o+=tx(MX,ty+th+j*12.5+1,l,{a:"middle",s:1})});
+  });
+  /* rami di fallimento: dal passo al riquadro precedente */
+  const XR=BX+BW,XE=260;
+  [[1,0,"Se no, resta in","controllata"],[3,2,"Se no, si resta","in supporto"],[5,4,"Se no, si torna","alla prova"]].forEach(([a,b,l1,l2])=>{
+    const ya=mid(N[a]),yb=mid(N[b]);
+    o+=`<g style="color:${V}">`+FT.elbow([[XR,ya],[XE,ya],[XE,yb],[XR+1,yb]],{dash:1,h:6}).replace(/class="fl dash"/,`class="fl dash" style="stroke:${V}"`).replace(/class="fh"/,`class="fh" style="fill:${V}"`)+`</g>`;
+    o+=tx(XE+8,(ya+yb)/2-2,[l1,l2],{s:0});
+  });
+  /* indicatori ok e fallimento della legenda a destra */
+  /* evidenza a turni */
+  N.forEach((n,i)=>{
+    const t=i*SL+0,a=Math.max(0,t-1.5),b=Math.min(D,t+1.5);
+    const ks=[[0,0]];
+    if(a>0)ks.push([a,0]);
+    ks.push([Math.max(a,0),i===0?1:0]);
+  });
+  N.forEach((n,i)=>{
+    const c=i*3.5,a=c-1.75,b=c+1.75;
+    let pts;
+    if(i===0)pts=[[0,1],[b,1],[b+.3,0],[D,0]];
+    else if(i===6)pts=[[0,0],[a,0],[a+.3,1],[D,1]];
+    else pts=[[0,0],[a,0],[a+.3,1],[b,1],[b+.3,0],[D,0]];
+    o+=`<rect x="${BX-3}" y="${n[1]-3}" width="${BW+6}" height="${n[2]+6}" rx="8" opacity="0" style="fill:none;stroke:${NE};stroke-width:2.6">${an("opacity",pts)}</rect>`;
+  });
+  /* pallino */
+  const kp=N.map(n=>f4((mid(n)-y0)/(y6-y0))).join(";"),kt=N.map((n,i)=>f4(i*3.5/D)).join(";");
+  o+=`<circle class="fv anm" r="5" cx="0" cy="0"><animateMotion dur="${D}s" repeatCount="indefinite" path="M12 ${y0}V${y6}" calcMode="linear" keyPoints="${kp}" keyTimes="${kt}"/></circle>`;
+  /* tracheostomia */
+  const ty0=440;
+  o+=`<rect x="14" y="${ty0}" width="352" height="80" rx="8" style="fill:color-mix(in srgb,${AM} 9%,var(--paper));stroke:${AM};stroke-width:1.2;stroke-dasharray:5 3"/>`;
+  o+=tx(24,ty0+17,"Tracheostomia: le fonti non coincidono",{b:1});
+  o+=tx(24,ty0+34,["Figura: al giorno 7, se la ventilazione attesa supera","7 giorni, si preferisce la tracheostomia.","Testo: dopo circa 2 settimane, con svezzamenti","falliti. Da verificare."]);
+  const H=ty0+92;
+  return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="Algoritmo di svezzamento dal ventilatore in tre passi. Ventilazione assistita controllata; passo 1 ogni giorno: criteri per la pressione di supporto (almeno in plateau, senza dispnea né muscoli accessori, PaCO2 35-45 mmHg); pressione di supporto per almeno 24 ore; passo 2: criteri per la prova di respiro spontaneo (testa sollevata dal letto, tosse adeguata, niente secrezioni abbondanti, nessuna sedazione); prova di respiro spontaneo con testata 30-45 gradi, saturazione oltre 92 per cento, almeno 6 ore con ZEEP o tubo a T; passo 3: se i criteri sono rispettati estubazione, altrimenti si torna indietro con frecce tratteggiate rosse. Nota sulla tracheostomia: figura al giorno 7 se la ventilazione attesa supera 7 giorni, testo dopo circa 2 settimane con svezzamenti falliti; le fonti non coincidono, da verificare. Criteri da verificare.">${o}</svg>`;
+})()},
+{id:"fig-gbs-varianti",wide:1,t:"Guillain-Barré: dove colpiscono le varianti",c:"Sei sagome stilizzate originali, con la zona colpita evidenziata e la frequenza scritta nella voce: indicativo, dalla figura della revisione. Tipica: 1-2 casi su 100.000 all'anno (debolezza simmetrica che sale dalle gambe). Paraparetica circa 5%. Faringo-cervico-brachiale circa 3%. Diplegia con parestesie circa 1%. Miller-Fisher circa 30% in Asia e 5-8% in Europa e Nord America (oftalmoplegia, atassia, areflessia). Bickerstaff circa 2% (come Miller-Fisher con disturbo della coscienza). Le zone disegnate per paraparetica, faringo-cervico-brachiale e diplegia con parestesie sono dedotte dal nome: da verificare. A turno, una sagoma alla volta è evidenziata.",enc:["guillain-barre"],gl:[],st:/Guillain|Miller-Fisher|Bickerstaff|variant/i,svg:(()=>{
+  const E=FT.e;
+  const V="var(--vital)",NE="var(--scrub)",AM="var(--amber)",OK="var(--ok)";
+  const mx=(c,p,b)=>`color-mix(in srgb,${c} ${p}%,${b||"var(--paper)"})`;
+  const f4=n=>Math.round(n*10000)/10000;
+  const D=18;
+  const an=(attr,pts)=>`<animate attributeName="${attr}" values="${pts.map(p=>p[1]).join(";")}" keyTimes="${pts.map(p=>f4(p[0]/D)).join(";")}" dur="${D}s" repeatCount="indefinite"/>`;
+  const tx=(x,y,lines,o={})=>{lines=[].concat(lines);return `<text class="ft${o.b?" fb":""}" x="${x}" y="${y}" text-anchor="middle" style="font-size:11px">${lines.map((t,i)=>`<tspan x="${x}" dy="${i?13:0}">${E(t)}</tspan>`).join("")}</text>`;};
+  const body=mx("var(--ink)",16);
+  const ln=(x1,y1,x2,y2,w,c,op)=>`<path d="M${x1} ${y1}L${x2} ${y2}" style="fill:none;stroke:${c};stroke-width:${w};stroke-linecap:round;opacity:${op||1}"/>`;
+  /* zone: parti del corpo in coordinate relative (0,0 = centro, in alto) */
+  const Z={
+    gambe:c=>ln(-7,68,-9,106,8,c)+ln(7,68,9,106,8,c),
+    braccia:c=>ln(-16,34,-26,64,7,c)+ln(16,34,26,64,7,c),
+    gola:c=>`<ellipse cx="0" cy="25" rx="8" ry="6" style="fill:${c};opacity:.95"/>`,
+    viso:c=>`<circle cx="0" cy="10" r="11" style="fill:${mx(c,35)};stroke:${c};stroke-width:2"/>`,
+    occhi:c=>`<circle cx="-4.5" cy="9" r="3" style="fill:${c}"/><circle cx="4.5" cy="9" r="3" style="fill:${c}"/>`,
+    parest:c=>[[-27,67],[27,67],[-9,108],[9,108]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="3.2" style="fill:${c};stroke:var(--paper);stroke-width:1"/>`).join(""),
+    atassia:c=>`<path d="M-7 68L-9 106M7 68L9 106" style="fill:none;stroke:${c};stroke-width:2;stroke-dasharray:3 3;stroke-linecap:round"/>`
+  };
+  const cells=[
+    ["Tipica",[],["1-2 casi su","100.000 all'anno"],NE,["gambe","braccia"]],
+    ["Paraparetica",[],["circa 5%"],AM,["gambe"]],
+    ["Faringo-cervico-","brachiale",["circa 3%"],V,["gola","braccia"]],
+    ["Diplegia con","parestesie",["circa 1%"],OK,["viso","parest"]],
+    ["Miller-Fisher",[],["circa 30% in Asia","5-8% in Europa e","Nord America"],AM,["occhi","atassia"]],
+    ["Bickerstaff",[],["circa 2%"],V,["viso","occhi","atassia"]]
+  ];
+  const CW=116,CH=208,GX=8,GY=8,X0=8,Y0=8,SL=D/6;
+  let o="";
+  cells.forEach((c,i)=>{
+    const col=i%3,row=(i/3)|0,x=X0+col*(CW+GX),y=Y0+row*(CH+GY),cx=x+CW/2,C=c[3];
+    const t0=i*SL;
+    o+=`<rect x="${x}" y="${y}" width="${CW}" height="${CH}" rx="14" style="fill:${mx(C,6)};stroke:${mx(C,38)};stroke-width:1.2"/>`;
+    const nm=c[1].length?[c[0],c[1]]:[c[0]];
+    o+=tx(cx,y+17,nm,{b:1});
+    /* sagoma */
+    o+=`<g transform="translate(${cx} ${y+46})">`;
+    o+=ln(-16,34,-26,64,7,body)+ln(16,34,26,64,7,body)+ln(-7,68,-9,106,8,body)+ln(7,68,9,106,8,body);
+    o+=`<rect x="-15" y="28" width="30" height="42" rx="10" style="fill:${body}"/><rect x="-4" y="18" width="8" height="12" style="fill:${body}"/><circle cx="0" cy="10" r="10" style="fill:${body}"/>`;
+    c[4].forEach(z=>{o+=Z[z](C)});
+    o+=`</g>`;
+    o+=tx(cx,y+CH-(c[2].length*13)+6,c[2]);
+    const pts=i===0?[[0,1],[t0+SL-.4,1],[t0+SL,0],[D,0]]:i===5?[[0,0],[t0,0],[t0+.4,1],[D,1]]:[[0,0],[t0,0],[t0+.4,1],[t0+SL-.4,1],[t0+SL,0],[D,0]];
+    o+=`<rect x="${x}" y="${y}" width="${CW}" height="${CH}" rx="14" opacity="0" style="fill:none;stroke:${C};stroke-width:2.6">${an("opacity",pts)}</rect>`;
+  });
+  const H=Y0+2*CH+GY+12;
+  o+=tx(190,H+8,["Indicativo, dalla figura della revisione.","Zone dedotte dal nome: da verificare."]);
+  return `<svg viewBox="0 0 380 ${H+34}" role="img" aria-label="Sei sagome umane stilizzate, una per variante della sindrome di Guillain-Barré, con la zona colpita evidenziata. Tipica: gambe e braccia, 1-2 casi su 100.000 all anno. Paraparetica: gambe, circa 5 per cento. Faringo-cervico-brachiale: gola e braccia, circa 3 per cento. Diplegia con parestesie: viso e punti di formicolio alle mani e ai piedi, circa 1 per cento. Miller-Fisher: occhi e andatura atassica, circa 30 per cento in Asia e 5-8 per cento in Europa e Nord America. Bickerstaff: occhi, andatura e disturbo della coscienza, circa 2 per cento. Indicativo, dalla figura della revisione; zone dedotte dal nome, da verificare. Una sagoma alla volta è evidenziata.">${o}</svg>`;
 })()}
 ];
