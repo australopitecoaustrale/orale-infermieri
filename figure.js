@@ -3517,6 +3517,39 @@ svg:FT.svg(440,490,"Catena della sindrome di Takotsubo in quattro passi: stress 
   const H=dy+162;
   return `<svg viewBox="0 0 380 ${H}" role="img" aria-label="Proteine vegetali o animali e sintesi proteica muscolare. (a) Piatto vegetale con legumi, soia, cereali e noci, piatto animale con latte, uova, carne e pesce: le proteine passano per stomaco e intestino, vengono scomposte in aminoacidi e arrivano nel sangue, con la leucina evidenziata. (b) La fibra muscolare, con membrana, miofibrille e nuclei, si accende quando arrivano gli aminoacidi. (c) Grafico a foresta: tutti gli adulti 0,004 con intervallo credibile 95% da meno 0,002 a 0,011; over 65 0,013 da 0,000 a 0,027, vantaggio modesto per le animali ma molto incerto; giovani risposta simile. (d) Attenzione: dati animali in gran parte dal latte, proteine vegetali molto diverse, la sintesi dopo il pasto non è massa muscolare a lungo termine, 12 studi, evidenza debole.">${o}</svg>`;
  })()},
+{id:"fig-timing-nutrienti",wide:1,t:"Timing dei nutrienti: prima, durante e dopo l'allenamento",c:"Tavola illustrata dalla revisione narrativa di Arent et al., Nutrients 2020, PMID 32629950. (a) Linea del tempo con le quantità indicative di carboidrati e proteine prima, durante e dopo l'allenamento; sotto, la sintesi proteica muscolare resta alta per 24-48 h: la «finestra» non si chiude dopo 45 minuti. (b) Gerarchia delle priorità: il timing rifinisce, non sostituisce. Le quantità sono indicative, non prescrizioni individuali.",enc:["sport-timing-nutrienti"],gl:["Timing dei nutrienti","Finestra anabolica"],st:/timing dei nutrienti|finestra anabolica|nutrizione peri-?allenamento/i,
+svg:FT.svg(440,492,"Timing dei nutrienti. In alto la linea del tempo con prima, durante e dopo l'allenamento e le quantità indicative; sotto, la sintesi proteica muscolare alta per 24-48 ore. In basso la piramide delle priorità: energia e carboidrati totali, poi qualità dell'allenamento e proteine totali, in cima il timing.",
+ FT.text(8,14,"(a) Linea del tempo, quantità indicative",{b:true})
++FT.arrow(8,46,430,46)
++`<circle class="fbx k-warn" cx="220" cy="46" r="6"/>`
++FT.text(220,33,"allenamento",{a:"middle",sm:true})
++FT.text(8,33,"prima",{sm:true})+FT.text(432,33,"dopo",{a:"end",sm:true})
++FT.box(8,60,138,158,"","","info")
++FT.box(151,60,138,158,"","","warn")
++FT.box(294,60,138,158,"","","ok")
++FT.text(77,78,"PRIMA",{a:"middle",b:true})
++FT.text(77,92,["da <1 h a 4 h prima"],{a:"middle",sm:true})
++FT.text(77,116,["Carboidrati","0,5–2,2 g/kg"],{a:"middle",sm:true,c:"fb"})
++FT.text(77,152,["Proteine","0,3–0,35 g/kg"],{a:"middle",sm:true,c:"fb"})
++FT.text(220,78,"DURANTE",{a:"middle",b:true})
++FT.text(220,92,["oltre 60 min intensi"],{a:"middle",sm:true})
++FT.text(220,114,["Carboidrati 30–60 g/h","(soluzione 6–8%)"],{a:"middle",sm:true,c:"fb"})
++FT.text(220,152,["oltre 2,5 h:","fino a 90 g/h","oltre: da verificare"],{a:"middle",sm:true,c:"fb"})
++FT.text(363,78,"DOPO",{a:"middle",b:true})
++FT.text(363,92,["inizio entro 2 h, per 4–6 h"],{a:"middle",sm:true})
++FT.text(363,114,["Carboidrati","1,0–1,5 g/kg/h"],{a:"middle",sm:true,c:"fb"})
++FT.text(363,146,["se i carboidrati sono","sotto 1,0–1,2 g/kg/h:","proteine 0,4 g/kg/h"],{a:"middle",sm:true})
++FT.text(363,190,["dopo forza: proteine","20 g, anche ≥40 g"],{a:"middle",sm:true,c:"fb"})
++`<rect class="fbx k-ok" x="220" y="232" width="212" height="9" rx="2"/>`
++FT.text(8,238,["Sintesi proteica","muscolare alta"],{sm:true})
++FT.text(326,257,"24–48 h dopo l'allenamento",{a:"middle",sm:true})
++FT.text(8,274,"La «finestra» non si chiude dopo 45 minuti.",{sm:true})
++FT.text(8,304,"(b) Priorità, dalla base alla cima",{b:true})
++FT.box(85,316,270,56,"3  Timing intorno all'allenamento",["conta di più con più sedute al giorno","o con glicogeno basso"],"warn")
++FT.box(45,378,350,50,"2  Qualità dell'allenamento e proteine totali",["circa 30 g a pasto, ben distribuiti"],"info")
++FT.box(8,434,424,34,"1  Energia totale del giorno (carboidrati e proteine)","","ok")
++FT.text(220,482,"Il timing rifinisce, non sostituisce.",{a:"middle",sm:true,b:true})
+)},
 {id:"fig-proteine-vegane-anziani",wide:1,t:"Anziani a dieta vegana: meno proteine e meno muscolo",c:"Tavola illustrata dalla sperimentazione randomizzata su 72 anziani di 65 anni o più, 12 settimane (Domić et al., Am J Clin Nutr 2026, PMID 42680254): dieta vegana scelta in autonomia (VEG), onnivora abituale (OMNI), vegana con allenamento di forza (VEG-RE). (a) I tre gruppi, con il loro piatto. (b) Sezione trasversale della coscia: schema, non in scala; il tratteggio mostra il muscolo in meno rispetto all'inizio, con i valori veri sotto. (c) Massa magra appendicolare, proteine assunte e sintesi proteica muscolare nei primi 10 giorni. (d) Limiti: lo studio non separa le cause; la dieta vegana era scelta in autonomia e non vale per diete vegetali ben pianificate.",enc:["sport-proteine-vegetali-animali"],gl:[],st:/vegana|vegetale|anziani/i,
  svg:(()=>{
   const R=" repeatCount=\"indefinite\"",E=FT.e;

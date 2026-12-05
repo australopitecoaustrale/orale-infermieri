@@ -918,7 +918,9 @@ GLOSS.push(
 ["Parestesia","t","Formicolio o intorpidimento, effetto avverso tipico della beta-alanina.","Paraesthesia","sport-tampone-nitrato"],
 ["Doping involontario","t","Positività a sostanze vietate dovuta a contaminazione o ingredienti non dichiarati di un integratore.","Inadvertent doping","sport-integratori-sicurezza-doping"],
 ["WADA","g","Agenzia mondiale antidoping, che pubblica l'elenco delle sostanze vietate.","World Anti-Doping Agency","sport-integratori-sicurezza-doping"],
-["Epcidina","t","Ormone epatico che regola l'assorbimento intestinale del ferro; sale dopo l'esercizio.","Hepcidin","sport-ferro-vitamina-d"]
+["Epcidina","t","Ormone epatico che regola l'assorbimento intestinale del ferro; sale dopo l'esercizio.","Hepcidin","sport-ferro-vitamina-d"],
+["Timing dei nutrienti","t","Scelta di quando assumere carboidrati e proteine intorno all'allenamento (prima, durante, dopo) per rendere meglio e recuperare prima.","Nutrient timing","sport-timing-nutrienti"],
+["Finestra anabolica","t","Periodo dopo l'allenamento in cui il muscolo risponde meglio ai nutrienti; l'idea dei soli 45 minuti è oggi messa in discussione.","Anabolic window","sport-timing-nutrienti"]
 );
 /* Fibrillazione atriale dopo il bypass (2026-11) */
 GLOSS.push(

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "sport-timing-nutrienti#d",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Allineato a più sedute al giorno o glicogeno basso."
+ },
+ {
+  "id": "sport-timing-nutrienti#p0",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Fegato 75-100 g, muscolo 300-500 g, glucosio 15-20 g letti nel testo."
+ },
+ {
+  "id": "sport-timing-nutrienti#p1",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Fino al 70% con 2 h moderate o 1 h intensa; pesi 17-40%. Studio storico citato da Arent, non riletto."
+ },
+ {
+  "id": "sport-timing-nutrienti#p2",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Dosi studiate, non raccomandazioni formali; 0,3-0,35 g/kg riferito alla massa magra."
+ },
+ {
+  "id": "sport-timing-nutrienti#p4",
+  "fonte": "PMID 32629950; PMID 24791914 (Jeukendrup 2014)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Glucosio da solo circa 60 g/h: due fonti."
+ },
+ {
+  "id": "sport-timing-nutrienti#p5",
+  "fonte": "PMID 32629950; PMID 21660838 (Burke 2011); PMID 24791914",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "90 g/h con più zuccheri confermato da tre fonti; 90-144 g/h solo di Arent, oltre le linee guida; 144 g/h è 1:1 nel testo. Scritto nella nota n."
+ },
+ {
+  "id": "sport-timing-nutrienti#p6",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Riscritto: attività elevata dopo lo sforzo, GLUT4 torna alla base in circa 2 h."
+ },
+ {
+  "id": "sport-timing-nutrienti#p7",
+  "fonte": "PMID 32629950; PMID 28919842 (ISSN 2017); PMID 27789774 (Burke 2017)",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "1,0-1,5 g/kg/h per 4-6 h entro 2 h; proteine 0,4 g/kg/h sotto 1,0-1,2: compatibile con ISSN e Burke."
+ },
+ {
+  "id": "sport-timing-nutrienti#p8",
+  "fonte": "PMID 32629950; PMID 28919842",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "20 g per molti; 40 g dopo forza a corpo intero in allenati; ISSN 20-40 g."
+ },
+ {
+  "id": "sport-timing-nutrienti#p9",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "45 min ipotizzati, MPS alta 24-48 h; aggiunto che mangiare presto non è svantaggioso."
+ },
+ {
+  "id": "sport-timing-nutrienti#p10",
+  "fonte": "PMID 24299050 (Schoenfeld 2013); PMID 32629950",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "23 studi, 4 con allenati, 2 con proteine pareggiate."
+ },
+ {
+  "id": "sport-timing-nutrienti#p12",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "«Tende a peggiorare, soprattutto negli sforzi lunghi»."
+ },
+ {
+  "id": "sport-timing-nutrienti#v0",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Dose studiata."
+ },
+ {
+  "id": "sport-timing-nutrienti#v1",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Dose studiata, per kg di massa magra."
+ },
+ {
+  "id": "sport-timing-nutrienti#v2",
+  "fonte": "PMID 32629950; PMID 28919842",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "30-60 g/h, soluzione 6-8%."
+ },
+ {
+  "id": "sport-timing-nutrienti#v3",
+  "fonte": "PMID 32629950; PMID 21660838",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "Riscritto con 90 g/h (oltre 2,5 h); 90-144 g/h indicato come da verificare. Scritto nella nota n."
+ },
+ {
+  "id": "sport-timing-nutrienti#v4",
+  "fonte": "PMID 32629950; PMID 28919842; PMID 27789774",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "1,0-1,5 g/kg/h per 4-6 h entro 2 h."
+ },
+ {
+  "id": "sport-timing-nutrienti#v5",
+  "fonte": "PMID 32629950; PMID 28919842",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Circa 20 g; dopo forza anche ≥40 g (ISSN 20-40 g)."
+ },
+ {
+  "id": "sport-timing-nutrienti#v6",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "24-48 h letti nel testo."
+ },
+ {
+  "id": "sport-timing-nutrienti#q0",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Una sola opzione corretta."
+ },
+ {
+  "id": "sport-timing-nutrienti#q2",
+  "fonte": "PMID 32629950; PMID 24791914",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "60 g/h glucosio da solo, 90 g/h con più zuccheri."
+ },
+ {
+  "id": "sport-timing-nutrienti#q3",
+  "fonte": "PMID 32629950; PMID 28919842",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "1,0-1,5 g/kg/h per 4-6 h entro 2 h."
+ },
+ {
+  "id": "sport-timing-nutrienti#gl:Finestra anabolica",
+  "fonte": "PMID 32629950",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "45 minuti ipotizzati, concetto messo in discussione."
+ }
+]
