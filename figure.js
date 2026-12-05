@@ -3550,6 +3550,21 @@ svg:FT.svg(440,492,"Timing dei nutrienti. In alto la linea del tempo con prima, 
 +FT.box(8,434,424,34,"1  Energia totale del giorno (carboidrati e proteine)","","ok")
 +FT.text(220,482,"Il timing rifinisce, non sostituisce.",{a:"middle",sm:true,b:true})
 )},
+{id:"fig-recupero-post-allenamento",wide:1,t:"Recupero tra due sedute: tempo disponibile e livello di prova",c:"Tavola ricavata dalla revisione narrativa di Naderi et al., Sports Medicine 2025, PMID 40221559. (a) Che cosa fare dopo lo sforzo, secondo il tempo che passa prima della seduta successiva. (b) Livelli di prova indicati dagli autori con una loro scala (non GRADE). Quantità indicative per sportivi sani; i liquidi sono riportati in modo discordante nella revisione (da verificare).",enc:["sport-recupero-post-allenamento"],gl:["Indice di idratazione delle bevande","Danno muscolare da esercizio","Glicogeno"],st:/recupero (tra|dopo)|post-?allenamento|post-?esercizio/i,
+svg:FT.svg(440,430,"Recupero tra due sedute. Tabella con cinque righe, carboidrati, proteine, liquidi, caffeina e bicarbonato, e due colonne, meno di 4 ore e da 4 a 24 ore tra le sedute. Sotto, tre riquadri con il livello di prova: forte per carboidrati, proteine e liquidi; moderato per caffeina, creatina e bicarbonato; limitato per grassi e micronutrienti.",
+ FT.text(8,14,"(a) Dopo lo sforzo, secondo il tempo disponibile",{b:true})
++FT.box(100,22,166,24,"Meno di 4 h","","info")
++FT.box(270,22,160,24,"Da 4 a 24 h","","info")
++FT.box(8,50,88,48,"Carboidrati","","ok")+FT.box(100,50,166,48,"1-1,2 g/kg/h",["dosi piccole e frequenti"],"")+FT.box(270,50,160,48,"1-1,2 g/kg/h per 4 h",["poi su misura"],"")
++FT.box(8,102,88,48,"Proteine","","ok")+FT.box(100,102,166,48,"20-40 g",["se c'è tempo di digerire"],"")+FT.box(270,102,160,48,"20-40 g subito",["poi il totale del giorno"],"")
++FT.box(8,154,88,48,"Liquidi","","ok")+FT.box(100,154,166,48,"125-150% del peso perso",["con sali se non si mangia"],"")+FT.box(270,154,160,48,"125-150% del peso perso",["cifra da verificare"],"warn")
++FT.box(8,206,88,48,"Caffeina","","warn")+FT.box(100,206,166,48,"3-8 mg/kg",["con i carboidrati"],"")+FT.box(270,206,160,48,"3-6 mg/kg",["circa 1 h prima","della seduta"],"")
++FT.box(8,258,88,48,"Bicarbonato","","warn")+FT.box(100,258,166,48,"0,3-0,4 g/kg",["dopo la prima seduta"],"")+FT.box(270,258,160,48,"0,3-0,4 g/kg",["dopo e/o 2 h prima"],"")
++FT.text(8,330,"(b) Livello di prova, scala degli autori",{b:true})
++FT.box(8,340,138,62,"Forte",["carboidrati, proteine,","liquidi"],"ok")
++FT.box(150,340,138,62,"Moderato",["caffeina, creatina,","bicarbonato"],"warn")
++FT.box(292,340,138,62,"Limitato",["grassi, vitamine,","antiossidanti"],"info")
++FT.text(8,420,"Quantità indicative per sportivi sani: non sono prescrizioni.",{sm:true}))},
 {id:"fig-proteine-vegane-anziani",wide:1,t:"Anziani a dieta vegana: meno proteine e meno muscolo",c:"Tavola illustrata dalla sperimentazione randomizzata su 72 anziani di 65 anni o più, 12 settimane (Domić et al., Am J Clin Nutr 2026, PMID 42680254): dieta vegana scelta in autonomia (VEG), onnivora abituale (OMNI), vegana con allenamento di forza (VEG-RE). (a) I tre gruppi, con il loro piatto. (b) Sezione trasversale della coscia: schema, non in scala; il tratteggio mostra il muscolo in meno rispetto all'inizio, con i valori veri sotto. (c) Massa magra appendicolare, proteine assunte e sintesi proteica muscolare nei primi 10 giorni. (d) Limiti: lo studio non separa le cause; la dieta vegana era scelta in autonomia e non vale per diete vegetali ben pianificate.",enc:["sport-proteine-vegetali-animali"],gl:[],st:/vegana|vegetale|anziani/i,
  svg:(()=>{
   const R=" repeatCount=\"indefinite\"",E=FT.e;

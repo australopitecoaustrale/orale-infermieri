@@ -920,7 +920,9 @@ GLOSS.push(
 ["WADA","g","Agenzia mondiale antidoping, che pubblica l'elenco delle sostanze vietate.","World Anti-Doping Agency","sport-integratori-sicurezza-doping"],
 ["Epcidina","t","Ormone epatico che regola l'assorbimento intestinale del ferro; sale dopo l'esercizio.","Hepcidin","sport-ferro-vitamina-d"],
 ["Timing dei nutrienti","t","Scelta di quando assumere carboidrati e proteine intorno all'allenamento (prima, durante, dopo) per rendere meglio e recuperare prima.","Nutrient timing","sport-timing-nutrienti"],
-["Finestra anabolica","t","Periodo dopo l'allenamento in cui il muscolo risponde meglio ai nutrienti; l'idea dei soli 45 minuti è oggi messa in discussione.","Anabolic window","sport-timing-nutrienti"]
+["Finestra anabolica","t","Periodo dopo l'allenamento in cui il muscolo risponde meglio ai nutrienti; l'idea dei soli 45 minuti è oggi messa in discussione.","Anabolic window","sport-timing-nutrienti"],
+["Indice di idratazione delle bevande","n","Misura di quanto liquido trattiene l'organismo due ore dopo una bevanda, rispetto alla stessa quantità di acqua; latte, succo d'arancia e soluzioni reidratanti ne trattengono di più.","Beverage hydration index","sport-recupero-post-allenamento"],
+["Danno muscolare da esercizio","t","Microlesioni delle fibre dopo uno sforzo insolito o intenso, con dolore e calo di forza; alcuni alimenti li riducono, ma non sempre migliorano la prestazione.","Exercise-induced muscle damage","sport-recupero-post-allenamento"]
 );
 /* Fibrillazione atriale dopo il bypass (2026-11) */
 GLOSS.push(
