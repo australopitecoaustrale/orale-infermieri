@@ -1,0 +1,184 @@
+[
+ {
+  "id": "sport-recupero-post-allenamento#d",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Tolta la frase su chi si allena una volta al giorno (non nella fonte); aggiunto rimando all'approccio individualizzato."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p0",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Tolto «energia e proteine totali oltre 24 h»: la fonte non dà indicazioni oltre 24 h."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p2",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Prime 2 h, ritardo di 2 h: meno glicogeno a 4 h; prestazione peggiore il giorno dopo («may impair», un solo studio)."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p3",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "24-36 h con 7-12 g/kg/die; fegato 11-25 h; riduzione epatica «circa» 40-60%."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p4",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "1-1,2 g/kg/h nelle prime 4 h; nessuna prova oltre 1,2."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p5",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Glucosio 1,3-1,6 volte il galattosio (Podlogar); 2:1 in tabella 1, preferito per meno disturbi e fegato."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p6",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "106 contro 72 mmol/kg di muscolo umido a 24 h; prestazione incoerente."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p7",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "20-40 g, 3-4 h; 1,2-1,8 g/kg resistenza (valore di forza discordante in tabella 2, non riportato)."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p8",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Dosi vegetali 25-40 g; whey superiore."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p9",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "0,9 + 0,3 g/kg/h; 0,6-1,6%."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p10",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Sudore >2 L/h; ipoidratazione >5%; 125-150% nel testo (discordante con le tabelle: vedi v5)."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p12",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "Bicarbonato: 35 min in uno studio; capsule gastroresistenti per recuperi >90 min. Discordanza 30-90 min contro «40 min o meno» in nota."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p13",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Creatina: nulla nelle prime 6 h; effetto su 5 giorni; non costante nei molto allenati."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p14",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "3-8 mg/kg è nella tabella 2; la dose alta (8 mg/kg) supera ciò che ricordo di EFSA 2015, non ricontrollata: scritto in nota. Rischi legati a dosi eccessive."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#p15",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "corretto",
+  "nota": "«Possono ridurre» e prove più solide per ciliegia acida, barbabietola, melograno, vitamina D; antiossidanti a lungo termine."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#v0",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "1-1,2 g/kg/h, prime 4 h."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#v1",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "24-36 h, 7-12 g/kg/die."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#v2",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "11-25 h."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#v3",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "20-40 g."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#v4",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "1,2-1,8 g/kg resistenza."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#v5",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "125-150% (testo), 150% (tabella 2), 150-200% del sudore entro 4-8 h (tabella 1): discordanza della fonte, scritta in nota."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#v6",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "da-verificare",
+  "nota": "3-8 mg/kg <4 h; 3-6 mg/kg circa 1 h prima per 4-24 h (tabella 2); dose alta da verificare."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#v7",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "0,3-0,4 g/kg dopo; 0,2-0,4 prima; discordanza sul tempo di recupero in nota."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#i0",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Indicazione di assistenza coerente con la fonte (tempo tra le sedute)."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#q0",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Risposta coerente con testo e tabella 2."
+ },
+ {
+  "id": "sport-recupero-post-allenamento#q1",
+  "fonte": "PMID 40221559",
+  "tipo": "revisione",
+  "stato": "confermato",
+  "nota": "Risposta coerente con il testo (0,9 + 0,3 g/kg/h)."
+ }
+]
