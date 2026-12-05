@@ -3565,6 +3565,77 @@ svg:FT.svg(440,430,"Recupero tra due sedute. Tabella con cinque righe, carboidra
 +FT.box(150,340,138,62,"Moderato",["caffeina, creatina,","bicarbonato"],"warn")
 +FT.box(292,340,138,62,"Limitato",["grassi, vitamine,","antiossidanti"],"info")
 +FT.text(8,420,"Quantità indicative per sportivi sani: non sono prescrizioni.",{sm:true}))},
+{id:"fig-studi-scala-priorita",wide:1,t:"Nutrizione sportiva: la scala delle priorità nei cinque studi",c:"Sintesi dei cinque studi della sezione (Arent 2020, Naderi 2025, Puente-Fernández 2025, Wang 2026, Mănescu 2025). Si costruisce dal basso: allenamento e dieta prima, poi tempi dei nutrienti, poi gli aiuti con prove (creatina, omega-3, caffeina), in cima il pre-workout multi-ingrediente, senza vantaggio dimostrato in uno studio. L'ordine è una sintesi didattica mia, non una classifica degli autori; i dati vengono da atleti giovani e adulti sani.",enc:["sport-studi-nutrizione-sportiva"],gl:["Integratore pre-allenamento","Network meta-analisi"],st:/studi di nutrizione sportiva|scala delle priorit/i,
+svg:(()=>{const rows=[
+ {y:28,w:112,x:92,t:["Pre-workout"],s:["tanti ingredienti","nessun extra"],k:"warn",c:["Puente-Fernández 2025","studio randomizzato"]},
+ {y:86,w:154,x:71,t:["Creatina, omega-3,","caffeina"],s:["prove moderate"],k:"info",c:["Wang 2026","Mănescu 2025","Naderi 2025"]},
+ {y:144,w:196,x:50,t:["Carboidrati e tempi","di recupero"],s:["dopo lo sforzo, tra due sedute"],k:"info",c:["Arent 2020","Naderi 2025"]},
+ {y:202,w:238,x:29,t:["Energia e proteine del giorno"],s:["distribuite nei pasti"],k:"ok",c:["Mănescu 2025","Naderi 2025"]},
+ {y:260,w:280,x:8,t:["Allenamento progressivo e dieta intera"],s:["la base di tutto"],k:"ok",c:["Mănescu 2025","Puente-Fernández 2025"]}];
+ let o=FT.text(8,14,"(a) Si costruisce dal basso",{b:true});
+ rows.forEach((r,i)=>{o+=FT.box(r.x,r.y,r.w,54,r.t,r.s,r.k)+`<path class="lead dash" d="M${r.x+r.w} ${r.y+27}H298"/>`+FT.box(298,r.y,134,54,[],r.c,"");});
+ /* freccia di salita a sinistra della piramide */
+ o+=FT.text(8,336,"Più in alto, meno prove di un vantaggio in più",{sm:true});
+ [4,3,2,1,0].forEach((ri,i)=>{const r=rows[ri];o+=`<g class="vf k${i+1}"><rect class="fs" x="${r.x-3}" y="${r.y-3}" width="${r.w+6}" height="60" rx="3"/><rect class="fs" x="295" y="${r.y-3}" width="140" height="60" rx="3"/></g>`;});
+ return FT.svg(440,350,"Scala delle priorità nella nutrizione sportiva. Dal basso: allenamento progressivo e dieta intera; energia e proteine del giorno; carboidrati e tempi di recupero; creatina, omega-3 e caffeina con prove moderate; in cima il pre-workout multi-ingrediente senza vantaggio dimostrato. A destra gli studi che sostengono ogni livello.",o);})()},
+{id:"fig-preworkout-confronto",wide:1,t:"Pre-workout o solo carboidrati: stesso risultato dopo 6 settimane",c:"Dati dello studio randomizzato di Puente-Fernández et al. 2025 (PMID 40512050), 41 adulti di 45 anni e oltre. (a) Composizione delle due bevande, entrambe 60 kcal. (b) Variazione media dopo 6 settimane di allenamento: in ogni confronto i due gruppi migliorano allo stesso modo (p di confronto fra i gruppi a destra). Solo la circonferenza vita calò in modo significativo, rispetto al valore di partenza, nel gruppo pre-workout. Massa grassa dalla tabella dell'articolo (l'abstract riporta cifre diverse: da verificare).",enc:["sport-preworkout-multi-ingredienti"],gl:["Integratore pre-allenamento"],st:/pre-?workout|multi-?ingredient/i,
+svg:(()=>{const rows=[["Massa grassa (kg)",1.15,0.88,"−1,15","−0,88","0,30",""],["Massa magra (kg)",0.91,0.76,"+0,91","+0,76","0,67",""],["Spessore del vasto laterale (cm)",0.16,0.13,"+0,16","+0,13","0,75",""],["Salto con contromovimento (cm)",1.33,0.98,"+1,33","+0,98","0,29",""],["Ripetizioni alla panca in 30 s",4.6,4.1,"+4,6","+4,1","0,98",""],["Circonferenza vita (cm)",1.8,1.16,"−1,8","−1,16","0,10","solo qui: significativo vs partenza"]];
+ const P="fill:var(--amber)",C="fill:color-mix(in srgb,var(--ink) 38%,var(--paper))";
+ let o=FT.text(8,14,"(a) Le due bevande, 30 g in circa 400 mL d'acqua",{b:true});
+ o+=FT.box(8,24,210,80,"Pre-workout",["caffeina 406 mg (circa 4,9 mg/kg)","proteine e amminoacidi 9 g","citrullina, betaina, taurina","carboidrati 5 g · 60 kcal"],"warn");
+ o+=FT.box(222,24,210,80,"Solo carboidrati",["maltodestrina 15 g","nessuna caffeina né proteine","60 kcal: stessa energia"],"info");
+ o+=FT.text(8,128,"(b) Variazione dopo 6 settimane di allenamento",{b:true});
+ o+=`<rect x="276" y="118" width="9" height="9" style="${P}"/>`+FT.text(289,127,"Pre-workout",{sm:true})+`<rect x="356" y="118" width="9" height="9" style="${C}"/>`+FT.text(369,127,"Carboidrati",{sm:true});
+ rows.forEach((r,i)=>{const y=142+i*42,mx=Math.max(r[1],r[2]),L=190;
+  o+=FT.text(8,y+10,r[0],{sm:true});
+  if(r[6])o+=FT.text(432,y+10,r[6],{sm:true,a:"end",c:"fb"});
+  const a=r[1]/mx*L,b=r[2]/mx*L;
+  o+=`<rect x="8" y="${y+15}" width="${a.toFixed(1)}" height="10" rx="2" style="${P}"/>`+FT.text(8+a+6,y+24,r[3],{sm:true});
+  o+=`<rect x="8" y="${y+28}" width="${b.toFixed(1)}" height="10" rx="2" style="${C}"/>`+FT.text(8+b+6,y+37,r[4],{sm:true});
+  o+=FT.text(432,y+30,"fra i gruppi p = "+r[5],{sm:true,a:"end"});
+ });
+ o+=FT.text(8,412,"Nessuna differenza dimostrata fra i gruppi.",{sm:true})+FT.text(8,425,"Studio piccolo (41 persone): rileva solo differenze grandi.",{sm:true});
+ return FT.svg(440,436,"Confronto fra pre-workout e solo carboidrati dopo 6 settimane. Sopra la composizione delle due bevande. Sotto sei coppie di barre con la variazione di massa grassa, massa magra, spessore del vasto laterale, salto, ripetizioni alla panca e circonferenza vita: in tutte i due gruppi migliorano allo stesso modo, senza differenza fra i gruppi.",o);})()},
+{id:"fig-nma-forest-proteine-creatina-omega3",wide:1,t:"Proteine, creatina, omega-3: che cosa serve per quale obiettivo",c:"Network meta-analisi di Wang et al. 2026 (PMID 41901084), 35 studi randomizzati su 1211 atleti allenati. Ogni punto è la differenza media standardizzata (SMD) rispetto al placebo, con l'intervallo di confidenza al 95%; il punto pieno indica un effetto significativo, il vuoto no. Il primo di ogni classifica (SUCRA) è evidenziato. I confronti diretti fra le sostanze sono incerti (certezza GRADE molto bassa per i confronti indiretti).",enc:["sport-proteine-creatina-omega3-nma"],gl:["Network meta-analisi","SUCRA","Differenza media standardizzata (SMD)","Omega-3 (EPA e DHA)"],st:/proteine, creatina e omega-3|network meta/i,
+svg:(()=>{const X=v=>130+(v+0.4)*241.67,P="fill:var(--scrub)";
+ const pan=[["Forza muscolare · 28 studi",[["Creatina",.46,.29,.63,"1° · SUCRA 82,4%"],["Proteine",.33,.17,.49,""],["Omega-3",.16,-.06,.38,""]]],
+  ["Resistenza (endurance) · 15 studi",[["Proteine",.28,.08,.48,"1° · SUCRA 85,2%"],["Omega-3",.18,-.08,.44,""],["Creatina",.05,-.26,.36,""]]],
+  ["Recupero muscolare · 18 studi",[["Omega-3",.40,.18,.62,"1° · SUCRA 88,7%"],["Creatina",.22,.01,.43,""],["Proteine",.17,-.04,.38,""]]]];
+ let o=FT.text(8,14,"SMD rispetto al placebo (intervallo di confidenza 95%)",{b:true});
+ pan.forEach((p,pi)=>{const y0=28+pi*124;
+  o+=FT.text(8,y0+11,p[0],{b:true});
+  o+=`<path class="lead dash" d="M${X(0).toFixed(1)} ${y0+18}V${y0+116}"/>`;
+  p[1].forEach((r,ri)=>{const y=y0+20+ri*32,cy=y+15,sig=r[2]>0||r[3]<0;
+   if(ri===0)o+=`<rect class="fbx k-ok" x="6" y="${y}" width="428" height="30" rx="4"/>`;
+   o+=FT.text(14,y+13,r[0],{b:true})+(r[4]?FT.text(14,y+25,r[4],{sm:true}):"");
+   o+=`<path class="fl" d="M${X(r[2]).toFixed(1)} ${cy}H${X(r[3]).toFixed(1)}M${X(r[2]).toFixed(1)} ${cy-4}V${cy+4}M${X(r[3]).toFixed(1)} ${cy-4}V${cy+4}"/>`;
+   o+=sig?`<circle cx="${X(r[1]).toFixed(1)}" cy="${cy}" r="6" style="${P}"/>`:`<circle class="fbx" cx="${X(r[1]).toFixed(1)}" cy="${cy}" r="6" style="stroke-width:2"/>`;
+   o+=FT.text(396,cy+4,r[1].toFixed(2).replace(".",","),{b:true,sm:true});});});
+ const ya=404;
+ o+=`<path class="fl" d="M${X(-.2).toFixed(1)} ${ya}H${X(.8).toFixed(1)}"/>`;
+ [-.2,0,.2,.4,.6,.8].forEach(v=>{o+=`<path class="fl" d="M${X(v).toFixed(1)} ${ya}v4"/>`+FT.text(X(v),ya+15,String(v).replace(".",",").replace("-","−"),{sm:true,a:"middle"});});
+ o+=FT.text(X(0)-4,ya+32,"← placebo meglio",{sm:true,a:"end"})+FT.text(X(0)+4,ya+32,"integratore meglio →",{sm:true});
+ o+=FT.text(8,462,"Punto pieno = effetto significativo · vuoto = non significativo.",{sm:true});
+ o+=FT.text(8,475,"Le sostanze sono confrontate soprattutto col placebo:",{sm:true})+FT.text(8,488,"certezza dei confronti indiretti molto bassa.",{sm:true});
+ return FT.svg(440,500,"Forest plot della network meta-analisi: per forza muscolare è prima la creatina, per resistenza le proteine, per recupero gli omega-3; ogni sostanza è confrontata con il placebo con intervallo di confidenza; solo alcuni intervalli non toccano lo zero.",o);})()},
+{id:"fig-ipertrofia-livelli-integratori",wide:1,t:"Integratori e ipertrofia: il modello a livelli",c:"Modello concettuale di Mănescu et al. 2025 (PMID 41305653), da 46 studi con ecografia o risonanza. Si sale dall'allenamento progressivo alle aggiunte facoltative: lo spessore del bordo a sinistra e il tratto indicano la forza delle prove secondo gli autori (pieno = solide, tratteggiato = condizionali, puntinato = provvisorie). È un modello degli autori, non validato; le dosi sono quelle riportate nella revisione.",enc:["sport-integratori-ipertrofia"],gl:["Ipertrofia muscolare","HMB (beta-idrossi-beta-metilbutirrato)","Omega-3 (EPA e DHA)"],st:/ipertrofia|integratori per l'ipertrofia/i,
+svg:(()=>{const T=[
+ {y:26,n:"4",t:"Aggiunte facilitatrici",s:["omega-3 1-2 g · citrullina 6-8 g prima dell'allenamento","collagene 10-15 g con vitamina C"],tag:"FACILITATORI",k:"info",d:"2 3",sw:2},
+ {y:88,n:"3",t:"HMB",s:["3 g al giorno · utile con carichi molto alti o deficit calorico","in persone ben nutrite l'effetto è per lo più nullo"],tag:"CONDIZIONALE",k:"warn",d:"6 3",sw:3},
+ {y:150,n:"2",t:"Creatina monoidrato",s:["3-5 g al giorno, con o senza carico","effetti sul muscolo dopo almeno 8-12 settimane"],tag:"AMPLIFICATORE",k:"ok",d:"",sw:6},
+ {y:212,n:"1",t:"Proteine e amminoacidi essenziali",s:["circa 0,3 g/kg a pasto · 2-3 g di leucina · 3-5 pasti","effetto che si appiattisce oltre 1,6-2,0 g/kg al giorno"],tag:"FONDAMENTO",k:"ok",d:"",sw:8},
+ {y:274,n:"0",t:"Allenamento progressivo",s:["volume, intensità e progressione ben registrati","nessun integratore lo sostituisce"],tag:"BASE",k:"ok",d:"",sw:8}];
+ let o=FT.text(8,14,"Si sale dal basso: ogni livello poggia sul precedente",{b:true});
+ T.forEach((r,i)=>{
+  o+=`<rect class="fbx k-${r.k}" x="36" y="${r.y}" width="396" height="56" rx="3"${r.d?` style="stroke-dasharray:${r.d}"`:""}/>`;
+  o+=`<rect x="36" y="${r.y}" width="${r.sw}" height="56" rx="2" style="fill:var(--scrub)"${r.d?` opacity=".55"`:""}/>`;
+  o+=`<circle class="fbx k-info" cx="18" cy="${r.y+28}" r="11"/>`+FT.text(18,r.y+33,r.n,{a:"middle",b:true});
+  o+=FT.text(r.sw+44,r.y+17,r.t,{b:true})+FT.text(424,r.y+17,r.tag,{sm:true,a:"end",c:"fb"});
+  o+=FT.text(r.sw+44,r.y+32,r.s,{sm:true,lh:12.5});
+  o+=`<g class="vf k${5-i}"><rect class="fs" x="33" y="${r.y-3}" width="402" height="62" rx="4"/></g>`;});
+ o+=FT.text(8,350,"Modello degli autori, non validato: organizza le prove, non le sostituisce.",{sm:true});
+ o+=FT.text(8,363,"Proteine e creatina, con durata e base adeguate: indici del muscolo +3-7% circa.",{sm:true});
+ return FT.svg(440,376,"Modello a livelli degli integratori per l'ipertrofia. Dal basso: livello 0 allenamento progressivo, livello 1 proteine e amminoacidi essenziali, livello 2 creatina, livello 3 HMB condizionale, livello 4 omega-3, citrullina e collagene come facilitatori.",o);})()},
 {id:"fig-proteine-vegane-anziani",wide:1,t:"Anziani a dieta vegana: meno proteine e meno muscolo",c:"Tavola illustrata dalla sperimentazione randomizzata su 72 anziani di 65 anni o più, 12 settimane (Domić et al., Am J Clin Nutr 2026, PMID 42680254): dieta vegana scelta in autonomia (VEG), onnivora abituale (OMNI), vegana con allenamento di forza (VEG-RE). (a) I tre gruppi, con il loro piatto. (b) Sezione trasversale della coscia: schema, non in scala; il tratteggio mostra il muscolo in meno rispetto all'inizio, con i valori veri sotto. (c) Massa magra appendicolare, proteine assunte e sintesi proteica muscolare nei primi 10 giorni. (d) Limiti: lo studio non separa le cause; la dieta vegana era scelta in autonomia e non vale per diete vegetali ben pianificate.",enc:["sport-proteine-vegetali-animali"],gl:[],st:/vegana|vegetale|anziani/i,
  svg:(()=>{
   const R=" repeatCount=\"indefinite\"",E=FT.e;

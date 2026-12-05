@@ -922,7 +922,14 @@ GLOSS.push(
 ["Timing dei nutrienti","t","Scelta di quando assumere carboidrati e proteine intorno all'allenamento (prima, durante, dopo) per rendere meglio e recuperare prima.","Nutrient timing","sport-timing-nutrienti"],
 ["Finestra anabolica","t","Periodo dopo l'allenamento in cui il muscolo risponde meglio ai nutrienti; l'idea dei soli 45 minuti è oggi messa in discussione.","Anabolic window","sport-timing-nutrienti"],
 ["Indice di idratazione delle bevande","n","Misura di quanto liquido trattiene l'organismo due ore dopo una bevanda, rispetto alla stessa quantità di acqua; latte, succo d'arancia e soluzioni reidratanti ne trattengono di più.","Beverage hydration index","sport-recupero-post-allenamento"],
-["Danno muscolare da esercizio","t","Microlesioni delle fibre dopo uno sforzo insolito o intenso, con dolore e calo di forza; alcuni alimenti possono ridurli, ma non sempre migliorano la prestazione.","Exercise-induced muscle damage","sport-recupero-post-allenamento"]
+["Danno muscolare da esercizio","t","Microlesioni delle fibre dopo uno sforzo insolito o intenso, con dolore e calo di forza; alcuni alimenti possono ridurli, ma non sempre migliorano la prestazione.","Exercise-induced muscle damage","sport-recupero-post-allenamento"],
+["Network meta-analisi","s","Meta-analisi che confronta più trattamenti insieme, usando confronti diretti (nello stesso studio) e indiretti (attraverso un riferimento comune, come il placebo).","Network meta-analysis","sport-proteine-creatina-omega3-nma"],
+["SUCRA","s","Punteggio da 0 a 100% che indica la probabilità cumulativa che un trattamento sia fra i migliori in una network meta-analisi; è una classifica, non la misura dell'effetto.","Surface Under the Cumulative Ranking","sport-proteine-creatina-omega3-nma"],
+["Differenza media standardizzata (SMD)","s","Misura che rende confrontabili esiti con unità diverse dividendo la differenza per la variabilità; per convenzione circa 0,2 è un effetto piccolo, 0,5 medio, 0,8 grande.","Standardized mean difference","sport-proteine-creatina-omega3-nma"],
+["Integratore pre-allenamento","t","Polvere o bevanda assunta prima dell'allenamento, spesso con caffeina e altri ingredienti (amminoacidi, citrullina, betaina) per ridurre la fatica.","Pre-workout supplement","sport-preworkout-multi-ingredienti"],
+["Ipertrofia muscolare","t","Aumento delle dimensioni del muscolo, misurabile con ecografia o risonanza come spessore o area di sezione.","Muscle hypertrophy","sport-integratori-ipertrofia"],
+["HMB (beta-idrossi-beta-metilbutirrato)","t","Metabolita della leucina usato come integratore; nella revisione è utile solo con carichi molto alti o deficit calorico.","β-hydroxy-β-methylbutyrate","sport-integratori-ipertrofia"],
+["Omega-3 (EPA e DHA)","t","Acidi grassi polinsaturi del pesce con effetti antinfiammatori; negli studi sono dati come integratori per il recupero muscolare.","Omega-3 fatty acids","sport-proteine-creatina-omega3-nma"]
 );
 /* Fibrillazione atriale dopo il bypass (2026-11) */
 GLOSS.push(
